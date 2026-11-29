@@ -1,28 +1,28 @@
-Run 2026-11-29 15:03 IST  (schedule)
+Run 2026-11-29 16:06 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 2,979,154 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 561,064 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,094,355 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 566,276 bytes
 Tuktuki Business Performance Tracker.xlsx: 43,357 bytes
 TukTuki_Influencer_Dashboard.xlsx: 139,364 bytes
 engine/adset_meta.json: 9,518 bytes
-engine/ads_hist.json: 1,851,571 bytes
+engine/ads_hist.json: 1,873,900 bytes
 
 == ads
-files from Tuktuki Meta Daily Report/_engine (do not edit): 57
-Daily Ads data up to 2026-11-25 (last run Thu Nov 26, 9:35 am )
-pm extract: 0 new comment lines from prev.xlsx (run 2026-11-23); total 62
+files from Tuktuki Meta Daily Report/_engine (do not edit): 58
+Daily Ads data up to 2026-11-26 (last run Fri Nov 27, 5:30 pm )
+pm extract: 0 new comment lines from prev.xlsx (run 2026-11-27); total 62
 trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
-cpi_trend: rows 104
+cpi_trend: rows 103
 creative rows 406 | why 38 | playbook events 6
-saved /tmp/eng/out.xlsx | summary rows 117 | recs 20 | ledger 980 | suggestions 275 | day-wise rows 9248
+saved /tmp/eng/out.xlsx | summary rows 117 | recs 21 | ledger 980 | suggestions 276 | day-wise rows 9354
 Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-11-27 (status report )
-{"rows": 740, "with_insights": 740, "frozen": 672, "youtube": {"yt_videos": 636, "yt_shorts": 525, "yt_with_retention": 608, "yt_frozen": 395}, "out": "/tmp/igp/out.xlsx"}
+Instagram data saved on 2026-11-27 (status full )
+{"rows": 740, "with_insights": 740, "frozen": 682, "youtube": {"yt_videos": 636, "yt_shorts": 525, "yt_with_retention": 608, "yt_frozen": 552}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
@@ -70,11 +70,11 @@ infl_13 Face IPs 1 rows 1 tables 0 charts
 infl_14 Additional Activities 137 rows 1 tables 0 charts
 infl_16 Tracker Dashboard 36 rows 1 tables 0 charts
 infl_18 Influencer Tracker 34 rows 1 tables 0 charts
-ads_engine: 70 dash rows, 2778 weekly/monthly rows, end 2026-11-25
+ads_engine: 70 dash rows, 2778 weekly/monthly rows, end 2026-11-26
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
 YouTube: 665 videos refreshed, 43 new
 
 == sources
-sources: {'adjust': '2026-11-28', 'admin': '2026-11-26', 'ads': '2026-11-25', 'built': '2026-11-29', 'ga': '2026-11-27', 'ig': '2026-11-26', 'oem': '2026-11-28', 'yt': '2026-11-28'}
+sources: {'adjust': '2026-11-28', 'admin': '2026-11-26', 'ads': '2026-11-26', 'built': '2026-11-29', 'ga': '2026-11-27', 'ig': '2026-11-26', 'oem': '2026-11-28', 'yt': '2026-11-28'}

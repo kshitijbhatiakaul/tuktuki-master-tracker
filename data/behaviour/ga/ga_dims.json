@@ -249,19 +249,19 @@
 },
 {
 "dim": "city",
-"value": "Bengaluru",
-"users": 2011,
-"new_users": 961,
-"sessions": 2747,
-"minutes_per_user": 15.7
-},
-{
-"dim": "city",
 "value": "Hyderabad",
 "users": 2011,
 "new_users": 860,
 "sessions": 2505,
 "minutes_per_user": 13.2
+},
+{
+"dim": "city",
+"value": "Bengaluru",
+"users": 2011,
+"new_users": 961,
+"sessions": 2747,
+"minutes_per_user": 15.7
 },
 {
 "dim": "city",
@@ -417,11 +417,11 @@
 },
 {
 "dim": "country",
-"value": "Kuwait",
+"value": "France",
 "users": 18,
-"new_users": 8,
-"sessions": 23,
-"minutes_per_user": 14.7
+"new_users": 2,
+"sessions": 28,
+"minutes_per_user": 3.3
 },
 {
 "dim": "country",
@@ -433,11 +433,11 @@
 },
 {
 "dim": "country",
-"value": "France",
+"value": "Kuwait",
 "users": 18,
-"new_users": 2,
-"sessions": 28,
-"minutes_per_user": 3.3
+"new_users": 8,
+"sessions": 23,
+"minutes_per_user": 14.7
 },
 {
 "dim": "country",
@@ -449,19 +449,19 @@
 },
 {
 "dim": "country",
-"value": "Germany",
-"users": 15,
-"new_users": 4,
-"sessions": 15,
-"minutes_per_user": 3.2
-},
-{
-"dim": "country",
 "value": "Romania",
 "users": 15,
 "new_users": 9,
 "sessions": 16,
 "minutes_per_user": 2.9
+},
+{
+"dim": "country",
+"value": "Germany",
+"users": 15,
+"new_users": 4,
+"sessions": 15,
+"minutes_per_user": 3.2
 },
 {
 "dim": "country",
@@ -577,19 +577,19 @@
 },
 {
 "dim": "language",
-"value": "bn-in",
-"users": 34,
-"new_users": 12,
-"sessions": 41,
-"minutes_per_user": 6.2
-},
-{
-"dim": "language",
 "value": "en-mm",
 "users": 34,
 "new_users": 15,
 "sessions": 45,
 "minutes_per_user": 11.5
+},
+{
+"dim": "language",
+"value": "bn-in",
+"users": 34,
+"new_users": 12,
+"sessions": 41,
+"minutes_per_user": 6.2
 },
 {
 "dim": "language",
@@ -601,19 +601,19 @@
 },
 {
 "dim": "language",
-"value": "in-id",
-"users": 29,
-"new_users": 1,
-"sessions": 67,
-"minutes_per_user": 0.4
-},
-{
-"dim": "language",
 "value": "pa-in",
 "users": 29,
 "new_users": 14,
 "sessions": 54,
 "minutes_per_user": 18.8
+},
+{
+"dim": "language",
+"value": "in-id",
+"users": 29,
+"new_users": 1,
+"sessions": 67,
+"minutes_per_user": 0.4
 },
 {
 "dim": "language",
@@ -785,19 +785,19 @@
 },
 {
 "dim": "os_version",
-"value": "iOS 18.7.8",
-"users": 8,
-"new_users": 2,
-"sessions": 10,
-"minutes_per_user": 13.3
-},
-{
-"dim": "os_version",
 "value": "Android 7.1.2",
 "users": 8,
 "new_users": 6,
 "sessions": 14,
 "minutes_per_user": 33.2
+},
+{
+"dim": "os_version",
+"value": "iOS 18.7.8",
+"users": 8,
+"new_users": 2,
+"sessions": 10,
+"minutes_per_user": 13.3
 },
 {
 "dim": "region",
