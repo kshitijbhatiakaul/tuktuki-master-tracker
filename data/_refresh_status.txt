@@ -1,11 +1,11 @@
-Run 2026-11-30 15:33 IST  (schedule)
+Run 2026-11-30 17:18 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,176,736 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 589,893 bytes
 Tuktuki Business Performance Tracker.xlsx: 43,393 bytes
-TukTuki_Influencer_Dashboard.xlsx: 139,364 bytes
+TukTuki_Influencer_Dashboard.xlsx: 147,786 bytes
 engine/adset_meta.json: 9,518 bytes
 engine/ads_hist.json: 1,941,220 bytes
 
@@ -46,7 +46,6 @@ ga_monthly.json: 14 months
 ga_breakdowns.json: 834 rows
 
 == export
-ig_03 YT Dashboard 12 rows 1 tables 4 charts
 ig_04 YT Video Log 685 rows 1 tables 0 charts
 ig_05 YT What Works 204 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
@@ -63,13 +62,14 @@ infl_06 Nov Casting Probables 14 rows 1 tables 0 charts
 infl_07 Dec Casting Probables 24 rows 1 tables 0 charts
 infl_08 January 2027 10 rows 1 tables 0 charts
 infl_09 Promotions 17 rows 1 tables 0 charts
-infl_10 Review Pages 43 rows 1 tables 0 charts
-infl_11 CPI-Direct 4 rows 1 tables 0 charts
-infl_12 Barter 16 rows 1 tables 0 charts
-infl_13 Face IPs 1 rows 1 tables 0 charts
-infl_14 Additional Activities 137 rows 1 tables 0 charts
-infl_16 Tracker Dashboard 36 rows 1 tables 0 charts
-infl_18 Influencer Tracker 34 rows 1 tables 0 charts
+infl_10 Review 54 rows 1 tables 0 charts
+infl_11 Review Pages 43 rows 1 tables 0 charts
+infl_12 CPI-Direct 4 rows 1 tables 0 charts
+infl_13 Barter 16 rows 1 tables 0 charts
+infl_14 Face IPs 1 rows 1 tables 0 charts
+infl_15 Additional Activities 137 rows 1 tables 0 charts
+infl_17 Tracker Dashboard 36 rows 1 tables 0 charts
+infl_19 Influencer Tracker 34 rows 1 tables 0 charts
 ads_engine: 70 dash rows, 2885 weekly/monthly rows, end 2026-11-29
 
 == social
