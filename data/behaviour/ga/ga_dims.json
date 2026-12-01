@@ -417,11 +417,11 @@
 },
 {
 "dim": "country",
-"value": "Germany",
+"value": "(not set)",
 "users": 22,
-"new_users": 7,
-"sessions": 23,
-"minutes_per_user": 4.7
+"new_users": 22,
+"sessions": 22,
+"minutes_per_user": 1.4
 },
 {
 "dim": "country",
@@ -433,11 +433,11 @@
 },
 {
 "dim": "country",
-"value": "(not set)",
+"value": "Germany",
 "users": 22,
-"new_users": 22,
-"sessions": 22,
-"minutes_per_user": 1.4
+"new_users": 7,
+"sessions": 23,
+"minutes_per_user": 4.7
 },
 {
 "dim": "country",
@@ -625,19 +625,19 @@
 },
 {
 "dim": "language",
-"value": "ta-in",
-"users": 28,
-"new_users": 13,
-"sessions": 33,
-"minutes_per_user": 0.5
-},
-{
-"dim": "language",
 "value": "en-ae",
 "users": 28,
 "new_users": 15,
 "sessions": 32,
 "minutes_per_user": 8.2
+},
+{
+"dim": "language",
+"value": "ta-in",
+"users": 28,
+"new_users": 13,
+"sessions": 33,
+"minutes_per_user": 0.5
 },
 {
 "dim": "os_version",
