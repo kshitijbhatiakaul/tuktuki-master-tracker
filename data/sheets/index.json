@@ -131,7 +131,7 @@
   "id": "ig_00",
   "book": "ig",
   "title": "Dashboard",
-  "rows": 12,
+  "rows": 13,
   "tables": 1,
   "charts": 4
  },
@@ -155,7 +155,7 @@
   "id": "ig_03",
   "book": "ig",
   "title": "YT Dashboard",
-  "rows": 12,
+  "rows": 13,
   "tables": 1,
   "charts": 4
  },
