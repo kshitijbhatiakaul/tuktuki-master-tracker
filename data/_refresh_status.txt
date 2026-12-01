@@ -1,4 +1,4 @@
-Run 2026-12-01 06:05 IST  (schedule)
+Run 2026-12-01 08:24 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -32,7 +32,7 @@ behaviour/cohorts.csv: 421 rows, 2025-10-06 to 2026-11-30
 behaviour/purchases.csv: 122 rows, 2026-08-01 to 2026-11-30
 behaviour/paycohort.csv: 108 rows, 2026-08-15 to 2026-11-30
 behaviour/channels.csv: 178 rows, 2025-10-01 to 2026-11-30
-behaviour/paychan.csv: 36 rows, 2026-09-01 to 2026-11-30
+!! behaviour/paychan.csv: The read operation timed out - kept the old file
 behaviour/backcamp.csv: 295 rows, 2026-03-01 to 2026-11-30
 behaviour/mau.csv: 14 rows, 2025-10-01 to 2026-11-30
 behaviour/chanday.csv: 935 rows, 2026-08-01 to 2026-11-30
