@@ -457,19 +457,19 @@
 },
 {
 "dim": "country",
-"value": "Switzerland",
-"users": 18,
-"new_users": 3,
-"sessions": 10,
-"minutes_per_user": 2.1
-},
-{
-"dim": "country",
 "value": "Algeria",
 "users": 18,
 "new_users": 0,
 "sessions": 26,
 "minutes_per_user": 0.3
+},
+{
+"dim": "country",
+"value": "Switzerland",
+"users": 18,
+"new_users": 3,
+"sessions": 10,
+"minutes_per_user": 2.1
 },
 {
 "dim": "country",
@@ -585,19 +585,19 @@
 },
 {
 "dim": "language",
-"value": "en-ca",
-"users": 45,
-"new_users": 24,
-"sessions": 80,
-"minutes_per_user": 27.1
-},
-{
-"dim": "language",
 "value": "en-mm",
 "users": 45,
 "new_users": 23,
 "sessions": 58,
 "minutes_per_user": 14.9
+},
+{
+"dim": "language",
+"value": "en-ca",
+"users": 45,
+"new_users": 24,
+"sessions": 80,
+"minutes_per_user": 27.1
 },
 {
 "dim": "language",
