@@ -519,7 +519,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-10-15,Google Ads,43,35,19,20,0,0
 2026-10-15,Google Organic Search,4,3,0,1,0,0
 2026-10-15,Influencer,277,212,82,81,0,0
-2026-10-15,Organic,326,90,30,22,0,0
+2026-10-15,Organic,327,90,30,22,0,0
 2026-10-15,ShareChat,203,155,74,62,0,0
 2026-10-15,Social Media,26,24,15,12,0,0
 2026-10-15,tuktuki,123,98,47,42,0,0
@@ -604,7 +604,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-10-25,Google Ads,63,46,22,19,0,0
 2026-10-25,Google Organic Search,10,8,5,4,0,0
 2026-10-25,Influencer,417,315,145,144,0,0
-2026-10-25,Organic,371,89,18,13,0,0
+2026-10-25,Organic,372,89,18,13,0,0
 2026-10-25,ShareChat,73,61,25,30,0,0
 2026-10-25,Social Media,23,21,8,11,0,0
 2026-10-25,tuktuki,128,113,63,51,0,0
@@ -734,7 +734,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-09,ShareChat,25,20,8,6,4,0
 2026-11-09,Social Media,63,59,33,25,31,0
 2026-11-09,tuktuki,90,71,39,31,29,0
-2026-11-10,Facebook,2140,1726,800,734,746,0
+2026-11-10,Facebook,2141,1726,800,734,746,0
 2026-11-10,Google Ads,68,63,38,33,32,0
 2026-11-10,Google Organic Search,4,4,0,0,0,0
 2026-11-10,Influencer,422,326,162,152,142,0
@@ -935,14 +935,26 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-30,Xiaomi Global,281,206,78,73,69,64
 2026-11-30,tuktuki,105,82,36,34,26,26
 2026-12-01,AI Markit,2,2,0,1,1,0
-2026-12-01,Facebook,2125,1615,659,619,603,526
+2026-12-01,Facebook,2125,1617,660,622,604,526
 2026-12-01,Google Ads,77,59,26,22,21,16
 2026-12-01,Google Organic Search,4,3,1,1,1,1
 2026-12-01,Influencer,10,3,1,0,0,0
 2026-12-01,Oppo India OEM,9,2,0,0,0,0
-2026-12-01,Organic,238,55,15,10,10,9
+2026-12-01,Organic,239,55,15,10,10,9
 2026-12-01,ShareChat,126,106,46,36,32,23
 2026-12-01,Social Media,40,32,13,14,15,16
 2026-12-01,Vivo 国际 | Vivo Global,113,89,43,39,36,26
 2026-12-01,Xiaomi Global,332,240,106,100,83,68
-2026-12-01,tuktuki,91,75,31,28,28,24
+2026-12-01,tuktuki,91,75,32,28,28,24
+2026-12-02,AI Markit,1,1,0,0,0,0
+2026-12-02,Facebook,1691,1271,508,474,435,388
+2026-12-02,Google Ads,71,58,34,29,21,16
+2026-12-02,Google Organic Search,3,2,0,1,1,1
+2026-12-02,Influencer,6,0,0,0,0,0
+2026-12-02,Oppo India OEM,7,4,1,1,1,1
+2026-12-02,Organic,201,46,5,4,5,7
+2026-12-02,ShareChat,143,110,29,18,13,16
+2026-12-02,Social Media,36,31,18,17,16,14
+2026-12-02,Vivo 国际 | Vivo Global,152,119,47,49,47,43
+2026-12-02,Xiaomi Global,279,189,67,64,57,51
+2026-12-02,tuktuki,92,76,34,30,32,29

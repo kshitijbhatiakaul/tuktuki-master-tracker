@@ -353,19 +353,19 @@
 },
 {
 "dim": "country",
-"value": "Indonesia",
-"users": 101,
-"new_users": 13,
-"sessions": 194,
-"minutes_per_user": 0.7
-},
-{
-"dim": "country",
 "value": "Bangladesh",
 "users": 101,
 "new_users": 30,
 "sessions": 133,
 "minutes_per_user": 3
+},
+{
+"dim": "country",
+"value": "Indonesia",
+"users": 101,
+"new_users": 13,
+"sessions": 194,
+"minutes_per_user": 0.7
 },
 {
 "dim": "country",
@@ -577,19 +577,19 @@
 },
 {
 "dim": "language",
-"value": "in-id",
-"users": 48,
-"new_users": 4,
-"sessions": 108,
-"minutes_per_user": 0.9
-},
-{
-"dim": "language",
 "value": "fr-fr",
 "users": 48,
 "new_users": 3,
 "sessions": 92,
 "minutes_per_user": 3.5
+},
+{
+"dim": "language",
+"value": "en-mm",
+"users": 48,
+"new_users": 26,
+"sessions": 65,
+"minutes_per_user": 20.6
 },
 {
 "dim": "language",
@@ -601,11 +601,11 @@
 },
 {
 "dim": "language",
-"value": "en-mm",
+"value": "in-id",
 "users": 48,
-"new_users": 26,
-"sessions": 65,
-"minutes_per_user": 20.6
+"new_users": 4,
+"sessions": 108,
+"minutes_per_user": 0.9
 },
 {
 "dim": "language",

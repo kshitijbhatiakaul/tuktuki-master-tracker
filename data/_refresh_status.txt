@@ -1,4 +1,4 @@
-Run 2026-12-02 21:25 IST  (schedule)
+Run 2026-12-03 00:06 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -26,24 +26,24 @@ Instagram data saved on 2026-12-02 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
-behaviour/daily.csv: 422 rows, 2025-10-06 to 2026-12-01
-behaviour/events.csv: 422 rows, 2025-10-06 to 2026-12-01
-behaviour/cohorts.csv: 422 rows, 2025-10-06 to 2026-12-01
-behaviour/purchases.csv: 123 rows, 2026-08-01 to 2026-12-01
-behaviour/paycohort.csv: 109 rows, 2026-08-15 to 2026-12-01
-behaviour/channels.csv: 193 rows, 2025-10-01 to 2026-12-01
-behaviour/paychan.csv: 48 rows, 2026-09-01 to 2026-12-01
-behaviour/backcamp.csv: 321 rows, 2026-03-01 to 2026-12-01
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-01
-behaviour/chanday.csv: 947 rows, 2026-08-01 to 2026-12-01
+behaviour/daily.csv: 423 rows, 2025-10-06 to 2026-12-02
+behaviour/events.csv: 423 rows, 2025-10-06 to 2026-12-02
+behaviour/cohorts.csv: 423 rows, 2025-10-06 to 2026-12-02
+behaviour/purchases.csv: 124 rows, 2026-08-01 to 2026-12-02
+behaviour/paycohort.csv: 110 rows, 2026-08-15 to 2026-12-02
+behaviour/channels.csv: 193 rows, 2025-10-01 to 2026-12-02
+behaviour/paychan.csv: 48 rows, 2026-09-01 to 2026-12-02
+behaviour/backcamp.csv: 325 rows, 2026-03-01 to 2026-12-02
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-02
+behaviour/chanday.csv: 959 rows, 2026-08-01 to 2026-12-02
 oem/oem_monthly.csv: 69 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 7 rows, 2026-12-01 to 2026-12-01
+oem/oem_daily.csv: 14 rows, 2026-12-01 to 2026-12-02
 
 == ga
 ga_daily.csv: 15 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 951 rows
+ga_breakdowns.json: 950 rows
 
 == export
 ig_04 YT Video Log 706 rows 1 tables 0 charts
@@ -77,4 +77,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 699 videos refreshed, 12 new
 
 == sources
-sources: {'adjust': '2026-12-01', 'admin': '2026-11-29', 'ads': '2026-12-01', 'built': '2026-12-02', 'ga': '2026-12-01', 'ig': '2026-12-01', 'oem': '2026-12-01', 'yt': '2026-12-01'}
+sources: {'adjust': '2026-12-02', 'admin': '2026-11-29', 'ads': '2026-12-01', 'built': '2026-12-03', 'ga': '2026-12-01', 'ig': '2026-12-01', 'oem': '2026-12-02', 'yt': '2026-12-02'}
