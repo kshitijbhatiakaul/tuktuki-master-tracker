@@ -1,4 +1,4 @@
-Run 2026-12-02 18:19 IST  (schedule)
+Run 2026-12-02 21:25 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -74,7 +74,7 @@ ads_engine: 91 dash rows, 3149 weekly/monthly rows, end 2026-12-01
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 696 videos refreshed, 8 new
+YouTube: 699 videos refreshed, 12 new
 
 == sources
 sources: {'adjust': '2026-12-01', 'admin': '2026-11-29', 'ads': '2026-12-01', 'built': '2026-12-02', 'ga': '2026-12-01', 'ig': '2026-12-01', 'oem': '2026-12-01', 'yt': '2026-12-01'}
