@@ -585,19 +585,19 @@
 },
 {
 "dim": "language",
-"value": "en-mm",
-"users": 45,
-"new_users": 23,
-"sessions": 58,
-"minutes_per_user": 14.9
-},
-{
-"dim": "language",
 "value": "en-ca",
 "users": 45,
 "new_users": 24,
 "sessions": 80,
 "minutes_per_user": 27.1
+},
+{
+"dim": "language",
+"value": "en-mm",
+"users": 45,
+"new_users": 23,
+"sessions": 58,
+"minutes_per_user": 14.9
 },
 {
 "dim": "language",
@@ -793,11 +793,11 @@
 },
 {
 "dim": "os_version",
-"value": "iOS 18.7.8",
+"value": "iOS 27.2",
 "users": 8,
-"new_users": 2,
+"new_users": 4,
 "sessions": 10,
-"minutes_per_user": 13.3
+"minutes_per_user": 4.9
 },
 {
 "dim": "region",
