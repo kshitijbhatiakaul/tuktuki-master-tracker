@@ -353,6 +353,14 @@
 },
 {
 "dim": "country",
+"value": "Bangladesh",
+"users": 101,
+"new_users": 30,
+"sessions": 133,
+"minutes_per_user": 3
+},
+{
+"dim": "country",
 "value": "Saudi Arabia",
 "users": 101,
 "new_users": 34,
@@ -366,14 +374,6 @@
 "new_users": 13,
 "sessions": 194,
 "minutes_per_user": 0.7
-},
-{
-"dim": "country",
-"value": "Bangladesh",
-"users": 101,
-"new_users": 30,
-"sessions": 133,
-"minutes_per_user": 3
 },
 {
 "dim": "country",
@@ -433,19 +433,19 @@
 },
 {
 "dim": "country",
-"value": "France",
-"users": 24,
-"new_users": 2,
-"sessions": 39,
-"minutes_per_user": 2.5
-},
-{
-"dim": "country",
 "value": "Germany",
 "users": 24,
 "new_users": 7,
 "sessions": 24,
 "minutes_per_user": 12.4
+},
+{
+"dim": "country",
+"value": "France",
+"users": 24,
+"new_users": 2,
+"sessions": 39,
+"minutes_per_user": 2.5
 },
 {
 "dim": "country",
@@ -593,19 +593,19 @@
 },
 {
 "dim": "language",
-"value": "en-mm",
-"users": 48,
-"new_users": 26,
-"sessions": 65,
-"minutes_per_user": 20.6
-},
-{
-"dim": "language",
 "value": "in-id",
 "users": 48,
 "new_users": 4,
 "sessions": 108,
 "minutes_per_user": 0.9
+},
+{
+"dim": "language",
+"value": "en-mm",
+"users": 48,
+"new_users": 26,
+"sessions": 65,
+"minutes_per_user": 20.6
 },
 {
 "dim": "language",
@@ -633,11 +633,11 @@
 },
 {
 "dim": "language",
-"value": "en-",
+"value": "id-id",
 "users": 38,
-"new_users": 19,
-"sessions": 35,
-"minutes_per_user": 12.2
+"new_users": 8,
+"sessions": 67,
+"minutes_per_user": 0.6
 },
 {
 "dim": "os_version",
