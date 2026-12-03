@@ -119,7 +119,7 @@
 {
 "month": "2026-11",
 "active_users": 157679,
-"new_users": 109365,
+"new_users": 109366,
 "engaged_sessions": 243689,
 "engagement_rate": 0.6604,
 "avg_engagement_sec": 1536,
@@ -127,8 +127,8 @@
 },
 {
 "month": "2026-12",
-"active_users": 15941,
-"new_users": 8388,
+"active_users": 15945,
+"new_users": 8389,
 "engaged_sessions": 18656,
 "engagement_rate": 0.6117,
 "avg_engagement_sec": 959,
