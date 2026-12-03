@@ -1,4 +1,4 @@
-Run 2026-12-03 15:53 IST  (schedule)
+Run 2026-12-03 17:57 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -36,6 +36,8 @@ behaviour/paychan.csv: 48 rows, 2026-09-01 to 2026-12-02
 behaviour/backcamp.csv: 325 rows, 2026-03-01 to 2026-12-02
 behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-02
 behaviour/chanday.csv: 959 rows, 2026-08-01 to 2026-12-02
+behaviour/funnel.csv: 8 rows, 2026-11-25 to 2026-12-02
+behaviour/funnelchan.csv: 97 rows, 2026-11-25 to 2026-12-02
 oem/oem_monthly.csv: 69 rows, 2025-12-01 to 2026-11-30
 oem/oem_daily.csv: 14 rows, 2026-12-01 to 2026-12-02
 
@@ -74,7 +76,7 @@ ads_engine: 91 dash rows, 3181 weekly/monthly rows, end 2026-12-02
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 705 videos refreshed, 5 new
+YouTube: 708 videos refreshed, 8 new
 
 == sources
 sources: {'adjust': '2026-12-02', 'admin': '2026-12-02', 'ads': '2026-12-02', 'built': '2026-12-03', 'ga': '2026-12-01', 'ig': '2026-12-02', 'oem': '2026-12-02', 'yt': '2026-12-02'}
