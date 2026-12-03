@@ -842,6 +842,45 @@
     renderSheets(pane); requestAnimationFrame(() => { dash.redraw(pane); setTimeout(() => collapseTables(pane), 60); });
     const h = `#${page.dataset.page}/${pane.dataset.tab}`; if (location.hash !== h) history.replaceState(null, '', h); try { localStorage.setItem('mt-last', h); } catch (e) {}
   }
+  // ====================================================================== paywall funnel (Adjust events, from 26 Nov 2026)
+  const PW = (() => { const r = (window.__DASH_RAW || {}); const t = (k) => (r[k] && r[k].text ? d3.csvParse(r[k].text) : []);
+    const day = t('funnel').map((x) => ({ day: x.day, inst: n(x.installs), pw: n(x.paywall_viewed_events), plan: n(x.plan_selected_events), init: n(x.payment_initiated_events), fail: n(x.payment_failed_events), pur: n(x.purchase_events), v1: n(x.first_video_view_events), v5: n(x.fifth_video_view_complete_events) })).filter((x) => x.day >= '2026-11-26').sort((a, b) => (a.day < b.day ? -1 : 1));
+    return { day, chan: t('funnelchan') }; })();
+  const pwRows = () => { const { s, e } = rng(); return PW.day.filter((r) => r.day >= s && r.day <= e); };
+  const pwDone = (rows) => { const last = PW.day.length ? PW.day[PW.day.length - 1].day : ''; return rows.filter((r) => r.day < last || r.pur > 0); };
+  const pwSum = (rows) => { const S = (k) => d3.sum(rows, (r) => r[k]); const a = { pw: S('pw'), plan: S('plan'), init: S('init'), fail: S('fail'), pur: S('pur'), v1: S('v1'), days: rows.length }; a.r1 = a.pw ? a.plan / a.pw : null; a.r2 = a.plan ? a.init / a.plan : null; a.r3 = a.init ? a.pur / a.init : null; a.all = a.pw ? a.pur / a.pw : null; a.reach = a.v1 ? a.pw / a.v1 : null; return a; };
+  const admPayers = (rows) => { const A = ((window.__DASH_RAW || {}).admin_daily || {}).data || []; const set = new Set(rows.map((r) => r.day)); return d3.sum(A.filter((x) => set.has(x.day)), (x) => n(x.rev_total_payers)); };
+  dash.draw('mPwKpis', (el) => {
+    const rows = pwRows(); if (!rows.length) { el.innerHTML = '<div class="empty">Paywall events start on 26 Nov 2026 — pick a range that includes it.</div>'; return; }
+    const d = pwDone(rows), a = pwSum(rows), c = pwSum(d), ap = admPayers(d);
+    const card = (l, v, s, acc) => `<div class="kpi ${acc}"><div class="l"><span>${l}</span></div><div class="v">${v}</div><div class="s">${s}</div></div>`;
+    el.innerHTML = card('Paywall views', fmt(a.pw, 'int'), `${fmt(a.pw / a.days, 'int')} a day · ${fmt(a.reach, 'p0')} of first-episode views`, 'a-view') + card('Paywall → plan selected', fmt(c.r1, 'p1'), `${fmt(c.plan, 'int')} plan selections`, 'a-rev') + card('Payment started → purchase', fmt(c.r3, 'p0'), `${fmt(c.pur, 'int')} purchases · ${fmt(c.init - c.pur, 'int')} payments not completed`, 'a-rev') + card('Paywall view → purchase', fmt(c.all, 'p1'), `${d.length} complete day${d.length === 1 ? '' : 's'}`, 'a-rev') + card('Adjust purchases vs admin-panel payments', ap ? fmt(c.pur / ap, 'p0') : '—', `${fmt(c.pur, 'int')} vs ${fmt(ap, 'int')} payments on the same days`, 'a-ret');
+  });
+  dash.draw('mPwSteps', (el) => {
+    const d = pwDone(pwRows()); const a = pwSum(d); if (!a.pw) { el.innerHTML = '<p class="muted">No paywall events in this range.</p>'; return; }
+    const steps = [['Paywall viewed', a.pw], ['Plan selected', a.plan], ['Payment started', a.init], ['Purchase', a.pur]];
+    el.innerHTML = steps.map(([l, v], i) => { const w = Math.max(2, (v / a.pw) * 100); const drop = i ? 1 - v / steps[i - 1][1] : null; return `<div style="margin:6px 0"><div style="display:flex;justify-content:space-between;font-size:13px"><span>${l}</span><span><b>${fmt(v, 'int')}</b> · ${fmt(v / a.pw, 'p1')} of views${drop != null ? ` · <span class="dl ${drop > 0.3 ? 'down' : 'flat'}">−${fmt(drop, 'p0')} from previous step</span>` : ''}</span></div><div style="height:12px;background:var(--color-bg-muted,#eee);border-radius:6px"><div style="height:12px;width:${w}%;background:${COL[i]};border-radius:6px"></div></div></div>`; }).join('') + `<p class="muted" style="margin-top:8px">Complete days only (${d.length}). Payment failed events: ${fmt(a.fail, 'int')} — the event is not firing yet, so failed and abandoned payments look the same.</p>`;
+  });
+  dash.draw('mPwChart', (el) => { const rows = pwRows(); if (!rows.length) { el.innerHTML = '<div class="empty">No data</div>'; return; } chart(el, { cats: rows.map((r) => dLbl(r.day)), bars: [{ name: 'Paywall views', values: rows.map((r) => r.pw), color: COL[0] }, { name: 'Plan selected', values: rows.map((r) => r.plan), color: COL[1] }, { name: 'Purchases', values: rows.map((r) => r.pur), color: COL[2] }], y2: [{ name: 'Paywall → plan %', values: rows.map((r) => (r.pw ? r.plan / r.pw : null)), color: 'var(--color-fg)' }], fy: F.int, fy2: F.p0 }); });
+  dash.draw('mPwTbl', (el) => { const rows = pwRows(); const last = PW.day.length ? PW.day[PW.day.length - 1].day : '';
+    table(el, [{ k: 'day', label: 'Day', l: 1, f: (v) => dLbl(v) + (v === last ? ' (purchases pending)' : '') }, { k: 'v1', label: 'First-episode views', f: 'int' }, { k: 'pw', label: 'Paywall views', f: 'int' }, { k: 'plan', label: 'Plan selected', f: 'int' }, { k: 'r1', label: 'View → plan', f: 'p1' }, { k: 'init', label: 'Payment started', f: 'int' }, { k: 'pur', label: 'Purchases', f: 'int' }, { k: 'r3', label: 'Started → purchase', f: 'p0' }, { k: 'adm', label: 'Admin-panel payments', f: 'int' }],
+      rows.slice().reverse().map((r) => ({ ...r, r1: r.pw ? r.plan / r.pw : null, r3: r.init && r.day !== last ? r.pur / r.init : null, adm: admPayers([r]) || null }))); });
+  dash.draw('mPwChan', (el) => { const { s, e } = rng(); const last = PW.day.length ? PW.day[PW.day.length - 1].day : ''; const g = {};
+    PW.chan.filter((r) => r.day >= s && r.day <= e && r.day >= '2026-11-26').forEach((r) => { const ch = r.channel === 'AI Markit' ? 'Facebook' : r.channel; const o = g[ch] || (g[ch] = { ch, inst: 0, pw: 0, plan: 0, pur: 0, planC: 0, initC: 0 }); o.inst += n(r.installs); o.pw += n(r.paywall_viewed_events); o.plan += n(r.plan_selected_events); o.pur += n(r.purchase_events); if (r.day !== last) { o.planC += n(r.plan_selected_events); o.initC += n(r.payment_initiated_events); } });
+    const rows = Object.values(g).filter((o) => o.pw >= 5).map((o) => ({ ...o, ch: o.ch === 'Facebook' ? 'Facebook (incl. AI Markit)' : o.ch, r1: o.pw ? o.plan / o.pw : null, r3: o.initC ? o.pur / o.initC : null, pk: o.inst ? (o.pur / o.inst) * 1000 : null }));
+    table(el, [{ k: 'ch', label: 'Channel', l: 1 }, { k: 'inst', label: 'Installs', f: 'int' }, { k: 'pw', label: 'Paywall views', f: 'int' }, { k: 'r1', label: 'View → plan', f: 'p1' }, { k: 'plan', label: 'Plan selected', f: 'int' }, { k: 'pur', label: 'Purchases', f: 'int' }, { k: 'r3', label: 'Started → purchase', f: 'p0' }, { k: 'pk', label: 'Purchases per 1,000 installs', f: 'd1' }], rows, { sort: 'pw' }); });
+  dash.draw('mPwObs', (el) => {
+    const d = pwDone(pwRows()); const a = pwSum(d); if (!a.pw) { el.innerHTML = '<p class="muted">No paywall events in this range.</p>'; return; } const ap = admPayers(d);
+    const pts = [
+      `<b>The biggest leak is the paywall itself:</b> ${fmt(1 - a.r1, 'p0')} of paywall views end without a plan being picked (${fmt(a.pw - a.plan, 'int')} of ${fmt(a.pw, 'int')}). Test the paywall screen first — price anchoring on the most popular pack, a cheaper first pack (e.g. ₹5–10 for the next few episodes), and showing which episode unlocks.`,
+      `<b>Payment completion:</b> only ${fmt(a.r3, 'p0')} of payments started end in a purchase (${fmt(a.init - a.pur, 'int')} lost). Check the payment flow (UPI app hand-off, Razorpay timeouts) and get <code>payment_failed</code> firing with an error reason, so failures can be told apart from people backing out.`,
+      a.r2 != null && Math.abs(a.r2 - 1) < 0.001 ? `<b>Tracking:</b> plan_selected and payment_initiated are identical every day, so they fire on the same tap — there is no separate "picked a plan but didn't pay" step yet. Fire plan_selected when a pack is tapped and payment_initiated when the payment sheet opens.` : '',
+      ap ? `<b>Adjust sees ${fmt(a.pur / ap, 'p0')} of admin-panel payments</b> (${fmt(a.pur, 'int')} vs ${fmt(ap, 'int')}). The rest are likely auto-renewals or payments made outside the app paywall — use the admin panel for revenue, and this funnel for conversion behaviour.` : '',
+      `<b>Reach:</b> the paywall is seen ${fmt(a.reach, 'p0')} as often as first episodes are started. Counts are events, so one user can see it several times; adding a user-level (unique) view count in Adjust would show what share of viewers actually meet the paywall.`,
+    ].filter(Boolean);
+    el.innerHTML = '<ul>' + pts.map((p) => `<li>${p}</li>`).join('') + '</ul>';
+  });
+
   function init() {
     document.querySelectorAll('details.fixedref').forEach((d) => { const body = d.querySelector('.body'); let n2 = d.nextElementSibling; while (n2 && !n2.hasAttribute('data-ref-end')) { const nx = n2.nextElementSibling; body.appendChild(n2); n2 = nx; } if (n2) n2.remove(); });
     initXCharts();

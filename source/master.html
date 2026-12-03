@@ -205,6 +205,18 @@
   <details class="mdet"><summary>App usage, paid vs free <span class="muted">Business Performance Tracker, Table 10</span></summary><div class="body"><div data-sheet="biz_00" data-table="BF"></div></div></details>
 </template>
 
+<template data-part="paywall">
+  <p class="muted" style="margin:0 0 10px">Adjust events, tracked from 26 Nov 2026: <b>paywall_viewed → plan_selected → payment_initiated → purchase</b> (payment_failed is set up but has not fired yet). Counts are events, not unique users. The last day's purchases come in a day late, so it is left out of rates. Follows the date range.</p>
+  <div class="kpis" data-draw="mPwKpis"></div>
+  <div class="grid">
+    <div class="card"><h3>The funnel in this range</h3><div data-draw="mPwSteps"></div></div>
+    <div class="card"><h3>Day by day</h3><div class="legend"><span><i class="k0"></i>Paywall views</span><span><i class="k1"></i>Plan selected</span><span><i class="k2"></i>Purchases</span><span><i style="background:var(--color-fg)"></i>Paywall → plan %</span></div><div class="chart" data-draw="mPwChart"></div></div>
+  </div>
+  <div class="card"><h3>By install channel</h3><p class="muted" style="margin:0 0 6px">Events are credited to the channel the user originally installed from (any install date).</p><div class="tw" data-draw="mPwChan"></div></div>
+  <div class="card"><h3>Day by day · all steps</h3><div class="tw" data-draw="mPwTbl"></div></div>
+  <div class="card pb"><h3>What the funnel says</h3><div data-draw="mPwObs"></div></div>
+</template>
+
 <template data-part="packages">
   <details class="mdet"><summary>Buckets compared and ARPU by month <span class="muted">Business Performance Tracker, Tables 9 and 11</span></summary><div class="body"><div data-sheet="biz_00" data-table="BA"></div><div data-sheet="biz_00" data-table="BL"></div></div></details>
 </template>

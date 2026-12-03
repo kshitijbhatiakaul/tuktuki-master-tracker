@@ -21,7 +21,7 @@ from bs4 import BeautifulSoup
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 BEH = os.path.join(DATA, "behaviour")
-ADJUST = ["daily", "events", "cohorts", "channels", "backcamp", "purchases", "paycohort", "paychan", "mau", "chanday"]
+ADJUST = ["daily", "events", "cohorts", "channels", "backcamp", "purchases", "paycohort", "paychan", "mau", "chanday", "funnel", "funnelchan"]
 GA = ["ga_breakdowns", "ga_explore", "ga_monthly"]
 ADMIN = ["admin_daily", "series_daily", "series_windows"]
 
@@ -60,6 +60,7 @@ LAYOUT = [
         ("viewing", "Viewing & drop points", [("part", "app_view"), ("kids", "admin", 0, 5), ("sec", "depth"), ("sec", "dropoff")]),
         ("sessions", "Session time", [("part", "sessions"), ("sec", "engagement")]),
         ("packages", "Subscriptions & packages", [("part", "app_rev"), ("sec", "purchases"), ("kids", "admin", 8, 10), ("part", "packages")]),
+        ("paywall", "Paywall funnel", [("part", "paywall")]),
         ("renewals", "Renewals", [("sec", "subs"), ("kids", "admin", 11, 12), ("card", "admin", "Renewal by purchase month")]),
         ("ads", "Rewarded ads & AdMob", [("part", "admob"), ("sec", "ads")]),
         ("obs", "Observations & suggestions", [("part", "appobs"), ("kids", "admin", 15, 15), ("card", "admin", "Your range vs"), ("part", "fixed_ref_open"), ("card", "admin", "Findings"), ("kids", "admin", 18, 19), ("part", "fixed_ref_close"), ("sec", "tracking")]),
