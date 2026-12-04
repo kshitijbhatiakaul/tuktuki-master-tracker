@@ -3,7 +3,7 @@
   "id": "ads_00",
   "book": "ads",
   "title": "Dashboard",
-  "rows": 47,
+  "rows": 50,
   "tables": 1,
   "charts": 0
  },
@@ -11,7 +11,7 @@
   "id": "ads_01",
   "book": "ads",
   "title": "Daily Summary",
-  "rows": 187,
+  "rows": 189,
   "tables": 1,
   "charts": 0
  },
@@ -19,7 +19,7 @@
   "id": "ads_02",
   "book": "ads",
   "title": "Recommended Today",
-  "rows": 96,
+  "rows": 89,
   "tables": 1,
   "charts": 0
  },
@@ -27,7 +27,7 @@
   "id": "ads_03",
   "book": "ads",
   "title": "CPI Trend & Rules",
-  "rows": 122,
+  "rows": 119,
   "tables": 1,
   "charts": 0
  },
@@ -35,7 +35,7 @@
   "id": "ads_04",
   "book": "ads",
   "title": "All Platforms 7d·3d",
-  "rows": 229,
+  "rows": 243,
   "tables": 1,
   "charts": 0
  },
@@ -43,7 +43,7 @@
   "id": "ads_05",
   "book": "ads",
   "title": "Scale Plan",
-  "rows": 59,
+  "rows": 61,
   "tables": 1,
   "charts": 0
  },
@@ -83,7 +83,7 @@
   "id": "ads_10",
   "book": "ads",
   "title": "Day-wise",
-  "rows": 10038,
+  "rows": 10159,
   "tables": 1,
   "charts": 0
  },
@@ -91,7 +91,7 @@
   "id": "ads_11",
   "book": "ads",
   "title": "Suggestions Tracker",
-  "rows": 327,
+  "rows": 329,
   "tables": 1,
   "charts": 0
  },
@@ -139,7 +139,7 @@
   "id": "ig_01",
   "book": "ig",
   "title": "Post Log",
-  "rows": 787,
+  "rows": 792,
   "tables": 1,
   "charts": 0
  },
@@ -163,7 +163,7 @@
   "id": "ig_04",
   "book": "ig",
   "title": "YT Video Log",
-  "rows": 718,
+  "rows": 732,
   "tables": 1,
   "charts": 0
  },
@@ -171,7 +171,7 @@
   "id": "ig_05",
   "book": "ig",
   "title": "YT What Works",
-  "rows": 208,
+  "rows": 209,
   "tables": 1,
   "charts": 0
  },
