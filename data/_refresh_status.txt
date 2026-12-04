@@ -1,4 +1,4 @@
-Run 2026-12-04 17:14 IST  (schedule)
+Run 2026-12-04 18:22 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -29,7 +29,7 @@ Instagram workbook rebuilt from the pipeline files
 behaviour/daily.csv: 424 rows, 2025-10-06 to 2026-12-03
 behaviour/events.csv: 424 rows, 2025-10-06 to 2026-12-03
 behaviour/cohorts.csv: 424 rows, 2025-10-06 to 2026-12-03
-!! behaviour/purchases.csv: The read operation timed out - kept the old file
+behaviour/purchases.csv: 125 rows, 2026-08-01 to 2026-12-03
 behaviour/paycohort.csv: 111 rows, 2026-08-15 to 2026-12-03
 behaviour/channels.csv: 196 rows, 2025-10-01 to 2026-12-03
 behaviour/paychan.csv: 50 rows, 2026-09-01 to 2026-12-03
@@ -42,7 +42,7 @@ oem/oem_monthly.csv: 69 rows, 2025-12-01 to 2026-11-30
 oem/oem_daily.csv: 22 rows, 2026-12-01 to 2026-12-03
 
 == ga
-ga_daily.csv: 16 days
+ga_daily.csv: 17 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
 ga_breakdowns.json: 950 rows
@@ -79,4 +79,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 724 videos refreshed, 10 new
 
 == sources
-sources: {'adjust': '2026-12-03', 'admin': '2026-12-02', 'ads': '2026-12-03', 'built': '2026-12-04', 'ga': '2026-12-02', 'ig': '2026-12-03', 'oem': '2026-12-03', 'yt': '2026-12-03'}
+sources: {'adjust': '2026-12-03', 'admin': '2026-12-02', 'ads': '2026-12-03', 'built': '2026-12-04', 'ga': '2026-12-03', 'ig': '2026-12-03', 'oem': '2026-12-03', 'yt': '2026-12-03'}
