@@ -127,11 +127,11 @@
 },
 {
 "month": "2026-12",
-"active_users": 23464,
-"new_users": 11391,
-"engaged_sessions": 26986,
-"engagement_rate": 0.5907,
-"avg_engagement_sec": 895,
+"active_users": 23492,
+"new_users": 11392,
+"engaged_sessions": 27016,
+"engagement_rate": 0.5908,
+"avg_engagement_sec": 894,
 "revenue_usd": 11.15
 }
 ]

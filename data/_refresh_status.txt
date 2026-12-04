@@ -1,11 +1,11 @@
-Run 2026-12-04 15:23 IST  (schedule)
+Run 2026-12-04 17:14 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,437,667 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 616,500 bytes
 Tuktuki Business Performance Tracker.xlsx: 44,288 bytes
-TukTuki_Influencer_Dashboard.xlsx: 147,728 bytes
+TukTuki_Influencer_Dashboard.xlsx: 147,753 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,043,718 bytes
 
@@ -29,7 +29,7 @@ Instagram workbook rebuilt from the pipeline files
 behaviour/daily.csv: 424 rows, 2025-10-06 to 2026-12-03
 behaviour/events.csv: 424 rows, 2025-10-06 to 2026-12-03
 behaviour/cohorts.csv: 424 rows, 2025-10-06 to 2026-12-03
-behaviour/purchases.csv: 125 rows, 2026-08-01 to 2026-12-03
+!! behaviour/purchases.csv: The read operation timed out - kept the old file
 behaviour/paycohort.csv: 111 rows, 2026-08-15 to 2026-12-03
 behaviour/channels.csv: 196 rows, 2025-10-01 to 2026-12-03
 behaviour/paychan.csv: 50 rows, 2026-09-01 to 2026-12-03
@@ -76,7 +76,7 @@ ads_engine: 93 dash rows, 3181 weekly/monthly rows, end 2026-12-03
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 721 videos refreshed, 7 new
+YouTube: 724 videos refreshed, 10 new
 
 == sources
 sources: {'adjust': '2026-12-03', 'admin': '2026-12-02', 'ads': '2026-12-03', 'built': '2026-12-04', 'ga': '2026-12-02', 'ig': '2026-12-03', 'oem': '2026-12-03', 'yt': '2026-12-03'}
