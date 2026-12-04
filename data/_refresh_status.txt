@@ -1,4 +1,4 @@
-Run 2026-12-04 22:10 IST  (schedule)
+Run 2026-12-05 00:05 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -26,26 +26,26 @@ Instagram data saved on 2026-12-04 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
-behaviour/daily.csv: 424 rows, 2025-10-06 to 2026-12-03
-behaviour/events.csv: 424 rows, 2025-10-06 to 2026-12-03
-behaviour/cohorts.csv: 424 rows, 2025-10-06 to 2026-12-03
-behaviour/purchases.csv: 125 rows, 2026-08-01 to 2026-12-03
-behaviour/paycohort.csv: 111 rows, 2026-08-15 to 2026-12-03
-behaviour/channels.csv: 196 rows, 2025-10-01 to 2026-12-03
-behaviour/paychan.csv: 50 rows, 2026-09-01 to 2026-12-03
-behaviour/backcamp.csv: 328 rows, 2026-03-01 to 2026-12-03
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-03
-behaviour/chanday.csv: 973 rows, 2026-08-01 to 2026-12-03
-behaviour/funnel.csv: 9 rows, 2026-11-25 to 2026-12-03
-behaviour/funnelchan.csv: 112 rows, 2026-11-25 to 2026-12-03
+behaviour/daily.csv: 425 rows, 2025-10-06 to 2026-12-04
+behaviour/events.csv: 425 rows, 2025-10-06 to 2026-12-04
+behaviour/cohorts.csv: 425 rows, 2025-10-06 to 2026-12-04
+behaviour/purchases.csv: 126 rows, 2026-08-01 to 2026-12-04
+behaviour/paycohort.csv: 112 rows, 2026-08-15 to 2026-12-04
+behaviour/channels.csv: 196 rows, 2025-10-01 to 2026-12-04
+behaviour/paychan.csv: 51 rows, 2026-09-01 to 2026-12-04
+behaviour/backcamp.csv: 328 rows, 2026-03-01 to 2026-12-04
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-04
+behaviour/chanday.csv: 987 rows, 2026-08-01 to 2026-12-04
+behaviour/funnel.csv: 10 rows, 2026-11-25 to 2026-12-04
+behaviour/funnelchan.csv: 126 rows, 2026-11-25 to 2026-12-04
 oem/oem_monthly.csv: 69 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 22 rows, 2026-12-01 to 2026-12-03
+oem/oem_daily.csv: 31 rows, 2026-12-01 to 2026-12-04
 
 == ga
 ga_daily.csv: 17 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 951 rows
+ga_breakdowns.json: 950 rows
 
 == export
 ig_04 YT Video Log 732 rows 1 tables 0 charts
@@ -79,4 +79,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 729 videos refreshed, 15 new
 
 == sources
-sources: {'adjust': '2026-12-03', 'admin': '2026-12-02', 'ads': '2026-12-03', 'built': '2026-12-04', 'ga': '2026-12-03', 'ig': '2026-12-03', 'oem': '2026-12-03', 'yt': '2026-12-03'}
+sources: {'adjust': '2026-12-04', 'admin': '2026-12-02', 'ads': '2026-12-03', 'built': '2026-12-05', 'ga': '2026-12-03', 'ig': '2026-12-03', 'oem': '2026-12-04', 'yt': '2026-12-04'}
