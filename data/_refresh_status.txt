@@ -1,4 +1,4 @@
-Run 2026-12-05 23:55 IST  (schedule)
+Run 2026-12-06 05:58 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -26,20 +26,20 @@ Instagram data saved on 2026-12-04 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
-behaviour/daily.csv: 425 rows, 2025-10-06 to 2026-12-04
-behaviour/events.csv: 425 rows, 2025-10-06 to 2026-12-04
-behaviour/cohorts.csv: 425 rows, 2025-10-06 to 2026-12-04
-behaviour/purchases.csv: 126 rows, 2026-08-01 to 2026-12-04
-behaviour/paycohort.csv: 112 rows, 2026-08-15 to 2026-12-04
-behaviour/channels.csv: 196 rows, 2025-10-01 to 2026-12-04
-behaviour/paychan.csv: 51 rows, 2026-09-01 to 2026-12-04
-behaviour/backcamp.csv: 329 rows, 2026-03-01 to 2026-12-04
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-04
-behaviour/chanday.csv: 987 rows, 2026-08-01 to 2026-12-04
-behaviour/funnel.csv: 10 rows, 2026-11-25 to 2026-12-04
-behaviour/funnelchan.csv: 126 rows, 2026-11-25 to 2026-12-04
+behaviour/daily.csv: 426 rows, 2025-10-06 to 2026-12-05
+behaviour/events.csv: 426 rows, 2025-10-06 to 2026-12-05
+behaviour/cohorts.csv: 426 rows, 2025-10-06 to 2026-12-05
+behaviour/purchases.csv: 127 rows, 2026-08-01 to 2026-12-05
+behaviour/paycohort.csv: 113 rows, 2026-08-15 to 2026-12-05
+behaviour/channels.csv: 197 rows, 2025-10-01 to 2026-12-05
+behaviour/paychan.csv: 52 rows, 2026-09-01 to 2026-12-05
+behaviour/backcamp.csv: 331 rows, 2026-03-01 to 2026-12-05
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-05
+behaviour/chanday.csv: 1003 rows, 2026-08-01 to 2026-12-05
+behaviour/funnel.csv: 11 rows, 2026-11-25 to 2026-12-05
+behaviour/funnelchan.csv: 142 rows, 2026-11-25 to 2026-12-05
 oem/oem_monthly.csv: 69 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 31 rows, 2026-12-01 to 2026-12-04
+oem/oem_daily.csv: 38 rows, 2026-12-01 to 2026-12-05
 
 == ga
 ga_daily.csv: 18 days
@@ -79,4 +79,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 732 videos refreshed, 18 new
 
 == sources
-sources: {'adjust': '2026-12-04', 'admin': '2026-12-02', 'ads': '2026-12-03', 'built': '2026-12-05', 'ga': '2026-12-04', 'ig': '2026-12-03', 'oem': '2026-12-04', 'yt': '2026-12-04'}
+sources: {'adjust': '2026-12-05', 'admin': '2026-12-02', 'ads': '2026-12-03', 'built': '2026-12-06', 'ga': '2026-12-04', 'ig': '2026-12-03', 'oem': '2026-12-05', 'yt': '2026-12-05'}
