@@ -1,6 +1,6 @@
 network,month,campaign_network,installs,first_reinstalls,reattributions,sessions,daus,uninstalls,retention_rate_d1,retention_rate_d7,time_spent_per_user_d0
 Affiliate,2026-11,LitmusMedia_VIVO,10,0,1,22,0.6333,0,0.3636,0.0909,20.0
-Ai Markit Partner,2026-11,SDKOPCOD,1830,38,70,3680,92.5667,1099,0.1432,0.0286,799.0
+Ai Markit Partner,2026-11,SDKOPCOD,1830,38,70,3680,92.5667,1099,0.1432,0.0285,799.0
 Oppo Affinity,2025-12,OppoAffinity,9589,0,8,11671,354.7742,0,0.0304,0.0085,10.0
 Oppo Affinity,2026-01,OppoAffinity,55735,0,197,73445,2206.4516,3,0.0297,0.0098,15.0
 Oppo Affinity,2026-01,Oppo_Affinity,5256,0,32,6435,194.6452,0,0.0227,0.0062,14.0
@@ -21,7 +21,7 @@ Oppo Affinity,2026-08,OppoAffinity,1,2,0,6912,208.6129,755,0.0,0.0,0.0
 Oppo Affinity,2026-08,Oppo_Affinity,0,2,0,2487,73.6774,269,0.0,0.0,0.0
 Oppo Affinity,2026-09,OppoAffinity,12,4,0,4977,154.5,470,0.0,0.0,0.0
 Oppo Affinity,2026-09,Oppo_Affinity,0,0,0,1605,49.0333,166,0.0,0.0,0.0
-Oppo Affinity,2026-10,OppoAffinity,13,0,0,3815,115.0968,290,0.0,0.0,0.0
+Oppo Affinity,2026-10,OppoAffinity,13,0,0,3816,115.129,290,0.0,0.0,0.0
 Oppo Affinity,2026-10,Oppo_Affinity,0,2,0,1182,33.5484,69,0.0,0.0,0.0
 Oppo Affinity,2026-11,OppoAffinity,3,3,0,2786,85.9333,141,0.0,0.0,0.0
 Oppo Affinity,2026-11,Oppo_Affinity,0,0,0,775,24.2,40,0.0,0.0,0.0
@@ -40,8 +40,8 @@ Transsion Holdings,2026-08,transsion_pai,1,2,0,1787,53.8065,228,0.0,0.0,216.0
 Transsion Holdings,2026-09,Transsion,0,0,0,4,0.1333,0,0.0,0.0,0.0
 Transsion Holdings,2026-09,transsion_pai,0,0,0,1129,34.7333,104,0.0,0.0,0.0
 Transsion Holdings,2026-10,Transsion,0,0,0,2,0.0645,1,0.0,0.0,0.0
-Transsion Holdings,2026-10,transsion_pai,0,0,0,748,22.6129,84,0.0,0.0,0.0
-Transsion Holdings,2026-11,transsion_pai,0,1,0,510,15.9333,35,0.0,0.0,0.0
+Transsion Holdings,2026-10,transsion_pai,0,0,0,750,22.6452,84,0.0,0.0,0.0
+Transsion Holdings,2026-11,transsion_pai,0,1,0,511,15.9667,35,0.0,0.0,0.0
 Vivo Affinity,2025-12,Affinity_Vivo,10805,0,57,12359,375.9355,0,0.0161,0.0035,21.0
 Vivo Affinity,2026-01,Affinity_Vivo,6386,0,39,8495,259.0323,1,0.0135,0.007,15.0
 Vivo Affinity,2026-02,Affinity_Vivo,287,0,0,1458,47.5,0,0.0105,0.0105,10.0
@@ -53,7 +53,7 @@ Vivo Affinity,2026-07,Affinity_Vivo,0,0,0,65,2.0323,8,0.0,0.0,0.0
 Vivo Affinity,2026-08,Affinity_Vivo,0,0,0,38,1.1935,3,0.0,0.0,0.0
 Vivo Affinity,2026-09,Affinity_Vivo,0,0,0,31,1.0333,3,0.0,0.0,0.0
 Vivo Affinity,2026-10,Affinity_Vivo,0,0,0,28,0.7742,2,0.0,0.0,0.0
-Vivo Affinity,2026-11,Affinity_Vivo,1650,27,32,3277,82.4667,1000,0.1249,0.0263,970.0
+Vivo Affinity,2026-11,Affinity_Vivo,1650,27,32,3277,82.4667,1000,0.1249,0.0262,970.0
 Xiaomi,2025-12,unknown,1,0,0,1,0.0323,0,0.0,0.0,0.0
 Xiaomi,2025-12,xiaomi_direct,36212,0,250,47751,1311.7097,0,0.0421,0.008,167.0
 Xiaomi,2026-01,xiaomi_direct,80082,0,673,104689,3103.0968,1,0.0264,0.0068,19.0
@@ -66,5 +66,5 @@ Xiaomi,2026-07,xiaomi_direct,0,2,0,2743,84.2903,281,0.0,0.0,0.0
 Xiaomi,2026-08,xiaomi_direct,0,0,0,1994,60.0323,124,0.0,0.0,0.0
 Xiaomi,2026-09,xiaomi_direct,0,2,0,1377,43.1667,78,0.0,0.0,0.0
 Xiaomi,2026-10,xiaomi_direct,0,0,0,996,30.1935,34,0.0,0.0,0.0
-Xiaomi,2026-11,Xiaomi,982,14,24,1633,40.0,513,0.1153,0.0331,770.0
+Xiaomi,2026-11,Xiaomi,982,14,24,1633,40.0,513,0.1153,0.0305,770.0
 Xiaomi,2026-11,xiaomi_direct,0,0,0,750,23.4667,24,0.0,0.0,0.0
