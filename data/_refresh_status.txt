@@ -1,5 +1,5 @@
-Run 2026-12-07 21:20 IST  (schedule)
-onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
+Run 2026-12-07 23:11 IST  (schedule)
+onedrive=success ads_rebuild=success ig_rebuild=failure adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,413,151 bytes
@@ -20,10 +20,31 @@ saved /tmp/eng/out.xlsx | summary rows 132 | recs 22 | ledger 1063 | suggestions
 Daily Ads workbook rebuilt from the engine files
 
 == ig
-files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-07 (status full )
-{"rows": 792, "with_insights": 792, "frozen": 704, "youtube": {"yt_videos": 751, "yt_shorts": 576, "yt_with_retention": 727, "yt_frozen": 529}, "out": "/tmp/igp/out.xlsx"}
-Instagram workbook rebuilt from the pipeline files
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 312, in _read_status
+    raise RemoteDisconnected("Remote end closed connection without"
+http.client.RemoteDisconnected: Remote end closed connection without response
 
 == adjust
 behaviour/daily.csv: 427 rows, 2025-10-06 to 2026-12-06
