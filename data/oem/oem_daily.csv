@@ -7,7 +7,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-01,Xiaomi,Xiaomi,333,5,591,443.0,169,0.1509,0.0
 2026-12-01,Xiaomi,xiaomi_direct,0,0,19,19.0,0,0.0,0.0
 2026-12-02,Ai Markit Partner,SDKOPCOD,2,0,74,57.0,6,0.0,0.0
-2026-12-02,Oppo Affinity,OppoAffinity,0,0,74,66.0,7,0.0,0.0
+2026-12-02,Oppo Affinity,OppoAffinity,0,0,75,67.0,7,0.0,0.0
 2026-12-02,Oppo Affinity,Oppo_Affinity,0,0,23,21.0,0,0.0,0.0
 2026-12-02,Transsion Holdings,transsion_pai,0,0,8,7.0,1,0.0,0.0
 2026-12-02,Vivo Affinity,Affinity_Vivo,168,8,319,235.0,87,0.0909,0.0
@@ -40,7 +40,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-06,Ai Markit Partner,SDKOPCOD,1,0,35,32.0,0,0.0,0.0
 2026-12-06,Oppo Affinity,OppoAffinity,0,0,79,74.0,0,0.0,0.0
 2026-12-06,Oppo Affinity,Oppo_Affinity,0,0,26,24.0,0,0.0,0.0
-2026-12-06,Transsion Holdings,transsion_pai,34,0,59,54.0,0,0.0909,0.0
+2026-12-06,Transsion Holdings,transsion_pai,34,0,59,54.0,0,0.0833,0.0
 2026-12-06,Vivo Affinity,Affinity_Vivo,26,0,73,63.0,0,0.0,0.0
-2026-12-06,Xiaomi,Xiaomi,78,8,203,165.0,0,0.0488,0.0
+2026-12-06,Xiaomi,Xiaomi,78,8,204,166.0,0,0.0465,0.0
 2026-12-06,Xiaomi,xiaomi_direct,0,0,25,22.0,0,0.0,0.0
