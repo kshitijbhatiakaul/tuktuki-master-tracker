@@ -1,5 +1,5 @@
-Run 2026-12-07 23:11 IST  (schedule)
-onedrive=success ads_rebuild=success ig_rebuild=failure adjust=success ga=success export=success social=success
+Run 2026-12-08 00:11 IST  (schedule)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,413,151 bytes
@@ -20,53 +20,32 @@ saved /tmp/eng/out.xlsx | summary rows 132 | recs 22 | ledger 1063 | suggestions
 Daily Ads workbook rebuilt from the engine files
 
 == ig
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
-    response = self._open(req, data)
-               ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
-    r = h.getresponse()
-        ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 312, in _read_status
-    raise RemoteDisconnected("Remote end closed connection without"
-http.client.RemoteDisconnected: Remote end closed connection without response
+files from Tuktuki Social Analytics/_pipeline: 18
+Instagram data saved on 2026-12-07 (status full )
+{"rows": 792, "with_insights": 792, "frozen": 704, "youtube": {"yt_videos": 751, "yt_shorts": 576, "yt_with_retention": 727, "yt_frozen": 529}, "out": "/tmp/igp/out.xlsx"}
+Instagram workbook rebuilt from the pipeline files
 
 == adjust
-behaviour/daily.csv: 427 rows, 2025-10-06 to 2026-12-06
-behaviour/events.csv: 427 rows, 2025-10-06 to 2026-12-06
-behaviour/cohorts.csv: 427 rows, 2025-10-06 to 2026-12-06
-behaviour/purchases.csv: 128 rows, 2026-08-01 to 2026-12-06
-behaviour/paycohort.csv: 114 rows, 2026-08-15 to 2026-12-06
-behaviour/channels.csv: 197 rows, 2025-10-01 to 2026-12-06
-behaviour/paychan.csv: 52 rows, 2026-09-01 to 2026-12-06
-behaviour/backcamp.csv: 334 rows, 2026-03-01 to 2026-12-06
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-06
-behaviour/chanday.csv: 1019 rows, 2026-08-01 to 2026-12-06
-behaviour/funnel.csv: 12 rows, 2026-11-25 to 2026-12-06
-behaviour/funnelchan.csv: 158 rows, 2026-11-25 to 2026-12-06
+behaviour/daily.csv: 428 rows, 2025-10-06 to 2026-12-07
+behaviour/events.csv: 428 rows, 2025-10-06 to 2026-12-07
+behaviour/cohorts.csv: 428 rows, 2025-10-06 to 2026-12-07
+behaviour/purchases.csv: 129 rows, 2026-08-01 to 2026-12-07
+behaviour/paycohort.csv: 115 rows, 2026-08-15 to 2026-12-07
+behaviour/channels.csv: 198 rows, 2025-10-01 to 2026-12-07
+behaviour/paychan.csv: 53 rows, 2026-09-01 to 2026-12-07
+behaviour/backcamp.csv: 337 rows, 2026-03-01 to 2026-12-07
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-07
+behaviour/chanday.csv: 1035 rows, 2026-08-01 to 2026-12-07
+behaviour/funnel.csv: 13 rows, 2026-11-25 to 2026-12-07
+behaviour/funnelchan.csv: 175 rows, 2026-11-25 to 2026-12-07
 oem/oem_monthly.csv: 69 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 45 rows, 2026-12-01 to 2026-12-06
+oem/oem_daily.csv: 52 rows, 2026-12-01 to 2026-12-07
 
 == ga
 ga_daily.csv: 20 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 951 rows
+ga_breakdowns.json: 950 rows
 
 == export
 ig_04 YT Video Log 755 rows 1 tables 0 charts
@@ -100,4 +79,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 753 videos refreshed, 16 new
 
 == sources
-sources: {'adjust': '2026-12-06', 'admin': '2026-12-02', 'ads': '2026-12-06', 'built': '2026-12-07', 'ga': '2026-12-06', 'ig': '2026-12-06', 'oem': '2026-12-06', 'yt': '2026-12-06'}
+sources: {'adjust': '2026-12-07', 'admin': '2026-12-02', 'ads': '2026-12-06', 'built': '2026-12-08', 'ga': '2026-12-06', 'ig': '2026-12-06', 'oem': '2026-12-07', 'yt': '2026-12-07'}
