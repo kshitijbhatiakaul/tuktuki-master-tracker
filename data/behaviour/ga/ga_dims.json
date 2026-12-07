@@ -465,19 +465,19 @@
 },
 {
 "dim": "country",
-"value": "Switzerland",
-"users": 23,
-"new_users": 3,
-"sessions": 12,
-"minutes_per_user": 2.1
-},
-{
-"dim": "country",
 "value": "Algeria",
 "users": 23,
 "new_users": 1,
 "sessions": 39,
 "minutes_per_user": 0.3
+},
+{
+"dim": "country",
+"value": "Switzerland",
+"users": 23,
+"new_users": 3,
+"sessions": 12,
+"minutes_per_user": 2.1
 },
 {
 "dim": "language",
