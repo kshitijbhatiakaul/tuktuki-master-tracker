@@ -1,4 +1,4 @@
-Run 2026-12-08 00:11 IST  (schedule)
+Run 2026-12-08 06:02 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
@@ -45,7 +45,7 @@ oem/oem_daily.csv: 52 rows, 2026-12-01 to 2026-12-07
 ga_daily.csv: 20 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 950 rows
+ga_breakdowns.json: 951 rows
 
 == export
 ig_04 YT Video Log 755 rows 1 tables 0 charts
