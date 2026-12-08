@@ -401,14 +401,6 @@
 },
 {
 "dim": "country",
-"value": "(not set)",
-"users": 38,
-"new_users": 38,
-"sessions": 38,
-"minutes_per_user": 1.6
-},
-{
-"dim": "country",
 "value": "Malaysia",
 "users": 38,
 "new_users": 10,
@@ -417,11 +409,11 @@
 },
 {
 "dim": "country",
-"value": "United Kingdom",
-"users": 36,
-"new_users": 15,
-"sessions": 49,
-"minutes_per_user": 6
+"value": "(not set)",
+"users": 38,
+"new_users": 38,
+"sessions": 38,
+"minutes_per_user": 1.6
 },
 {
 "dim": "country",
@@ -430,6 +422,14 @@
 "new_users": 12,
 "sessions": 33,
 "minutes_per_user": 9
+},
+{
+"dim": "country",
+"value": "United Kingdom",
+"users": 36,
+"new_users": 15,
+"sessions": 49,
+"minutes_per_user": 6
 },
 {
 "dim": "country",
@@ -585,19 +585,19 @@
 },
 {
 "dim": "language",
-"value": "hi-",
-"users": 58,
-"new_users": 48,
-"sessions": 70,
-"minutes_per_user": 13.7
-},
-{
-"dim": "language",
 "value": "ta-in",
 "users": 58,
 "new_users": 32,
 "sessions": 62,
 "minutes_per_user": 0.3
+},
+{
+"dim": "language",
+"value": "hi-",
+"users": 58,
+"new_users": 48,
+"sessions": 70,
+"minutes_per_user": 13.7
 },
 {
 "dim": "language",
@@ -769,19 +769,19 @@
 },
 {
 "dim": "os_version",
-"value": "iOS 26.5.2",
-"users": 16,
-"new_users": 6,
-"sessions": 36,
-"minutes_per_user": 27.3
-},
-{
-"dim": "os_version",
 "value": "iOS 26.6.2",
 "users": 16,
 "new_users": 5,
 "sessions": 34,
 "minutes_per_user": 19.6
+},
+{
+"dim": "os_version",
+"value": "iOS 26.5.2",
+"users": 16,
+"new_users": 6,
+"sessions": 36,
+"minutes_per_user": 27.3
 },
 {
 "dim": "os_version",
