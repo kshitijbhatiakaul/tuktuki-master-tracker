@@ -417,19 +417,19 @@
 },
 {
 "dim": "country",
-"value": "United Kingdom",
-"users": 36,
-"new_users": 15,
-"sessions": 49,
-"minutes_per_user": 6
-},
-{
-"dim": "country",
 "value": "Germany",
 "users": 36,
 "new_users": 12,
 "sessions": 33,
 "minutes_per_user": 9
+},
+{
+"dim": "country",
+"value": "United Kingdom",
+"users": 36,
+"new_users": 15,
+"sessions": 49,
+"minutes_per_user": 6
 },
 {
 "dim": "country",
