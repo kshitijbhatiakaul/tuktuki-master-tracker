@@ -653,7 +653,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-10-31,Google Ads,56,42,19,21,18,0
 2026-10-31,Google Organic Search,6,4,0,0,0,0
 2026-10-31,Influencer,435,302,136,132,127,0
-2026-10-31,Organic,200,37,10,14,12,0
+2026-10-31,Organic,201,37,10,14,12,0
 2026-10-31,ShareChat,95,65,24,20,15,0
 2026-10-31,Social Media,55,48,22,23,25,0
 2026-10-31,tuktuki,110,76,35,30,27,0
@@ -1010,7 +1010,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-06,Google Organic Search,1,0,0,0,0,0
 2026-12-06,Influencer,5,1,0,1,0,0
 2026-12-06,Oppo India OEM,5,1,0,0,0,0
-2026-12-06,Organic,186,20,0,1,5,2
+2026-12-06,Organic,187,20,0,1,5,2
 2026-12-06,ShareChat,84,59,19,14,15,11
 2026-12-06,Snapchat,12,8,3,3,3,3
 2026-12-06,Social Media,2,1,0,0,0,0
@@ -1037,7 +1037,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-08,AI Markit,3,1,0,0,0,0
 2026-12-08,Affiliate_Efra,156,33,0,1,1,1
 2026-12-08,Agami Media,84,57,14,13,10,22
-2026-12-08,Facebook,210,157,74,64,61,52
+2026-12-08,Facebook,210,158,74,64,62,53
 2026-12-08,Google Ads,139,78,40,32,26,21
 2026-12-08,Google Organic Search,1,0,0,0,0,0
 2026-12-08,Influencer,58,35,12,9,10,8
@@ -1051,3 +1051,20 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-08,Xiaomi Global,141,70,25,22,17,11
 2026-12-08,YouTube,2,0,0,0,0,0
 2026-12-08,tuktuki,29,23,19,15,11,9
+2026-12-09,AI Markit,1,1,0,0,0,0
+2026-12-09,Affiliate_Efra,156,34,5,2,0,1
+2026-12-09,Agami Media,90,79,23,20,19,38
+2026-12-09,Facebook,1633,1255,511,474,427,366
+2026-12-09,Google Ads,70,39,21,19,15,11
+2026-12-09,Google Organic Search,2,2,1,2,1,1
+2026-12-09,Influencer,147,92,34,37,35,26
+2026-12-09,OPPO国际 | OPPO Global,1,1,0,0,0,0
+2026-12-09,Oppo India OEM,475,341,162,141,125,111
+2026-12-09,Organic,207,50,16,14,10,9
+2026-12-09,ShareChat,81,61,35,27,25,21
+2026-12-09,Snapchat,5,3,4,2,3,1
+2026-12-09,Social Media,43,40,22,22,19,19
+2026-12-09,Transsion Holdings,20,2,0,0,0,0
+2026-12-09,Vivo 国际 | Vivo Global,111,81,37,36,32,29
+2026-12-09,Xiaomi Global,509,360,157,132,127,108
+2026-12-09,tuktuki,107,77,36,42,31,30

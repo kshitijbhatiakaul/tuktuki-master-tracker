@@ -401,19 +401,19 @@
 },
 {
 "dim": "country",
-"value": "United Kingdom",
-"users": 41,
-"new_users": 17,
-"sessions": 53,
-"minutes_per_user": 5.3
-},
-{
-"dim": "country",
 "value": "Germany",
 "users": 41,
 "new_users": 13,
 "sessions": 35,
 "minutes_per_user": 7.9
+},
+{
+"dim": "country",
+"value": "United Kingdom",
+"users": 41,
+"new_users": 17,
+"sessions": 53,
+"minutes_per_user": 5.3
 },
 {
 "dim": "country",
