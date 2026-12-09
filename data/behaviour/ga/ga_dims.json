@@ -417,19 +417,19 @@
 },
 {
 "dim": "country",
-"value": "Malaysia",
-"users": 38,
-"new_users": 10,
-"sessions": 51,
-"minutes_per_user": 4.1
-},
-{
-"dim": "country",
 "value": "United Kingdom",
 "users": 38,
 "new_users": 15,
 "sessions": 51,
 "minutes_per_user": 5.7
+},
+{
+"dim": "country",
+"value": "Malaysia",
+"users": 38,
+"new_users": 10,
+"sessions": 51,
+"minutes_per_user": 4.1
 },
 {
 "dim": "country",
@@ -473,11 +473,11 @@
 },
 {
 "dim": "country",
-"value": "Oman",
+"value": "Algeria",
 "users": 23,
-"new_users": 11,
-"sessions": 23,
-"minutes_per_user": 8.6
+"new_users": 1,
+"sessions": 39,
+"minutes_per_user": 0.3
 },
 {
 "dim": "language",
