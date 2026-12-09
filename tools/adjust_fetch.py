@@ -15,7 +15,9 @@ ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 TODAY = datetime.datetime.now(IST).date()
 YDAY = TODAY - datetime.timedelta(days=1)
-OEM = "Oppo Affinity,Xiaomi,Vivo Affinity,Transsion Holdings,Ai Markit Partner,Affiliate,Affiliate_Vivo,Affinity veve"
+# OEM + affiliate networks (Kshitij, 9 Dec 2026): any network whose name contains one of these (case-insensitive).
+OEM_KEYS = ["xiaomi", "vivo", "oppo", "transsion", "samsung", "affiliate", "agami", "efra", "click2commission", "popbrain", "avow",
+            "mintegral", "liftoff", "trafficstars", "advishwa", "admobs", "media infinity", "ads flicker", "performance launch pad", "affinity"]
 
 # file, dimension columns (in file order), extra filters
 SETS = [
@@ -31,8 +33,8 @@ SETS = [
     ("behaviour/chanday.csv", ["day", "channel"], {}),
     ("behaviour/funnel.csv", ["day"], {}),  # paywall funnel (events from 25 Nov 2026)
     ("behaviour/funnelchan.csv", ["day", "channel"], {}),
-    ("oem/oem_monthly.csv", ["network", "month", "campaign_network"], {"network__in": OEM}),
-    ("oem/oem_daily.csv", ["day", "network", "campaign_network"], {"network__in": OEM}),
+    ("oem/oem_monthly.csv", ["network", "month", "campaign_network"], {}),
+    ("oem/oem_daily.csv", ["day", "network", "campaign_network"], {}),
 ]
 
 
@@ -72,6 +74,9 @@ def main():
         if not got or got[0] != head:
             print(f"!! {rel}: unexpected columns {got[0][:6] if got else None} - kept the old file"); bad += 1; continue
         body = [r for r in got[1:] if r]
+        if rel.startswith("oem/"):  # keep OEM and affiliate networks only
+            ni = head.index("network")
+            body = [r for r in body if any(k in r[ni].lower() for k in OEM_KEYS)]
         if rel == "behaviour/backcamp.csv":  # keep the campaigns that actually brought users back
             i, j = head.index("reattributions"), head.index("reinstalls")
             body = [r for r in body if float(r[i] or 0) or float(r[j] or 0)]

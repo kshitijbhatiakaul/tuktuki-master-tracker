@@ -299,6 +299,7 @@
 <template data-part="pm">
   <div class="ctl">Platform <div class="seg" data-pm="plat"><button data-v="All" aria-pressed="true">All</button><button data-v="Meta">Meta</button><button data-v="Google">Google</button><button data-v="ShareChat">ShareChat</button></div><span class="muted" data-draw="mPmAsOf"></span></div>
   <div class="kpis" data-draw="mPmTiles"></div>
+    <div class="card"><h3>Installs by category</h3><p class="note">Performance · OEM · Affiliate installs · Affiliate subscribers (Kshitij's categories, 9 Dec 2026). A channel belongs to a platform when its Adjust name contains the platform name; anything containing "affiliate" counts as an affiliate install. Follows the date range.</p><div class="tw" data-draw="mCatTbl"></div></div>
   <div class="grid">
     <div class="card"><h3>Spend by platform, day by day (₹)</h3><p class="note"><span data-draw="mEstNote"></span></p><div class="legend"><span><i class="k0"></i>Meta</span><span><i class="k1"></i>Google</span><span><i class="k2"></i>ShareChat</span></div><div class="chart" data-draw="mPmSpend"></div></div>
     <div class="card"><h3>Adjust CPI and Ret CPI by month (₹)</h3><p class="note">Months in the range are dark.</p><div class="legend"><span><i class="k0"></i>Adjust CPI</span><span><i class="k1"></i>Ret CPI</span><span><i class="k2"></i>Meta CPI</span></div><div class="chart" data-draw="mPmCpi"></div></div>
@@ -381,10 +382,11 @@
 <template data-part="inflobs"><div class="obsg" data-draw="mObs" data-sec="infl"></div></template>
 <template data-part="oem_over">
   <div class="kpis" data-draw="mOemKpis"></div>
+    <div class="card"><h3>Installs by category</h3><p class="note">Performance · OEM · Affiliate installs · Affiliate subscribers (Kshitij's categories, 9 Dec 2026). A channel belongs to a platform when its Adjust name contains the platform name; anything containing "affiliate" counts as an affiliate install. Follows the date range.</p><div class="tw" data-draw="mCatTbl"></div></div>
   <div class="grid">
-    <div class="card"><h3>Installs by OEM, by month</h3><p class="note">Adjust networks: Oppo Affinity, Xiaomi, Vivo Affinity, Transsion. Months in the range are dark.</p><div class="legend" data-draw="mOemLegend"></div><div class="chart" data-draw="mOemChart" data-k="inst"></div></div>
-    <div class="card"><h3>Day-1 retention by OEM, by month</h3><div class="legend" data-draw="mOemLegend"></div><div class="chart" data-draw="mOemChart" data-k="d1"></div></div>
-    <div class="card"><h3>Installs a day in November</h3><p class="note">Day-level data exists for November 2026 (the Vivo pilot).</p><div class="legend" data-draw="mOemLegend"></div><div class="chart" data-draw="mOemChart" data-k="daily"></div></div>
+    <div class="card"><h3>Installs by OEM & affiliate group, by month</h3><p class="note">OEM brands (any Adjust network whose name contains Xiaomi, Vivo, Oppo, Transsion or Samsung) and the two affiliate groups. Months in the range are dark.</p><div class="legend" data-draw="mOemLegend"></div><div class="chart" data-draw="mOemChart" data-k="inst"></div></div>
+    <div class="card"><h3>Day-1 retention by OEM & affiliate group, by month</h3><div class="legend" data-draw="mOemLegend"></div><div class="chart" data-draw="mOemChart" data-k="d1"></div></div>
+    <div class="card"><h3>Installs a day, this month</h3><p class="note">Day-level data covers the current month.</p><div class="legend" data-draw="mOemLegend"></div><div class="chart" data-draw="mOemChart" data-k="daily"></div></div>
     <div class="card"><h3>Still active: DAU from OEM installs</h3><p class="note">Average daily active users the network is credited with, by month.</p><div class="legend" data-draw="mOemLegend"></div><div class="chart" data-draw="mOemChart" data-k="dau"></div></div>
   </div>
   <div class="card"><h3>Each OEM in the range</h3><div class="tw" data-draw="mOemTbl2"></div></div>
