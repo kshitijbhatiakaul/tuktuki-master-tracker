@@ -11,7 +11,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-02,Oppo India OEM,unknown,8,0,11,8.0,4,0.125,0.0
 2026-12-02,Transsion Holdings,transsion_pai,0,0,8,7.0,1,0.0,0.0
 2026-12-02,Vivo Affinity,Affinity_Vivo,168,8,319,235.0,87,0.0909,0.0
-2026-12-02,Xiaomi,Xiaomi,309,9,599,460.0,151,0.1384,0.0
+2026-12-02,Xiaomi,Xiaomi,309,9,599,460.0,151,0.1384,0.0208
 2026-12-02,Xiaomi,xiaomi_direct,0,0,26,25.0,1,0.0,0.0
 2026-12-03,Affiliate,LitmusMedia_VIVO,0,0,1,1.0,0,0.0,0.0
 2026-12-03,Agami Media,Agami_[Sub_Source_id],24,2,27,26.0,12,0.1538,0.0
@@ -73,7 +73,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-08,Affiliate_Efra,Efra,156,0,162,157.0,0,0.0,0.0
 2026-12-08,Agami Media,Agami_1196-011_03687_59934,27,0,34,27.0,0,0.0,0.0
 2026-12-08,Agami Media,Agami_CP,0,0,1,1.0,0,0.0,0.0
-2026-12-08,Agami Media,Agami_[Sub_Source_id],55,5,88,76.0,0,0.0,0.0
+2026-12-08,Agami Media,Agami_[Sub_Source_id],55,5,89,76.0,0,0.0,0.0
 2026-12-08,Agami Media,Agami_{Sub_Source_id},2,0,3,2.0,0,0.0,0.0
 2026-12-08,Oppo Affinity,OppoAffinity,0,0,73,66.0,0,0.0,0.0
 2026-12-08,Oppo Affinity,Oppo_Affinity,0,0,26,23.0,0,0.0,0.0
