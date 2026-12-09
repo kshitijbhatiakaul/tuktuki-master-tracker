@@ -22463,120 +22463,802 @@ day,series,category,viewers,views,hours
 2026-12-01,Zinda Hu Main,Hidden Identity,58,766,26.27
 2026-12-01,अनवर के जूते,Binge Worthy Drama,3,25,0.86
 2026-12-01,राम की अंगूठी,Binge Worthy Drama,4,29,0.69
-2026-12-02,(unnamed),Global Binge,73,151,0.68
+2026-12-02,(unnamed),Global Binge,92,184,0.78
 2026-12-02,AAkhir Kaun,Horror & Thriller,4,8,0.01
-2026-12-02,Aao Mistake Kare,Binge Worthy Drama,14,32,0.16
-2026-12-02,Accidental Wife,Hidden Identity,360,4958,161.96
+2026-12-02,Aao Mistake Kare,Binge Worthy Drama,51,232,5.45
+2026-12-02,Accidental Wife,Hidden Identity,419,5873,224.50
 2026-12-02,Agent No 1,Hidden Identity,1,55,0.72
 2026-12-02,Amma Ki Rasoi,Hidden Identity,1,23,0.70
 2026-12-02,An Affair,Horror & Thriller,7,18,0.35
 2026-12-02,An Affair With My Boss,Global Binge,4,8,0.03
-2026-12-02,Apna Waqt Aayega,Hidden Identity,360,4445,128.43
-2026-12-02,Ashwathama,Binge Worthy Drama,44,360,6.19
-2026-12-02,Baapugiri,Binge Worthy Drama,4,15,0.23
-2026-12-02,Bahubali Shiva,Revenge & Dhokha,7,31,0.45
-2026-12-02,Bas Ek Sanam Chahiye,Love Affairs,59,363,7.50
+2026-12-02,Apna Waqt Aayega,Hidden Identity,411,4972,159.05
+2026-12-02,Ashwathama,Binge Worthy Drama,51,422,7.34
+2026-12-02,Baapugiri,Binge Worthy Drama,5,20,0.35
+2026-12-02,Bahubali Shiva,Revenge & Dhokha,9,36,0.57
+2026-12-02,Bas Ek Sanam Chahiye,Love Affairs,68,479,10.20
 2026-12-02,Begum Ka Ikka,Hidden Identity,12,88,1.88
-2026-12-02,Bhoot Prakash,Horror & Thriller,10,71,4.83
+2026-12-02,Bhoot Prakash,Horror & Thriller,12,73,4.91
 2026-12-02,Bhootiya मिठाई,Horror & Thriller,7,59,1.86
 2026-12-02,Billionaire Bhabhi,Hidden Identity,5,64,1.11
 2026-12-02,Blood Contract,Global Binge,2,4,0.00
-2026-12-02,Blood Money,Revenge & Dhokha,7,41,0.83
-2026-12-02,Briyani Wala Bana Crorepati,Hidden Identity,6,24,0.32
-2026-12-02,Camouflage,Global Binge,2,4,0.00
-2026-12-02,Chalte Phirte Rishtey,Hidden Identity,37,237,11.46
-2026-12-02,Chintu Rapper,Binge Worthy Drama,3,4,0.02
+2026-12-02,Blood Money,Revenge & Dhokha,8,44,0.93
+2026-12-02,Briyani Wala Bana Crorepati,Hidden Identity,8,28,0.32
+2026-12-02,Camouflage,Global Binge,3,5,0.00
+2026-12-02,Chalte Phirte Rishtey,Hidden Identity,43,278,12.54
+2026-12-02,Chintu Rapper,Binge Worthy Drama,4,5,0.02
 2026-12-02,Conflicted Hearts,Global Binge,3,3,0.04
-2026-12-02,Contract Marriage,Love Affairs,9,99,1.52
-2026-12-02,DAAYAN,Horror & Thriller,10,52,0.80
-2026-12-02,DADDY'S NEW WIFE,Horror & Thriller,99,1766,49.02
-2026-12-02,Dahleez Ke Paar,Revenge & Dhokha,14,123,2.84
-2026-12-02,Date With Senior,Love Affairs,32,78,3.53
-2026-12-02,Delhi Vs Mumbai,Love Affairs,55,969,14.52
-2026-12-02,Deva,Binge Worthy Drama,28,439,10.09
-2026-12-02,Devi,Revenge & Dhokha,62,533,16.16
-2026-12-02,Dhokebaaz दुल्हन,Hidden Identity,9,27,5.69
-2026-12-02,Dil Aur Daulat,Love Affairs,8,50,0.63
-2026-12-02,Double Trouble,Hidden Identity,165,2835,72.84
-2026-12-02,Dude,Binge Worthy Drama,2,5,0.13
-2026-12-02,Duty Or Desire,Global Binge,2,2,0.01
-2026-12-02,Ek Raat ,Revenge & Dhokha,8,25,0.51
-2026-12-02,Flat No 402,Horror & Thriller,6,55,1.62
-2026-12-02,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,8,8,0.02
+2026-12-02,Contract Marriage,Love Affairs,9,101,1.55
+2026-12-02,DAAYAN,Horror & Thriller,11,76,1.56
+2026-12-02,DADDY'S NEW WIFE,Horror & Thriller,118,2219,64.19
+2026-12-02,Dahleez Ke Paar,Revenge & Dhokha,17,162,3.85
+2026-12-02,Date With Senior,Love Affairs,39,88,3.55
+2026-12-02,Delhi Vs Mumbai,Love Affairs,70,1275,27.57
+2026-12-02,Destined To Be,Global Binge,1,3,0.01
+2026-12-02,Deva,Binge Worthy Drama,32,480,10.91
+2026-12-02,Devi,Revenge & Dhokha,74,618,18.91
+2026-12-02,Dhokebaaz दुल्हन,Hidden Identity,10,37,5.69
+2026-12-02,Dil Aur Daulat,Love Affairs,9,84,1.19
+2026-12-02,Double Trouble,Hidden Identity,189,3355,102.62
+2026-12-02,Dude,Binge Worthy Drama,5,14,0.17
+2026-12-02,Duty Or Desire,Global Binge,4,7,0.02
+2026-12-02,Ek Raat ,Revenge & Dhokha,10,53,1.09
+2026-12-02,Flat No 402,Horror & Thriller,7,56,1.63
+2026-12-02,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,11,11,0.04
+2026-12-02,GUPSHUP AT TUKTUKI ft. PRIYA SINGH,Gupshup At Tuktuki,1,1,0.01
+2026-12-02,GUPSHUP AT TUKTUKI ft. SACHIN KATHURIYA,Gupshup At Tuktuki,1,1,9.03
 2026-12-02,GUPSHUP AT TUKTUKI ft. SUNITA AHUJA,Gupshup At Tuktuki,1,1,0.00
-2026-12-02,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,43,46,1.34
-2026-12-02,Gangaputra Bhishm,Binge Worthy Drama,94,518,13.49
+2026-12-02,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,51,55,2.38
+2026-12-02,Gangaputra Bhishm,Binge Worthy Drama,108,580,26.30
 2026-12-02,Gathaan,Love Affairs,1,28,0.02
-2026-12-02,Geetu Parmar,Gupshup At Tuktuki,3,3,0.03
+2026-12-02,Geetu Parmar,Gupshup At Tuktuki,4,4,0.04
 2026-12-02,Good Couple,Binge Worthy Drama,2,4,0.00
-2026-12-02,Gupshup At Tuktuki ft. Ajaz Khan,Gupshup At Tuktuki,55,64,4.37
+2026-12-02,Gupshup At Tuktuki ft. Ajaz Khan,Gupshup At Tuktuki,55,66,4.37
 2026-12-02,Gupshup at Tuktuki ft. Rachit × Rohan,Gupshup At Tuktuki,6,6,0.00
-2026-12-02,HERO BETA BAAP MECHANIC,Hidden Identity,26,395,10.78
+2026-12-02,HERO BETA BAAP MECHANIC,Hidden Identity,30,435,11.87
 2026-12-02,Help！I'm falling in love with my rude CEO,Global Binge,2,6,0.07
-2026-12-02,Hisaab Barabar,Hidden Identity,114,1994,43.80
+2026-12-02,Hisaab Barabar,Hidden Identity,133,2400,50.87
 2026-12-02,Honey Gold,Global Binge,2,3,0.02
 2026-12-02,Hua Ishq Me Fanaa,Love Affairs,19,53,0.52
-2026-12-02,Hubahu,Binge Worthy Drama,178,3062,83.95
-2026-12-02,I Think My Wife Wants To Kill Me,Global Binge,21,95,1.42
-2026-12-02,I Think My Wife Wants To Kill Me S2,Global Binge,13,22,0.22
-2026-12-02,Inspector Abhimanyu,Revenge & Dhokha,5,68,2.89
-2026-12-02,Iski Topi Uske Sar,Binge Worthy Drama,14,31,0.31
+2026-12-02,Hubahu,Binge Worthy Drama,225,3746,111.86
+2026-12-02,I Think My Wife Wants To Kill Me,Global Binge,25,106,1.55
+2026-12-02,I Think My Wife Wants To Kill Me S2,Global Binge,15,24,0.22
+2026-12-02,Inspector Abhimanyu,Revenge & Dhokha,7,91,3.61
+2026-12-02,Iski Topi Uske Sar,Binge Worthy Drama,17,36,0.35
 2026-12-02,Jersey No.7,Binge Worthy Drama,3,3,0.00
+2026-12-02,KALA GORA,Hidden Identity,1,3,0.02
 2026-12-02,Kaatil Dulhan,Horror & Thriller,9,83,1.66
-2026-12-02,Kaju Katli,Love Affairs,7,75,2.38
-2026-12-02,Kidnapped,Revenge & Dhokha,10,90,2.54
+2026-12-02,Kaju Katli,Love Affairs,9,114,3.38
+2026-12-02,Kidnapped,Revenge & Dhokha,11,121,3.39
 2026-12-02,Killer,Horror & Thriller,3,43,0.92
-2026-12-02,Life Ka Replay,Revenge & Dhokha,76,648,16.99
-2026-12-02,Lift Wala Love,Love Affairs,6,46,0.86
+2026-12-02,Life Ka Replay,Revenge & Dhokha,90,819,34.19
+2026-12-02,Lift Wala Love,Love Affairs,7,47,0.86
 2026-12-02,Loan Trap,Binge Worthy Drama,2,4,0.01
 2026-12-02,Lottery,Binge Worthy Drama,4,42,1.56
 2026-12-02,Love Lies and Bloodline,Global Binge,5,7,0.05
 2026-12-02,Love's Perfect Crime,Global Binge,1,1,0.00
-2026-12-02,MERE PAPA THE KING,Hidden Identity,6,96,1.47
-2026-12-02,MOSCOW TO MUZAFFARPUR,Love Affairs,14,101,2.15
-2026-12-02,Madanika,Horror & Thriller,343,5950,166.15
+2026-12-02,MERE PAPA THE KING,Hidden Identity,6,113,1.75
+2026-12-02,MOSCOW TO MUZAFFARPUR,Love Affairs,16,134,3.00
+2026-12-02,Madanika,Horror & Thriller,433,7844,257.88
 2026-12-02,Maidam,Binge Worthy Drama,2,5,0.00
 2026-12-02,Main Waapas Nahi Aaunga,Hidden Identity,2,18,0.62
-2026-12-02,Married To My Brother's Ex,Global Binge,2,5,0.01
+2026-12-02,Married To My Brother's Ex,Global Binge,3,6,0.01
 2026-12-02,Mera Naam Pyaar,Love Affairs,5,28,0.65
 2026-12-02,Mera Pyaar,Hidden Identity,4,14,0.17
-2026-12-02,Meri Biwi Ki Shaadi,Binge Worthy Drama,157,718,19.18
-2026-12-02,Meri Shadi Karwao,Binge Worthy Drama,4,8,0.03
+2026-12-02,Meri Biwi Ki Shaadi,Binge Worthy Drama,157,734,19.61
+2026-12-02,Meri Shadi Karwao,Binge Worthy Drama,6,10,0.03
 2026-12-02,Mission Bahugiri,Binge Worthy Drama,4,6,0.06
-2026-12-02,Mission Ishq,Love Affairs,4,14,0.78
-2026-12-02,Modern Parivar,Binge Worthy Drama,11,15,0.11
+2026-12-02,Mission Ishq,Love Affairs,5,15,0.78
+2026-12-02,Modern Parivar,Binge Worthy Drama,15,29,0.13
 2026-12-02,My Husband's Secret Wife,Revenge & Dhokha,9,26,0.57
 2026-12-02,Na Jane kyu,Love Affairs,2,6,0.13
-2026-12-02,Nadaan Parindey,Hidden Identity,9,105,2.08
+2026-12-02,Nadaan Parindey,Hidden Identity,11,172,3.24
 2026-12-02,"One Night, One Forever",Global Binge,9,32,0.62
-2026-12-02,One in a million,Love Affairs,3,7,0.02
-2026-12-02,PREGNANT WITH MY ENEMY,Revenge & Dhokha,3,17,0.42
-2026-12-02,Project Astra,Binge Worthy Drama,10,43,0.91
-2026-12-02,Psychopath,Horror & Thriller,19,218,5.72
-2026-12-02,Pyaar Ka Face Value,Love Affairs,21,61,1.31
-2026-12-02,Raju Taskar,Binge Worthy Drama,3,28,0.77
+2026-12-02,One in a million,Love Affairs,4,9,0.02
+2026-12-02,PREGNANT WITH MY ENEMY,Revenge & Dhokha,4,21,0.42
+2026-12-02,Project Astra,Binge Worthy Drama,29,128,3.82
+2026-12-02,Psychopath,Horror & Thriller,26,252,13.02
+2026-12-02,Pyaar Ka Face Value,Love Affairs,28,74,1.33
+2026-12-02,Raju Taskar,Binge Worthy Drama,6,43,1.05
 2026-12-02,Rakshak,Revenge & Dhokha,3,16,0.26
-2026-12-02,Ram Siya Ram,Binge Worthy Drama,47,195,4.55
+2026-12-02,Ram Siya Ram,Binge Worthy Drama,51,240,5.31
 2026-12-02,Ravana,Horror & Thriller,5,43,1.80
 2026-12-02,Runaway Bride,Global Binge,2,2,0.02
 2026-12-02,Sajna Savdhan,Revenge & Dhokha,4,12,0.07
 2026-12-02,Salaam India,Binge Worthy Drama,2,18,0.37
-2026-12-02,Secret Billionaire,Hidden Identity,12,43,0.60
-2026-12-02,Secret Manager,Hidden Identity,5,16,0.17
-2026-12-02,Selfie With Musibat,Binge Worthy Drama,3,42,1.34
+2026-12-02,Secret Billionaire,Hidden Identity,13,49,0.68
+2026-12-02,Secret Manager,Hidden Identity,6,17,0.25
+2026-12-02,Selfie With Musibat,Binge Worthy Drama,4,44,1.34
 2026-12-02,Singhaasan,Revenge & Dhokha,2,2,0.01
-2026-12-02,Sonam Bewafa Hai,Revenge & Dhokha,9,36,0.57
-2026-12-02,Tara Hates Tahir,Love Affairs,2,12,0.30
+2026-12-02,Sonam Bewafa Hai,Revenge & Dhokha,10,37,0.57
+2026-12-02,Tara Hates Tahir,Love Affairs,3,41,1.11
 2026-12-02,Tedha Medha Pyaar,Love Affairs,5,7,0.04
-2026-12-02,The Billionaire's Vow,Global Binge,9,17,0.15
+2026-12-02,The Billionaire's Vow,Global Binge,11,19,0.16
 2026-12-02,The Crown,Global Binge,2,6,0.07
 2026-12-02,The Mind,Horror & Thriller,1,1,0.03
-2026-12-02,The Rise Of Kalicharan,Binge Worthy Drama,2,2,0.00
+2026-12-02,The Rise Of Kalicharan,Binge Worthy Drama,2,10,0.26
 2026-12-02,The Sarkari Karyalay,Binge Worthy Drama,4,13,0.16
-2026-12-02,Viral Zindgi,Binge Worthy Drama,1,1,0.00
+2026-12-02,Viral Zindgi,Binge Worthy Drama,2,5,0.09
 2026-12-02,Virtual Match,Revenge & Dhokha,2,7,0.04
 2026-12-02,Woh Saat Din,Horror & Thriller,6,52,1.14
-2026-12-02,Zero Balance Ishq,Love Affairs,5,43,0.88
-2026-12-02,Zinda Hu Main,Hidden Identity,40,574,9.84
+2026-12-02,Zero Balance Ishq,Love Affairs,6,44,0.88
+2026-12-02,Zinda Hu Main,Hidden Identity,41,606,10.47
 2026-12-02,अनवर के जूते,Binge Worthy Drama,1,28,0.86
 2026-12-02,राम की अंगूठी,Binge Worthy Drama,6,27,1.68
+2026-12-03,(unnamed),Global Binge,55,164,0.95
+2026-12-03,AAkhir Kaun,Horror & Thriller,2,2,0.00
+2026-12-03,Aao Mistake Kare,Binge Worthy Drama,133,721,23.83
+2026-12-03,Accidental Wife,Hidden Identity,254,3857,140.59
+2026-12-03,Agent No 1,Hidden Identity,2,2,0.00
+2026-12-03,Amma Ki Rasoi,Hidden Identity,3,18,0.47
+2026-12-03,An Affair,Horror & Thriller,3,23,0.16
+2026-12-03,An Affair With My Boss,Global Binge,1,1,0.01
+2026-12-03,Apna Waqt Aayega,Hidden Identity,229,3211,111.41
+2026-12-03,Ashwathama,Binge Worthy Drama,34,154,7.48
+2026-12-03,Baapugiri,Binge Worthy Drama,2,7,0.15
+2026-12-03,Bahubali Shiva,Revenge & Dhokha,2,2,0.04
+2026-12-03,Bas Ek Sanam Chahiye,Love Affairs,52,425,11.26
+2026-12-03,Begum Ka Ikka,Hidden Identity,12,108,1.84
+2026-12-03,Bhoot Prakash,Horror & Thriller,5,21,0.43
+2026-12-03,Bhootiya मिठाई,Horror & Thriller,4,71,2.04
+2026-12-03,Billionaire Bhabhi,Hidden Identity,7,28,0.63
+2026-12-03,Blood Money,Revenge & Dhokha,4,7,0.06
+2026-12-03,Bloodline,Revenge & Dhokha,2,13,0.04
+2026-12-03,Briyani Wala Bana Crorepati,Hidden Identity,6,54,1.12
+2026-12-03,Camouflage,Global Binge,7,9,0.05
+2026-12-03,Chalte Phirte Rishtey,Hidden Identity,22,207,6.19
+2026-12-03,Chintu Rapper,Binge Worthy Drama,1,3,0.11
+2026-12-03,Chor Chor Mausare Bhai,Binge Worthy Drama,1,1,0.00
+2026-12-03,Conflicted Hearts,Global Binge,2,3,0.00
+2026-12-03,Contract Marriage,Love Affairs,7,76,15.33
+2026-12-03,DAAYAN,Horror & Thriller,4,26,1.11
+2026-12-03,DADDY'S NEW WIFE,Horror & Thriller,64,1045,50.96
+2026-12-03,Dahleez Ke Paar,Revenge & Dhokha,14,88,1.69
+2026-12-03,Date With Senior,Love Affairs,18,243,2.63
+2026-12-03,Delhi Vs Mumbai,Love Affairs,36,599,12.99
+2026-12-03,Destined To Be,Global Binge,4,4,0.00
+2026-12-03,Deva,Binge Worthy Drama,16,328,9.19
+2026-12-03,Devi,Revenge & Dhokha,68,832,30.09
+2026-12-03,Dhokebaaz दुल्हन,Hidden Identity,6,42,1.07
+2026-12-03,Dil Aur Daulat,Love Affairs,18,135,2.71
+2026-12-03,Double Trouble,Hidden Identity,86,1235,33.78
+2026-12-03,Dude,Binge Worthy Drama,7,118,1.59
+2026-12-03,Dushyant Kukreja,Gupshup At Tuktuki,1,1,0.00
+2026-12-03,Duty Or Desire,Global Binge,3,6,0.05
+2026-12-03,Ek Raat ,Revenge & Dhokha,2,33,1.01
+2026-12-03,Flat No 402,Horror & Thriller,7,24,0.80
+2026-12-03,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,7,7,0.65
+2026-12-03,GUPSHUP AT TUKTUKI ft. PRIYA SINGH,Gupshup At Tuktuki,1,1,0.02
+2026-12-03,GUPSHUP AT TUKTUKI ft. SUNITA AHUJA,Gupshup At Tuktuki,3,7,0.07
+2026-12-03,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,21,22,3.59
+2026-12-03,Gangaputra Bhishm,Binge Worthy Drama,46,506,12.31
+2026-12-03,Gathaan,Love Affairs,3,32,1.12
+2026-12-03,Geetu Parmar,Gupshup At Tuktuki,2,2,0.02
+2026-12-03,Good Couple,Binge Worthy Drama,3,3,0.04
+2026-12-03,Gupshup At Tuktuki ft. Ajaz Khan,Gupshup At Tuktuki,2,2,0.00
+2026-12-03,Gupshup at Tuktuki ft. Rachit × Rohan,Gupshup At Tuktuki,3,3,0.00
+2026-12-03,HERO BETA BAAP MECHANIC,Hidden Identity,17,91,1.96
+2026-12-03,Help！I'm falling in love with my rude CEO,Global Binge,5,14,0.25
+2026-12-03,Hisaab Barabar,Hidden Identity,84,1460,51.36
+2026-12-03,Honey Gold,Global Binge,2,3,0.02
+2026-12-03,Hua Ishq Me Fanaa,Love Affairs,9,26,0.18
+2026-12-03,Hubahu,Binge Worthy Drama,119,1808,60.13
+2026-12-03,I Think My Wife Wants To Kill Me,Global Binge,21,104,1.13
+2026-12-03,I Think My Wife Wants To Kill Me S2,Global Binge,13,35,0.25
+2026-12-03,Inspector Abhimanyu,Revenge & Dhokha,6,30,0.57
+2026-12-03,Iski Topi Uske Sar,Binge Worthy Drama,9,47,1.59
+2026-12-03,Jersey No.7,Binge Worthy Drama,1,1,0.00
+2026-12-03,KALA GORA,Hidden Identity,3,60,1.92
+2026-12-03,Kaatil Dulhan,Horror & Thriller,4,10,0.08
+2026-12-03,Kaju Katli,Love Affairs,6,43,0.58
+2026-12-03,Karn,Binge Worthy Drama,85,407,12.47
+2026-12-03,Kidnapped,Revenge & Dhokha,5,7,0.03
+2026-12-03,Killer,Horror & Thriller,2,4,0.00
+2026-12-03,Life Ka Replay,Revenge & Dhokha,55,724,35.99
+2026-12-03,Lift Wala Love,Love Affairs,3,38,1.25
+2026-12-03,Loan Trap,Binge Worthy Drama,2,4,0.02
+2026-12-03,Lottery,Binge Worthy Drama,2,3,0.00
+2026-12-03,Love Lies and Bloodline,Global Binge,2,2,0.00
+2026-12-03,Love Me Or I Die,Global Binge,2,2,0.01
+2026-12-03,Love's Perfect Crime,Global Binge,1,2,0.01
+2026-12-03,MERE PAPA THE KING,Hidden Identity,6,14,0.26
+2026-12-03,MOSCOW TO MUZAFFARPUR,Love Affairs,6,36,0.99
+2026-12-03,Madanika,Horror & Thriller,260,3422,100.62
+2026-12-03,Maidam,Binge Worthy Drama,3,4,0.03
+2026-12-03,Main Waapas Nahi Aaunga,Hidden Identity,2,48,1.28
+2026-12-03,Married To My Brother's Ex,Global Binge,1,1,0.00
+2026-12-03,Marry the Wrong Bride,Global Binge,1,1,0.00
+2026-12-03,Mera Naam Pyaar,Love Affairs,3,6,0.59
+2026-12-03,Mera Pyaar,Hidden Identity,3,5,0.03
+2026-12-03,Meri Biwi Ki Shaadi,Binge Worthy Drama,7,58,1.41
+2026-12-03,Meri Shadi Karwao,Binge Worthy Drama,2,12,0.21
+2026-12-03,Mission Bahugiri,Binge Worthy Drama,5,37,0.96
+2026-12-03,Mission Ishq,Love Affairs,4,60,2.43
+2026-12-03,Modern Parivar,Binge Worthy Drama,6,7,0.05
+2026-12-03,My Husband's Secret Wife,Revenge & Dhokha,8,35,1.14
+2026-12-03,Na Jane kyu,Love Affairs,7,125,3.07
+2026-12-03,Nadaan Parindey,Hidden Identity,15,104,1.64
+2026-12-03,"One Night, One Forever",Global Binge,7,31,0.41
+2026-12-03,One in a million,Love Affairs,2,2,0.00
+2026-12-03,PREGNANT WITH MY ENEMY,Revenge & Dhokha,3,11,0.08
+2026-12-03,Project Astra,Binge Worthy Drama,54,333,23.77
+2026-12-03,Psychopath,Horror & Thriller,22,57,1.03
+2026-12-03,Pyaar Ka Face Value,Love Affairs,24,151,4.45
+2026-12-03,Raju Taskar,Binge Worthy Drama,19,167,4.33
+2026-12-03,Rakshak,Revenge & Dhokha,4,20,1.20
+2026-12-03,Ram Siya Ram,Binge Worthy Drama,47,154,3.00
+2026-12-03,Ravana,Horror & Thriller,5,17,0.04
+2026-12-03,Runaway Bride,Global Binge,5,9,0.05
+2026-12-03,Sajna Savdhan,Revenge & Dhokha,4,19,0.37
+2026-12-03,Salaam India,Binge Worthy Drama,4,19,0.40
+2026-12-03,Sandesha,Revenge & Dhokha,1,3,0.55
+2026-12-03,Secret Billionaire,Hidden Identity,4,39,1.08
+2026-12-03,Secret Manager,Hidden Identity,5,53,1.31
+2026-12-03,Selfie With Musibat,Binge Worthy Drama,3,6,0.34
+2026-12-03,Singhaasan,Revenge & Dhokha,4,5,0.02
+2026-12-03,Sonam Bewafa Hai,Revenge & Dhokha,3,18,0.18
+2026-12-03,Tara Hates Tahir,Love Affairs,13,82,1.78
+2026-12-03,Tedha Medha Pyaar,Love Affairs,7,14,0.13
+2026-12-03,The Billionaire's Vow,Global Binge,12,38,3.51
+2026-12-03,The Billionarie's Lost Love,Global Binge,2,2,0.00
+2026-12-03,The Crown,Global Binge,2,4,0.00
+2026-12-03,The Mind,Horror & Thriller,3,22,0.70
+2026-12-03,The Rise Of Kalicharan,Binge Worthy Drama,2,10,0.28
+2026-12-03,The Sarkari Karyalay,Binge Worthy Drama,5,12,0.13
+2026-12-03,Viral Zindgi,Binge Worthy Drama,1,3,0.06
+2026-12-03,Virtual Match,Revenge & Dhokha,1,2,0.02
+2026-12-03,Woh Saat Din,Horror & Thriller,3,29,0.50
+2026-12-03,Zero Balance Ishq,Love Affairs,2,6,0.24
+2026-12-03,Zinda Hu Main,Hidden Identity,46,684,10.95
+2026-12-03,राम की अंगूठी,Binge Worthy Drama,4,37,1.16
+2026-12-04,(unnamed),Global Binge,32,67,0.35
+2026-12-04,AAkhir Kaun,Horror & Thriller,4,12,0.05
+2026-12-04,Aao Mistake Kare,Binge Worthy Drama,54,384,10.07
+2026-12-04,Accidental Wife,Hidden Identity,129,1383,35.69
+2026-12-04,Agent No 1,Hidden Identity,2,3,0.00
+2026-12-04,Amma Ki Rasoi,Hidden Identity,5,14,0.23
+2026-12-04,An Affair,Horror & Thriller,11,24,0.30
+2026-12-04,An Affair With My Boss,Global Binge,2,2,0.02
+2026-12-04,Apna Waqt Aayega,Hidden Identity,137,2498,65.86
+2026-12-04,Ashwathama,Binge Worthy Drama,24,230,21.69
+2026-12-04,Baapugiri,Binge Worthy Drama,3,88,1.93
+2026-12-04,Bahubali Shiva,Revenge & Dhokha,1,1,0.00
+2026-12-04,Bas Ek Sanam Chahiye,Love Affairs,40,328,11.39
+2026-12-04,Begum Ka Ikka,Hidden Identity,2,20,0.51
+2026-12-04,Bhoot Prakash,Horror & Thriller,3,40,1.18
+2026-12-04,Bhootiya मिठाई,Horror & Thriller,1,33,0.73
+2026-12-04,Billionaire Bhabhi,Hidden Identity,7,12,0.05
+2026-12-04,Blood Money,Revenge & Dhokha,5,36,0.82
+2026-12-04,Bloodline,Revenge & Dhokha,2,6,0.06
+2026-12-04,Briyani Wala Bana Crorepati,Hidden Identity,3,53,1.67
+2026-12-04,Chalte Phirte Rishtey,Hidden Identity,21,268,8.22
+2026-12-04,Chintu Rapper,Binge Worthy Drama,1,1,0.06
+2026-12-04,Chor Chor Mausare Bhai,Binge Worthy Drama,1,1,0.00
+2026-12-04,Conflicted Hearts,Global Binge,15,32,0.36
+2026-12-04,Contract Marriage,Love Affairs,7,64,3.07
+2026-12-04,DAAYAN,Horror & Thriller,5,34,0.84
+2026-12-04,DADDY'S NEW WIFE,Horror & Thriller,32,268,12.96
+2026-12-04,Dahleez Ke Paar,Revenge & Dhokha,6,15,0.07
+2026-12-04,Date With Senior,Love Affairs,15,76,0.65
+2026-12-04,Delhi Vs Mumbai,Love Affairs,26,261,3.74
+2026-12-04,Destined To Be,Global Binge,22,113,3.00
+2026-12-04,Deva,Binge Worthy Drama,25,371,15.70
+2026-12-04,Devi,Revenge & Dhokha,48,476,18.95
+2026-12-04,Dhokebaaz दुल्हन,Hidden Identity,1,3,0.00
+2026-12-04,Dil Aur Daulat,Love Affairs,15,98,1.65
+2026-12-04,Double Trouble,Hidden Identity,52,486,13.91
+2026-12-04,Dude,Binge Worthy Drama,7,41,0.35
+2026-12-04,Dushyant Kukreja,Gupshup At Tuktuki,1,1,0.00
+2026-12-04,Ek Raat ,Revenge & Dhokha,4,10,0.11
+2026-12-04,Flat No 402,Horror & Thriller,5,41,1.11
+2026-12-04,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,12,13,0.05
+2026-12-04,GUPSHUP AT TUKTUKI ft. SACHIN KATHURIYA,Gupshup At Tuktuki,2,2,0.00
+2026-12-04,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,13,14,0.17
+2026-12-04,Gangaputra Bhishm,Binge Worthy Drama,36,153,5.19
+2026-12-04,Gathaan,Love Affairs,2,2,0.00
+2026-12-04,Geetu Parmar,Gupshup At Tuktuki,1,1,0.00
+2026-12-04,Good Couple,Binge Worthy Drama,1,1,0.01
+2026-12-04,Gupshup at Tuktuki ft. Rachit × Rohan,Gupshup At Tuktuki,2,2,0.00
+2026-12-04,HERO BETA BAAP MECHANIC,Hidden Identity,14,166,3.64
+2026-12-04,Help！I'm falling in love with my rude CEO,Global Binge,2,5,0.02
+2026-12-04,Hisaab Barabar,Hidden Identity,38,633,20.17
+2026-12-04,Honey Gold,Global Binge,1,1,0.00
+2026-12-04,Hua Ishq Me Fanaa,Love Affairs,5,17,0.17
+2026-12-04,Hubahu,Binge Worthy Drama,54,748,35.42
+2026-12-04,I Think My Wife Wants To Kill Me,Global Binge,14,61,0.99
+2026-12-04,I Think My Wife Wants To Kill Me S2,Global Binge,16,35,0.12
+2026-12-04,Inspector Abhimanyu,Revenge & Dhokha,4,9,0.21
+2026-12-04,KALA GORA,Hidden Identity,1,1,0.00
+2026-12-04,Kaatil Dulhan,Horror & Thriller,9,51,0.88
+2026-12-04,Kaju Katli,Love Affairs,8,45,2.61
+2026-12-04,Karn,Binge Worthy Drama,81,627,19.52
+2026-12-04,Kidnapped,Revenge & Dhokha,3,9,2.99
+2026-12-04,Killer,Horror & Thriller,5,24,0.40
+2026-12-04,Life Ka Replay,Revenge & Dhokha,34,244,5.80
+2026-12-04,Lift Wala Love,Love Affairs,3,17,0.32
+2026-12-04,Loan Trap,Binge Worthy Drama,6,56,1.47
+2026-12-04,Lottery,Binge Worthy Drama,1,33,1.23
+2026-12-04,Love Lies and Bloodline,Global Binge,1,1,0.00
+2026-12-04,MERE PAPA THE KING,Hidden Identity,6,124,11.14
+2026-12-04,MOSCOW TO MUZAFFARPUR,Love Affairs,3,29,0.61
+2026-12-04,Madanika,Horror & Thriller,138,1479,52.90
+2026-12-04,Maidam,Binge Worthy Drama,1,3,3.14
+2026-12-04,Main Waapas Nahi Aaunga,Hidden Identity,6,182,2.62
+2026-12-04,Married To My Brother's Ex,Global Binge,2,4,0.24
+2026-12-04,Mera Naam Pyaar,Love Affairs,1,1,0.00
+2026-12-04,Mera Pyaar,Hidden Identity,5,62,1.14
+2026-12-04,Meri Biwi Ki Shaadi,Binge Worthy Drama,7,25,0.18
+2026-12-04,Meri Shadi Karwao,Binge Worthy Drama,2,6,0.05
+2026-12-04,Mission Bahugiri,Binge Worthy Drama,2,3,0.11
+2026-12-04,Mission Ishq,Love Affairs,6,15,0.21
+2026-12-04,Modern Parivar,Binge Worthy Drama,1,22,0.34
+2026-12-04,My Husband's Secret Wife,Revenge & Dhokha,8,23,0.77
+2026-12-04,Na Jane kyu,Love Affairs,7,108,3.53
+2026-12-04,Nadaan Parindey,Hidden Identity,8,38,1.62
+2026-12-04,"One Night, One Forever",Global Binge,10,51,0.57
+2026-12-04,One in a million,Love Affairs,1,1,0.00
+2026-12-04,PREGNANT WITH MY ENEMY,Revenge & Dhokha,1,1,0.03
+2026-12-04,Project Astra,Binge Worthy Drama,14,42,0.83
+2026-12-04,Psychopath,Horror & Thriller,15,87,1.57
+2026-12-04,Pyaar Ka Face Value,Love Affairs,16,205,6.37
+2026-12-04,Raju Taskar,Binge Worthy Drama,11,84,1.80
+2026-12-04,Rakshak,Revenge & Dhokha,1,2,0.05
+2026-12-04,Ram Siya Ram,Binge Worthy Drama,21,142,3.47
+2026-12-04,Ravana,Horror & Thriller,6,12,0.16
+2026-12-04,Runaway Bride,Global Binge,5,9,0.29
+2026-12-04,Sajna Savdhan,Revenge & Dhokha,4,4,0.02
+2026-12-04,Salaam India,Binge Worthy Drama,3,113,2.81
+2026-12-04,Sandesha,Revenge & Dhokha,1,2,0.00
+2026-12-04,Secret Billionaire,Hidden Identity,7,17,0.22
+2026-12-04,Secret Manager,Hidden Identity,8,119,4.55
+2026-12-04,Sonam Bewafa Hai,Revenge & Dhokha,4,6,0.02
+2026-12-04,Tara Hates Tahir,Love Affairs,6,73,2.94
+2026-12-04,Tedha Medha Pyaar,Love Affairs,4,9,0.17
+2026-12-04,The Billionaire's Vow,Global Binge,1,4,0.02
+2026-12-04,The Billionarie's Lost Love,Global Binge,1,2,0.01
+2026-12-04,The Marriage Contract,Global Binge,2,4,0.03
+2026-12-04,The Mind,Horror & Thriller,2,16,0.46
+2026-12-04,The Rise Of Kalicharan,Binge Worthy Drama,3,37,0.96
+2026-12-04,The Sarkari Karyalay,Binge Worthy Drama,4,95,1.66
+2026-12-04,Viral Zindgi,Binge Worthy Drama,1,1,0.02
+2026-12-04,Woh Saat Din,Horror & Thriller,1,3,0.01
+2026-12-04,Zero Balance Ishq,Love Affairs,7,27,0.41
+2026-12-04,Zinda Hu Main,Hidden Identity,37,652,14.99
+2026-12-04,अनवर के जूते,Binge Worthy Drama,4,37,2.14
+2026-12-04,राम की अंगूठी,Binge Worthy Drama,4,27,0.61
+2026-12-05,(unnamed),Global Binge,31,58,3.68
+2026-12-05,AAkhir Kaun,Horror & Thriller,1,1,0.00
+2026-12-05,Aao Mistake Kare,Binge Worthy Drama,7,33,0.25
+2026-12-05,Accidental Wife,Hidden Identity,93,908,30.17
+2026-12-05,Agent No 1,Hidden Identity,2,19,0.29
+2026-12-05,Amma Ki Rasoi,Hidden Identity,1,9,0.26
+2026-12-05,An Affair,Horror & Thriller,18,82,1.79
+2026-12-05,An Affair With My Boss,Global Binge,2,5,0.00
+2026-12-05,Apna Waqt Aayega,Hidden Identity,110,1609,53.20
+2026-12-05,Ashwathama,Binge Worthy Drama,21,69,2.10
+2026-12-05,Baapugiri,Binge Worthy Drama,1,45,0.76
+2026-12-05,Bahubali Shiva,Revenge & Dhokha,1,6,0.11
+2026-12-05,Bas Ek Sanam Chahiye,Love Affairs,25,123,2.70
+2026-12-05,Begum Ka Ikka,Hidden Identity,4,32,0.43
+2026-12-05,Bhoot Prakash,Horror & Thriller,1,3,0.01
+2026-12-05,Bhootiya मिठाई,Horror & Thriller,2,16,0.52
+2026-12-05,Billionaire Bhabhi,Hidden Identity,2,6,0.15
+2026-12-05,Blood Money,Revenge & Dhokha,2,30,1.46
+2026-12-05,Bloodline,Revenge & Dhokha,2,3,0.00
+2026-12-05,Briyani Wala Bana Crorepati,Hidden Identity,3,23,0.60
+2026-12-05,Chalte Phirte Rishtey,Hidden Identity,15,199,5.31
+2026-12-05,Conflicted Hearts,Global Binge,65,261,5.21
+2026-12-05,Contract Marriage,Love Affairs,8,60,2.22
+2026-12-05,DAAYAN,Horror & Thriller,6,46,1.20
+2026-12-05,DADDY'S NEW WIFE,Horror & Thriller,25,184,4.68
+2026-12-05,Dahleez Ke Paar,Revenge & Dhokha,7,21,0.10
+2026-12-05,Date With Senior,Love Affairs,21,50,0.30
+2026-12-05,Delhi Vs Mumbai,Love Affairs,18,125,1.38
+2026-12-05,Destined To Be,Global Binge,29,145,2.61
+2026-12-05,Deva,Binge Worthy Drama,19,244,8.03
+2026-12-05,Devi,Revenge & Dhokha,48,620,19.92
+2026-12-05,Dhokebaaz दुल्हन,Hidden Identity,3,3,0.00
+2026-12-05,Dil Aur Daulat,Love Affairs,8,75,2.09
+2026-12-05,Double Trouble,Hidden Identity,26,367,6.72
+2026-12-05,Dude,Binge Worthy Drama,7,8,0.03
+2026-12-05,Dushyant Kukreja,Gupshup At Tuktuki,1,1,0.00
+2026-12-05,Duty Or Desire,Global Binge,3,3,0.00
+2026-12-05,Flat No 402,Horror & Thriller,5,60,1.81
+2026-12-05,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,1,1,0.01
+2026-12-05,GUPSHUP AT TUKTUKI ft. PRIYA SINGH,Gupshup At Tuktuki,1,1,0.00
+2026-12-05,GUPSHUP AT TUKTUKI ft. SACHIN KATHURIYA,Gupshup At Tuktuki,1,1,0.01
+2026-12-05,GUPSHUP AT TUKTUKI ft. SUNITA AHUJA,Gupshup At Tuktuki,2,4,0.02
+2026-12-05,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,17,18,4.90
+2026-12-05,Gangaputra Bhishm,Binge Worthy Drama,30,229,8.96
+2026-12-05,Gathaan,Love Affairs,3,6,0.12
+2026-12-05,Geetu Parmar,Gupshup At Tuktuki,1,1,0.00
+2026-12-05,Good Couple,Binge Worthy Drama,2,5,0.00
+2026-12-05,Gupshup At Tuktuki ft. Ajaz Khan,Gupshup At Tuktuki,1,2,0.01
+2026-12-05,Gupshup At Tuktuki ft. Brigadier (Retd.) Amul Asthana,Gupshup At Tuktuki,1,2,0.03
+2026-12-05,Gupshup at Tuktuki ft. Rachit × Rohan,Gupshup At Tuktuki,3,3,0.01
+2026-12-05,HERO BETA BAAP MECHANIC,Hidden Identity,7,128,5.17
+2026-12-05,Hisaab Barabar,Hidden Identity,34,350,6.41
+2026-12-05,Honey Gold,Global Binge,1,1,0.00
+2026-12-05,Hua Ishq Me Fanaa,Love Affairs,8,51,8.33
+2026-12-05,Hubahu,Binge Worthy Drama,57,735,26.85
+2026-12-05,I Think My Wife Wants To Kill Me,Global Binge,12,51,0.63
+2026-12-05,I Think My Wife Wants To Kill Me S2,Global Binge,8,28,0.32
+2026-12-05,Inspector Abhimanyu,Revenge & Dhokha,4,59,1.57
+2026-12-05,Jersey No.7,Binge Worthy Drama,1,1,0.00
+2026-12-05,Kaatil Dulhan,Horror & Thriller,5,32,0.58
+2026-12-05,Kaju Katli,Love Affairs,7,83,2.53
+2026-12-05,Karn,Binge Worthy Drama,60,529,12.21
+2026-12-05,Kidnapped,Revenge & Dhokha,3,15,0.05
+2026-12-05,Killer,Horror & Thriller,1,3,0.04
+2026-12-05,Life Ka Replay,Revenge & Dhokha,30,369,12.11
+2026-12-05,Lift Wala Love,Love Affairs,1,4,0.14
+2026-12-05,Loan Trap,Binge Worthy Drama,1,6,0.20
+2026-12-05,Love Lies and Bloodline,Global Binge,4,9,0.10
+2026-12-05,Love's Perfect Crime,Global Binge,2,2,0.01
+2026-12-05,MERE PAPA THE KING,Hidden Identity,4,40,0.46
+2026-12-05,MOSCOW TO MUZAFFARPUR,Love Affairs,6,90,2.43
+2026-12-05,Madanika,Horror & Thriller,128,1305,49.80
+2026-12-05,Main Waapas Nahi Aaunga,Hidden Identity,2,6,0.00
+2026-12-05,Married To My Brother's Ex,Global Binge,2,2,0.01
+2026-12-05,Marry the Wrong Bride,Global Binge,1,9,0.23
+2026-12-05,Mera Pyaar,Hidden Identity,5,67,1.38
+2026-12-05,Meri Biwi Ki Shaadi,Binge Worthy Drama,6,67,2.08
+2026-12-05,Meri Shadi Karwao,Binge Worthy Drama,3,17,0.29
+2026-12-05,Mission Bahugiri,Binge Worthy Drama,2,2,0.00
+2026-12-05,Mission Ishq,Love Affairs,5,9,0.08
+2026-12-05,Modern Parivar,Binge Worthy Drama,1,2,0.01
+2026-12-05,My Husband's Secret Wife,Revenge & Dhokha,4,14,0.39
+2026-12-05,Na Jane kyu,Love Affairs,8,134,3.13
+2026-12-05,Nadaan Parindey,Hidden Identity,4,45,1.34
+2026-12-05,"One Night, One Forever",Global Binge,6,72,0.98
+2026-12-05,One in a million,Love Affairs,1,3,0.08
+2026-12-05,PREGNANT WITH MY ENEMY,Revenge & Dhokha,1,3,0.04
+2026-12-05,Project Astra,Binge Worthy Drama,2,3,0.00
+2026-12-05,Psychopath,Horror & Thriller,16,217,4.64
+2026-12-05,Pyaar Ka Face Value,Love Affairs,17,185,6.43
+2026-12-05,Raju Taskar,Binge Worthy Drama,1,13,0.17
+2026-12-05,Ram Siya Ram,Binge Worthy Drama,10,22,0.54
+2026-12-05,Ravana,Horror & Thriller,4,13,0.15
+2026-12-05,Runaway Bride,Global Binge,2,13,0.23
+2026-12-05,Sajna Savdhan,Revenge & Dhokha,3,45,1.25
+2026-12-05,Salaam India,Binge Worthy Drama,3,48,0.79
+2026-12-05,Secret Billionaire,Hidden Identity,1,8,0.36
+2026-12-05,Secret Manager,Hidden Identity,5,11,0.04
+2026-12-05,Selfie With Musibat,Binge Worthy Drama,10,54,5.52
+2026-12-05,Sonam Bewafa Hai,Revenge & Dhokha,3,7,0.10
+2026-12-05,Tara Hates Tahir,Love Affairs,9,147,3.71
+2026-12-05,Tedha Medha Pyaar,Love Affairs,3,8,0.00
+2026-12-05,The Billionarie's Lost Love,Global Binge,1,2,0.00
+2026-12-05,The Marriage Contract,Global Binge,5,9,0.08
+2026-12-05,The Rise Of Kalicharan,Binge Worthy Drama,2,8,0.15
+2026-12-05,The Sarkari Karyalay,Binge Worthy Drama,2,54,0.82
+2026-12-05,Viral Zindgi,Binge Worthy Drama,2,4,1.40
+2026-12-05,Woh Saat Din,Horror & Thriller,3,20,0.24
+2026-12-05,Zero Balance Ishq,Love Affairs,4,30,0.62
+2026-12-05,Zinda Hu Main,Hidden Identity,33,348,12.05
+2026-12-05,अनवर के जूते,Binge Worthy Drama,3,3,0.02
+2026-12-05,राम की अंगूठी,Binge Worthy Drama,2,27,1.53
+2026-12-06,(unnamed),Global Binge,17,29,0.15
+2026-12-06,AAkhir Kaun,Horror & Thriller,1,4,0.13
+2026-12-06,Aao Mistake Kare,Binge Worthy Drama,2,12,0.71
+2026-12-06,Accidental Wife,Hidden Identity,79,797,28.96
+2026-12-06,Agent No 1,Hidden Identity,3,94,1.44
+2026-12-06,Amma Ki Rasoi,Hidden Identity,1,2,0.03
+2026-12-06,An Affair,Horror & Thriller,11,28,0.48
+2026-12-06,An Affair With My Boss,Global Binge,1,2,0.01
+2026-12-06,Apna Waqt Aayega,Hidden Identity,88,1221,41.56
+2026-12-06,Ashwathama,Binge Worthy Drama,16,60,1.03
+2026-12-06,Baapugiri,Binge Worthy Drama,2,18,1.08
+2026-12-06,Bahubali Shiva,Revenge & Dhokha,2,43,15.64
+2026-12-06,Bas Ek Sanam Chahiye,Love Affairs,22,95,2.60
+2026-12-06,Begum Ka Ikka,Hidden Identity,4,46,0.76
+2026-12-06,Bhoot Prakash,Horror & Thriller,1,1,0.00
+2026-12-06,Bhootiya मिठाई,Horror & Thriller,8,96,2.94
+2026-12-06,Billionaire Bhabhi,Hidden Identity,4,64,1.03
+2026-12-06,Blood Money,Revenge & Dhokha,2,2,0.01
+2026-12-06,Bloodline,Revenge & Dhokha,1,4,0.04
+2026-12-06,Briyani Wala Bana Crorepati,Hidden Identity,1,1,0.03
+2026-12-06,Chalte Phirte Rishtey,Hidden Identity,8,55,1.08
+2026-12-06,Chintu Rapper,Binge Worthy Drama,1,9,0.29
+2026-12-06,Conflicted Hearts,Global Binge,54,176,4.72
+2026-12-06,Contract Marriage,Love Affairs,5,35,0.54
+2026-12-06,DAAYAN,Horror & Thriller,7,57,1.14
+2026-12-06,DADDY'S NEW WIFE,Horror & Thriller,28,154,5.30
+2026-12-06,Dahleez Ke Paar,Revenge & Dhokha,5,75,2.15
+2026-12-06,Date With Senior,Love Affairs,11,27,0.07
+2026-12-06,Delhi Vs Mumbai,Love Affairs,15,218,7.48
+2026-12-06,Destined To Be,Global Binge,4,7,0.03
+2026-12-06,Deva,Binge Worthy Drama,9,77,1.53
+2026-12-06,Devi,Revenge & Dhokha,39,478,22.69
+2026-12-06,Dhokebaaz दुल्हन,Hidden Identity,3,10,0.07
+2026-12-06,Dil Aur Daulat,Love Affairs,5,72,2.24
+2026-12-06,Double Trouble,Hidden Identity,31,420,11.02
+2026-12-06,Dude,Binge Worthy Drama,4,7,0.07
+2026-12-06,Dushyant Kukreja,Gupshup At Tuktuki,1,1,0.00
+2026-12-06,Duty Or Desire,Global Binge,9,22,0.26
+2026-12-06,Ek Raat ,Revenge & Dhokha,1,1,0.00
+2026-12-06,Flat No 402,Horror & Thriller,5,28,1.25
+2026-12-06,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,6,6,0.02
+2026-12-06,GUPSHUP AT TUKTUKI ft. RACHIT ROJHA,Gupshup At Tuktuki,1,1,0.00
+2026-12-06,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,16,17,1.49
+2026-12-06,Gangaputra Bhishm,Binge Worthy Drama,19,217,9.33
+2026-12-06,Gathaan,Love Affairs,3,5,0.00
+2026-12-06,Geetu Parmar,Gupshup At Tuktuki,2,2,0.00
+2026-12-06,HERO BETA BAAP MECHANIC,Hidden Identity,1,1,0.03
+2026-12-06,Hisaab Barabar,Hidden Identity,26,588,17.54
+2026-12-06,Honey Gold,Global Binge,4,11,0.05
+2026-12-06,Hua Ishq Me Fanaa,Love Affairs,8,15,0.04
+2026-12-06,Hubahu,Binge Worthy Drama,50,674,22.38
+2026-12-06,I Think My Wife Wants To Kill Me,Global Binge,13,60,0.79
+2026-12-06,I Think My Wife Wants To Kill Me S2,Global Binge,11,29,2.82
+2026-12-06,Inspector Abhimanyu,Revenge & Dhokha,5,16,0.28
+2026-12-06,Iski Topi Uske Sar,Binge Worthy Drama,1,2,0.00
+2026-12-06,Jersey No.7,Binge Worthy Drama,1,5,0.03
+2026-12-06,Kaju Katli,Love Affairs,1,34,0.86
+2026-12-06,Karn,Binge Worthy Drama,49,351,13.76
+2026-12-06,Kidnapped,Revenge & Dhokha,3,40,1.10
+2026-12-06,Life Ka Replay,Revenge & Dhokha,28,227,5.12
+2026-12-06,Lift Wala Love,Love Affairs,3,10,0.02
+2026-12-06,Loan Trap,Binge Worthy Drama,4,8,0.00
+2026-12-06,Love Lies and Bloodline,Global Binge,11,19,0.18
+2026-12-06,MERE PAPA THE KING,Hidden Identity,5,13,18.95
+2026-12-06,MOSCOW TO MUZAFFARPUR,Love Affairs,4,9,0.09
+2026-12-06,Madanika,Horror & Thriller,97,1095,45.30
+2026-12-06,Maidam,Binge Worthy Drama,1,7,0.23
+2026-12-06,Main Waapas Nahi Aaunga,Hidden Identity,3,93,0.88
+2026-12-06,Married To My Brother's Ex,Global Binge,1,1,0.01
+2026-12-06,Marry the Wrong Bride,Global Binge,1,1,0.00
+2026-12-06,Mera Naam Pyaar,Love Affairs,1,1,0.00
+2026-12-06,Mera Pyaar,Hidden Identity,6,108,2.51
+2026-12-06,Meri Biwi Ki Shaadi,Binge Worthy Drama,3,22,0.62
+2026-12-06,Meri Shadi Karwao,Binge Worthy Drama,2,15,0.39
+2026-12-06,Mission Bahugiri,Binge Worthy Drama,1,12,0.41
+2026-12-06,Mission Ishq,Love Affairs,4,7,0.07
+2026-12-06,Modern Parivar,Binge Worthy Drama,1,1,0.00
+2026-12-06,My Husband's Secret Wife,Revenge & Dhokha,2,4,0.52
+2026-12-06,Na Jane kyu,Love Affairs,1,1,0.00
+2026-12-06,Nadaan Parindey,Hidden Identity,8,38,1.38
+2026-12-06,"One Night, One Forever",Global Binge,3,16,0.38
+2026-12-06,One in a million,Love Affairs,1,13,0.09
+2026-12-06,PREGNANT WITH MY ENEMY,Revenge & Dhokha,3,13,0.08
+2026-12-06,Project Astra,Binge Worthy Drama,2,2,0.00
+2026-12-06,Psychopath,Horror & Thriller,12,68,1.33
+2026-12-06,Pyaar Ka Face Value,Love Affairs,9,62,1.59
+2026-12-06,Rakshak,Revenge & Dhokha,2,15,1.74
+2026-12-06,Ram Siya Ram,Binge Worthy Drama,20,49,0.31
+2026-12-06,Ravana,Horror & Thriller,3,23,0.38
+2026-12-06,Sajna Savdhan,Revenge & Dhokha,2,36,2.99
+2026-12-06,Salaam India,Binge Worthy Drama,4,66,1.40
+2026-12-06,Secret Billionaire,Hidden Identity,4,45,1.52
+2026-12-06,Secret Manager,Hidden Identity,3,4,0.04
+2026-12-06,Selfie With Musibat,Binge Worthy Drama,32,244,7.16
+2026-12-06,Tara Hates Tahir,Love Affairs,5,45,1.04
+2026-12-06,Tedha Medha Pyaar,Love Affairs,5,19,0.52
+2026-12-06,The Crown,Global Binge,8,11,0.02
+2026-12-06,The Marriage Contract,Global Binge,2,2,0.01
+2026-12-06,The Mind,Horror & Thriller,3,12,0.35
+2026-12-06,The Sarkari Karyalay,Binge Worthy Drama,2,11,0.12
+2026-12-06,Viral Zindgi,Binge Worthy Drama,2,2,0.00
+2026-12-06,Woh Saat Din,Horror & Thriller,1,11,0.08
+2026-12-06,Zero Balance Ishq,Love Affairs,5,13,0.01
+2026-12-06,Zinda Hu Main,Hidden Identity,31,545,21.14
+2026-12-06,अनवर के जूते,Binge Worthy Drama,3,6,0.19
+2026-12-06,राम की अंगूठी,Binge Worthy Drama,2,2,0.01
+2026-12-07,(unnamed),Global Binge,27,49,0.89
+2026-12-07,AAkhir Kaun,Horror & Thriller,6,15,0.26
+2026-12-07,Aao Mistake Kare,Binge Worthy Drama,3,6,0.02
+2026-12-07,Accidental Wife,Hidden Identity,75,764,25.77
+2026-12-07,Agent No 1,Hidden Identity,1,30,0.74
+2026-12-07,Amma Ki Rasoi,Hidden Identity,3,21,0.44
+2026-12-07,An Affair,Horror & Thriller,2,4,0.07
+2026-12-07,An Affair With My Boss,Global Binge,3,12,0.07
+2026-12-07,Apna Waqt Aayega,Hidden Identity,109,1686,72.83
+2026-12-07,Ashwathama,Binge Worthy Drama,12,128,3.11
+2026-12-07,Baapugiri,Binge Worthy Drama,1,7,0.20
+2026-12-07,Bahubali Shiva,Revenge & Dhokha,3,40,0.78
+2026-12-07,Bas Ek Sanam Chahiye,Love Affairs,27,163,15.28
+2026-12-07,Begum Ka Ikka,Hidden Identity,3,51,0.92
+2026-12-07,Bhootiya मिठाई,Horror & Thriller,5,59,2.29
+2026-12-07,Billionaire Bhabhi,Hidden Identity,10,130,2.26
+2026-12-07,Blood Contract,Global Binge,1,2,0.01
+2026-12-07,Blood Money,Revenge & Dhokha,5,22,0.26
+2026-12-07,Bloodline,Revenge & Dhokha,2,17,14.34
+2026-12-07,Briyani Wala Bana Crorepati,Hidden Identity,1,2,0.12
+2026-12-07,Camouflage,Global Binge,3,7,0.01
+2026-12-07,Chalte Phirte Rishtey,Hidden Identity,7,66,2.18
+2026-12-07,Conflicted Hearts,Global Binge,8,89,10.49
+2026-12-07,Contract Marriage,Love Affairs,5,30,0.52
+2026-12-07,DAAYAN,Horror & Thriller,4,9,0.21
+2026-12-07,DADDY'S NEW WIFE,Horror & Thriller,25,138,4.35
+2026-12-07,Dahleez Ke Paar,Revenge & Dhokha,10,77,6.98
+2026-12-07,Date With Senior,Love Affairs,23,131,1.46
+2026-12-07,Delhi Vs Mumbai,Love Affairs,20,110,1.50
+2026-12-07,Destined To Be,Global Binge,1,1,0.00
+2026-12-07,Deva,Binge Worthy Drama,3,7,6.64
+2026-12-07,Devi,Revenge & Dhokha,58,780,28.59
+2026-12-07,Dhokebaaz दुल्हन,Hidden Identity,3,6,0.12
+2026-12-07,Dil Aur Daulat,Love Affairs,4,22,0.86
+2026-12-07,Double Trouble,Hidden Identity,38,434,10.34
+2026-12-07,Dude,Binge Worthy Drama,2,3,0.01
+2026-12-07,Dushyant Kukreja,Gupshup At Tuktuki,1,1,0.00
+2026-12-07,Duty Or Desire,Global Binge,5,9,0.09
+2026-12-07,Ek Raat ,Revenge & Dhokha,2,31,0.75
+2026-12-07,Flat No 402,Horror & Thriller,4,13,0.44
+2026-12-07,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,2,2,0.01
+2026-12-07,GUPSHUP AT TUKTUKI ft. SUNITA AHUJA,Gupshup At Tuktuki,1,2,0.00
+2026-12-07,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,11,14,0.05
+2026-12-07,Gangaputra Bhishm,Binge Worthy Drama,19,52,0.96
+2026-12-07,Geetu Parmar,Gupshup At Tuktuki,3,3,0.01
+2026-12-07,Good Couple,Binge Worthy Drama,4,4,0.00
+2026-12-07,Gupshup At Tuktuki ft. Ajaz Khan,Gupshup At Tuktuki,2,2,0.00
+2026-12-07,Gupshup at Tuktuki ft. Rachit × Rohan,Gupshup At Tuktuki,1,1,0.00
+2026-12-07,HERO BETA BAAP MECHANIC,Hidden Identity,8,80,11.02
+2026-12-07,Hisaab Barabar,Hidden Identity,30,482,11.78
+2026-12-07,Honey Gold,Global Binge,2,8,0.04
+2026-12-07,Hua Ishq Me Fanaa,Love Affairs,4,14,0.16
+2026-12-07,Hubahu,Binge Worthy Drama,46,341,17.61
+2026-12-07,I Think My Wife Wants To Kill Me,Global Binge,10,17,0.22
+2026-12-07,I Think My Wife Wants To Kill Me S2,Global Binge,8,13,0.11
+2026-12-07,Inspector Abhimanyu,Revenge & Dhokha,3,6,0.05
+2026-12-07,Jersey No.7,Binge Worthy Drama,2,9,0.05
+2026-12-07,KALA GORA,Hidden Identity,2,28,1.44
+2026-12-07,Kaatil Dulhan,Horror & Thriller,5,67,1.48
+2026-12-07,Kaju Katli,Love Affairs,6,11,0.10
+2026-12-07,Karn,Binge Worthy Drama,64,452,12.74
+2026-12-07,Kidnapped,Revenge & Dhokha,10,59,1.94
+2026-12-07,Killer,Horror & Thriller,3,8,0.13
+2026-12-07,Life Ka Replay,Revenge & Dhokha,30,365,11.30
+2026-12-07,Lift Wala Love,Love Affairs,1,1,0.00
+2026-12-07,Loan Trap,Binge Worthy Drama,1,3,0.02
+2026-12-07,Lottery,Binge Worthy Drama,1,1,0.00
+2026-12-07,Love Lies and Bloodline,Global Binge,9,14,0.05
+2026-12-07,Love's Perfect Crime,Global Binge,1,1,0.00
+2026-12-07,MOSCOW TO MUZAFFARPUR,Love Affairs,4,31,1.33
+2026-12-07,Madanika,Horror & Thriller,104,646,36.36
+2026-12-07,Maidam,Binge Worthy Drama,6,19,0.57
+2026-12-07,Main Waapas Nahi Aaunga,Hidden Identity,3,113,3.40
+2026-12-07,Mera Naam Pyaar,Love Affairs,1,2,0.06
+2026-12-07,Mera Pyaar,Hidden Identity,4,59,1.41
+2026-12-07,Meri Biwi Ki Shaadi,Binge Worthy Drama,5,11,0.18
+2026-12-07,Meri Shadi Karwao,Binge Worthy Drama,4,20,0.16
+2026-12-07,Mission Bahugiri,Binge Worthy Drama,1,1,0.04
+2026-12-07,Mission Ishq,Love Affairs,1,1,0.00
+2026-12-07,My Husband's Secret Wife,Revenge & Dhokha,1,1,0.02
+2026-12-07,Na Jane kyu,Love Affairs,3,18,0.36
+2026-12-07,Nadaan Parindey,Hidden Identity,7,162,2.56
+2026-12-07,"One Night, One Forever",Global Binge,5,20,0.25
+2026-12-07,One in a million,Love Affairs,1,1,0.27
+2026-12-07,PREGNANT WITH MY ENEMY,Revenge & Dhokha,1,5,0.19
+2026-12-07,Project Astra,Binge Worthy Drama,1,10,0.23
+2026-12-07,Psychopath,Horror & Thriller,11,114,1.89
+2026-12-07,Pyaar Ka Face Value,Love Affairs,12,115,3.76
+2026-12-07,Raju Taskar,Binge Worthy Drama,1,1,0.02
+2026-12-07,Rakshak,Revenge & Dhokha,5,11,0.04
+2026-12-07,Ram Siya Ram,Binge Worthy Drama,21,79,3.40
+2026-12-07,Ravana,Horror & Thriller,5,28,0.62
+2026-12-07,Runaway Bride,Global Binge,1,5,0.62
+2026-12-07,Sajna Savdhan,Revenge & Dhokha,3,9,0.33
+2026-12-07,Sandesha,Revenge & Dhokha,1,2,0.00
+2026-12-07,Secret Billionaire,Hidden Identity,2,8,0.18
+2026-12-07,Secret Manager,Hidden Identity,6,132,2.86
+2026-12-07,Selfie With Musibat,Binge Worthy Drama,35,282,6.36
+2026-12-07,Sonam Bewafa Hai,Revenge & Dhokha,10,88,1.59
+2026-12-07,Tara Hates Tahir,Love Affairs,5,56,1.75
+2026-12-07,Tedha Medha Pyaar,Love Affairs,4,11,0.18
+2026-12-07,The Crown,Global Binge,32,86,0.96
+2026-12-07,The Mind,Horror & Thriller,4,67,2.07
+2026-12-07,The Rise Of Kalicharan,Binge Worthy Drama,2,21,0.38
+2026-12-07,The Sarkari Karyalay,Binge Worthy Drama,7,20,0.18
+2026-12-07,Viral Zindgi,Binge Worthy Drama,1,5,0.09
+2026-12-07,Virtual Match,Revenge & Dhokha,1,1,0.00
+2026-12-07,Woh Saat Din,Horror & Thriller,8,28,0.70
+2026-12-07,Zero Balance Ishq,Love Affairs,1,6,10.20
+2026-12-07,Zinda Hu Main,Hidden Identity,36,407,9.83
+2026-12-07,अनवर के जूते,Binge Worthy Drama,3,19,0.49
+2026-12-07,राम की अंगूठी,Binge Worthy Drama,4,27,0.87
+2026-12-08,(unnamed),Global Binge,31,66,0.24
+2026-12-08,AAkhir Kaun,Horror & Thriller,3,62,1.29
+2026-12-08,Aao Mistake Kare,Binge Worthy Drama,3,73,1.70
+2026-12-08,Accidental Wife,Hidden Identity,101,844,36.63
+2026-12-08,Agent No 1,Hidden Identity,5,83,1.64
+2026-12-08,Amma Ki Rasoi,Hidden Identity,4,10,1.55
+2026-12-08,An Affair,Horror & Thriller,2,2,0.00
+2026-12-08,Apna Waqt Aayega,Hidden Identity,91,1175,30.97
+2026-12-08,Ashwathama,Binge Worthy Drama,17,106,2.22
+2026-12-08,Bas Ek Sanam Chahiye,Love Affairs,24,61,0.98
+2026-12-08,Begum Ka Ikka,Hidden Identity,2,47,0.79
+2026-12-08,Bhoot Prakash,Horror & Thriller,4,6,0.02
+2026-12-08,Bhootiya मिठाई,Horror & Thriller,1,1,0.00
+2026-12-08,Billionaire Bhabhi,Hidden Identity,3,94,2.44
+2026-12-08,Blood Money,Revenge & Dhokha,6,17,0.12
+2026-12-08,Bloodline,Revenge & Dhokha,1,7,0.36
+2026-12-08,Boss Wife,Revenge & Dhokha,68,737,14.95
+2026-12-08,Briyani Wala Bana Crorepati,Hidden Identity,1,1,0.00
+2026-12-08,Camouflage,Global Binge,5,16,0.15
+2026-12-08,Chalte Phirte Rishtey,Hidden Identity,8,120,2.34
+2026-12-08,Chintu Rapper,Binge Worthy Drama,1,4,0.17
+2026-12-08,Conflicted Hearts,Global Binge,3,47,0.98
+2026-12-08,Contract Marriage,Love Affairs,4,31,0.91
+2026-12-08,DAAYAN,Horror & Thriller,4,39,0.95
+2026-12-08,DADDY'S NEW WIFE,Horror & Thriller,31,326,10.24
+2026-12-08,Dahleez Ke Paar,Revenge & Dhokha,7,133,3.21
+2026-12-08,Date With Senior,Love Affairs,23,291,2.46
+2026-12-08,Delhi Vs Mumbai,Love Affairs,10,118,1.86
+2026-12-08,Destined To Be,Global Binge,3,11,0.24
+2026-12-08,Deva,Binge Worthy Drama,3,41,1.41
+2026-12-08,Devi,Revenge & Dhokha,43,665,23.63
+2026-12-08,Dil Aur Daulat,Love Affairs,8,130,4.71
+2026-12-08,Double Trouble,Hidden Identity,45,483,8.88
+2026-12-08,Duty Or Desire,Global Binge,3,3,0.00
+2026-12-08,Ek Raat ,Revenge & Dhokha,2,28,0.94
+2026-12-08,Flat No 402,Horror & Thriller,5,31,0.86
+2026-12-08,GUPSHUP AT TUKTUKI ft. Harsh Kumar,Gupshup At Tuktuki,5,5,0.00
+2026-12-08,GUPSHUP AT TUKTUKI ft. SUNITA AHUJA,Gupshup At Tuktuki,2,6,0.06
+2026-12-08,GUPSHUP AT TUKTUKI ft. Sudha Chandran,Gupshup At Tuktuki,24,24,0.09
+2026-12-08,Gangaputra Bhishm,Binge Worthy Drama,20,162,4.50
+2026-12-08,Geetu Parmar,Gupshup At Tuktuki,2,2,0.00
+2026-12-08,Gupshup At Tuktuki ft. Ajaz Khan,Gupshup At Tuktuki,11,14,0.06
+2026-12-08,Gupshup At Tuktuki ft. Atulya Bamzai,Gupshup At Tuktuki,1,1,0.00
+2026-12-08,Gupshup at Tuktuki ft. Rachit × Rohan,Gupshup At Tuktuki,1,1,0.02
+2026-12-08,HERO BETA BAAP MECHANIC,Hidden Identity,14,175,5.30
+2026-12-08,Hisaab Barabar,Hidden Identity,43,843,11.62
+2026-12-08,Honey Gold,Global Binge,2,3,0.01
+2026-12-08,Hua Ishq Me Fanaa,Love Affairs,11,35,0.29
+2026-12-08,Hubahu,Binge Worthy Drama,53,865,25.19
+2026-12-08,I Think My Wife Wants To Kill Me,Global Binge,3,66,0.55
+2026-12-08,I Think My Wife Wants To Kill Me S2,Global Binge,6,55,1.07
+2026-12-08,Inspector Abhimanyu,Revenge & Dhokha,1,1,0.00
+2026-12-08,KALA GORA,Hidden Identity,1,1,0.05
+2026-12-08,Kaatil Dulhan,Horror & Thriller,1,1,0.00
+2026-12-08,Karn,Binge Worthy Drama,45,193,4.34
+2026-12-08,Kidnapped,Revenge & Dhokha,11,50,1.85
+2026-12-08,Killer,Horror & Thriller,7,46,1.06
+2026-12-08,Life Ka Replay,Revenge & Dhokha,28,212,5.21
+2026-12-08,Lift Wala Love,Love Affairs,4,17,0.23
+2026-12-08,Lottery,Binge Worthy Drama,1,3,0.09
+2026-12-08,Love Lies and Bloodline,Global Binge,4,12,0.14
+2026-12-08,Love's Perfect Crime,Global Binge,1,2,0.00
+2026-12-08,MERE PAPA THE KING,Hidden Identity,1,1,0.00
+2026-12-08,MOSCOW TO MUZAFFARPUR,Love Affairs,8,32,0.59
+2026-12-08,Madanika,Horror & Thriller,108,901,23.72
+2026-12-08,Maidam,Binge Worthy Drama,2,2,0.00
+2026-12-08,Main Waapas Nahi Aaunga,Hidden Identity,3,140,1.88
+2026-12-08,Married To My Brother's Ex,Global Binge,1,11,0.19
+2026-12-08,Mera Naam Pyaar,Love Affairs,2,8,0.20
+2026-12-08,Mera Pyaar,Hidden Identity,3,44,2.65
+2026-12-08,Meri Biwi Ki Shaadi,Binge Worthy Drama,3,6,0.00
+2026-12-08,Meri Shadi Karwao,Binge Worthy Drama,1,4,0.03
+2026-12-08,Mission Bahugiri,Binge Worthy Drama,3,11,0.02
+2026-12-08,Mission Ishq,Love Affairs,3,13,0.22
+2026-12-08,Modern Parivar,Binge Worthy Drama,1,1,0.02
+2026-12-08,My Husband's Secret Wife,Revenge & Dhokha,5,25,0.84
+2026-12-08,Na Jane kyu,Love Affairs,1,1,0.00
+2026-12-08,Nadaan Parindey,Hidden Identity,5,16,0.17
+2026-12-08,"One Night, One Forever",Global Binge,6,78,1.60
+2026-12-08,One in a million,Love Affairs,3,12,0.09
+2026-12-08,PREGNANT WITH MY ENEMY,Revenge & Dhokha,2,4,0.01
+2026-12-08,Project Astra,Binge Worthy Drama,3,3,0.07
+2026-12-08,Psychopath,Horror & Thriller,12,58,0.78
+2026-12-08,Pyaar Ka Face Value,Love Affairs,15,55,1.43
+2026-12-08,Raju Taskar,Binge Worthy Drama,5,13,0.18
+2026-12-08,Rakshak,Revenge & Dhokha,2,11,0.30
+2026-12-08,Ram Siya Ram,Binge Worthy Drama,16,90,4.58
+2026-12-08,Ravana,Horror & Thriller,1,1,0.00
+2026-12-08,Runaway Bride,Global Binge,1,1,0.00
+2026-12-08,Sajna Savdhan,Revenge & Dhokha,3,7,0.50
+2026-12-08,Sandesha,Revenge & Dhokha,2,23,0.83
+2026-12-08,Secret Manager,Hidden Identity,2,6,0.00
+2026-12-08,Selfie With Musibat,Binge Worthy Drama,6,13,0.79
+2026-12-08,Singhaasan,Revenge & Dhokha,3,3,0.00
+2026-12-08,Sonam Bewafa Hai,Revenge & Dhokha,19,70,1.20
+2026-12-08,Tara Hates Tahir,Love Affairs,6,37,1.23
+2026-12-08,Tedha Medha Pyaar,Love Affairs,2,3,0.03
+2026-12-08,The Billionaire's Vow,Global Binge,1,1,0.00
+2026-12-08,The Crown,Global Binge,28,59,0.19
+2026-12-08,The Mind,Horror & Thriller,2,2,0.03
+2026-12-08,The Sarkari Karyalay,Binge Worthy Drama,4,49,1.05
+2026-12-08,Viral Zindgi,Binge Worthy Drama,1,3,0.08
+2026-12-08,Woh Saat Din,Horror & Thriller,39,235,5.20
+2026-12-08,Zero Balance Ishq,Love Affairs,1,4,3.59
+2026-12-08,Zinda Hu Main,Hidden Identity,27,355,12.14
+2026-12-08,अनवर के जूते,Binge Worthy Drama,1,1,0.04
+2026-12-08,राम की अंगूठी,Binge Worthy Drama,5,7,0.02
