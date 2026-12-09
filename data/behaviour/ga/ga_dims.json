@@ -473,11 +473,11 @@
 },
 {
 "dim": "country",
-"value": "Oman",
+"value": "Algeria",
 "users": 23,
-"new_users": 11,
-"sessions": 23,
-"minutes_per_user": 8.6
+"new_users": 1,
+"sessions": 39,
+"minutes_per_user": 0.3
 },
 {
 "dim": "language",
@@ -769,19 +769,19 @@
 },
 {
 "dim": "os_version",
-"value": "iOS 26.6.2",
-"users": 16,
-"new_users": 5,
-"sessions": 36,
-"minutes_per_user": 19.7
-},
-{
-"dim": "os_version",
 "value": "iOS 26.5.2",
 "users": 16,
 "new_users": 6,
 "sessions": 38,
 "minutes_per_user": 27.4
+},
+{
+"dim": "os_version",
+"value": "iOS 26.6.2",
+"users": 16,
+"new_users": 5,
+"sessions": 36,
+"minutes_per_user": 19.7
 },
 {
 "dim": "os_version",

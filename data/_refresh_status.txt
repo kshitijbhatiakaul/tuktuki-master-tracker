@@ -1,10 +1,10 @@
-Run 2026-12-09 11:41 IST  (push)
+Run 2026-12-09 11:51 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,422,730 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 641,954 bytes
-Tuktuki Business Performance Tracker.xlsx: 42,159 bytes
+Tuktuki Business Performance Tracker.xlsx: 42,173 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,753 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,053,151 bytes
