@@ -473,11 +473,11 @@
 },
 {
 "dim": "country",
-"value": "Algeria",
+"value": "Oman",
 "users": 23,
-"new_users": 1,
-"sessions": 39,
-"minutes_per_user": 0.3
+"new_users": 11,
+"sessions": 23,
+"minutes_per_user": 8.6
 },
 {
 "dim": "language",

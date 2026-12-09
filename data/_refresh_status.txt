@@ -1,28 +1,28 @@
-Run 2026-12-09 07:32 IST  (schedule)
-onedrive=success ads_rebuild=failure ig_rebuild=success adjust=success ga=success export=success social=success
+Run 2026-12-09 09:35 IST  (schedule)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 3,379,766 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 632,991 bytes
-Tuktuki Business Performance Tracker.xlsx: 41,901 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,422,730 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 641,954 bytes
+Tuktuki Business Performance Tracker.xlsx: 41,909 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,753 bytes
 engine/adset_meta.json: 10,133 bytes
-engine/ads_hist.json: 2,043,078 bytes
+engine/ads_hist.json: 2,053,151 bytes
 
 == ads
 files from Tuktuki Meta Daily Report/_engine (do not edit): 60
-Daily Ads data up to 2026-12-07 (last run Tue Dec 8, 9:25 am )
-pm extract: 0 new comment lines from prev.xlsx (run 2026-12-08); total 62
-Traceback (most recent call last):
-  File "/tmp/eng/build.py", line 311, in <module>
-    hl = [f"Spend ₹{mp['spend']:,.0f} ({pc(mp['spend'], mq['spend'])}), Adjust installs {mp['ainst']:,.0f} ({pc(mp['ainst'], mq['ainst'])}), Adjust CPI ₹{mp['acpi']:,.1f} ({pc(mp['acpi'], mq['acpi'])}), purchases {mp['pur']:,.0f} ({pc(mp['pur'], mq['pur'])}).",
-                                                                                                                                                         ^^^^^^^^^^^^^^^^^
-TypeError: unsupported format string passed to NoneType.__format__
+Daily Ads data up to 2026-12-08 (last run Wed Dec 9, 9:05 am )
+pm extract: 0 new comment lines from prev.xlsx (run 2026-12-09); total 62
+trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
+cpi_trend: rows 87
+creative rows 445 | why 41 | playbook events 6
+saved /tmp/eng/out.xlsx | summary rows 59 | recs 21 | ledger 1065 | suggestions 362 | day-wise rows 10213
+Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-08 (status full )
-{"rows": 795, "with_insights": 795, "frozen": 735, "youtube": {"yt_videos": 767, "yt_shorts": 586, "yt_with_retention": 732, "yt_frozen": 605}, "out": "/tmp/igp/out.xlsx"}
+Instagram data saved on 2026-12-09 (status full )
+{"rows": 800, "with_insights": 800, "frozen": 741, "youtube": {"yt_videos": 786, "yt_shorts": 599, "yt_with_retention": 749, "yt_frozen": 607}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
@@ -48,8 +48,8 @@ ga_monthly.json: 15 months
 ga_breakdowns.json: 951 rows
 
 == export
-ig_04 YT Video Log 771 rows 1 tables 0 charts
-ig_05 YT What Works 215 rows 1 tables 0 charts
+ig_04 YT Video Log 790 rows 1 tables 0 charts
+ig_05 YT What Works 217 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
 biz_00 Business Performance 339 rows 12 tables 0 charts
 biz_02 Syndication people 27 rows 1 tables 0 charts
@@ -72,11 +72,11 @@ infl_14 Face IPs 1 rows 1 tables 0 charts
 infl_15 Additional Activities 137 rows 1 tables 0 charts
 infl_17 Tracker Dashboard 36 rows 1 tables 0 charts
 infl_19 Influencer Tracker 34 rows 1 tables 0 charts
-ads_engine: 96 dash rows, 3181 weekly/monthly rows, end 2026-12-07
+ads_engine: 96 dash rows, 3239 weekly/monthly rows, end 2026-12-08
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 772 videos refreshed, 19 new
+YouTube: 772 videos refreshed, 0 new
 
 == sources
-sources: {'adjust': '2026-12-08', 'admin': '2026-12-02', 'ads': '2026-12-07', 'built': '2026-12-09', 'ga': '2026-12-07', 'ig': '2026-12-07', 'oem': '2026-12-08', 'yt': '2026-12-08'}
+sources: {'adjust': '2026-12-08', 'admin': '2026-12-02', 'ads': '2026-12-08', 'built': '2026-12-09', 'ga': '2026-12-07', 'ig': '2026-12-08', 'oem': '2026-12-08', 'yt': '2026-12-08'}
