@@ -1,44 +1,27 @@
-Run 2026-12-10 12:51 IST  (schedule)
-onedrive=success ads_rebuild=failure ig_rebuild=success adjust=success ga=success export=success social=success
+Run 2026-12-10 15:19 IST  (schedule)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 3,422,730 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,505,207 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 649,563 bytes
-Tuktuki Business Performance Tracker.xlsx: 36,469 bytes
-TukTuki_Influencer_Dashboard.xlsx: 147,651 bytes
+Tuktuki Business Performance Tracker.xlsx: 41,425 bytes
+TukTuki_Influencer_Dashboard.xlsx: 147,601 bytes
 engine/adset_meta.json: 10,133 bytes
-engine/ads_hist.json: 2,053,151 bytes
+engine/ads_hist.json: 2,079,059 bytes
 
 == ads
-                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 94, in tree
-    n += tree(src + "/" + it["name"], path, token, ())
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 96, in tree
-    with urllib.request.urlopen(it["@microsoft.graph.downloadUrl"]) as r, open(path, "wb") as f:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+files from Tuktuki Meta Daily Report/_engine (do not edit): 64
+Daily Ads data up to 2026-12-09 (last run Thu Dec 10, 9:17 am )
+pm extract: 0 new comment lines from prev.xlsx (run 2026-12-10); total 62
+trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
+cpi_trend: rows 109
+creative rows 447 | why 43 | playbook events 6
+saved /tmp/eng/out.xlsx | summary rows 125 | recs 22 | ledger 1065 | suggestions 363 | day-wise rows 10337
+Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-10 (status running )
+Instagram data saved on 2026-12-10 (status full )
 {"rows": 803, "with_insights": 803, "frozen": 749, "youtube": {"yt_videos": 803, "yt_shorts": 609, "yt_with_retention": 768, "yt_frozen": 583}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
@@ -66,7 +49,7 @@ ga_breakdowns.json: 953 rows
 
 == export
 ig_04 YT Video Log 807 rows 1 tables 0 charts
-ig_05 YT What Works 220 rows 1 tables 0 charts
+ig_05 YT What Works 219 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
 biz_00 Business Performance 341 rows 12 tables 0 charts
 biz_02 Syndication people 27 rows 1 tables 0 charts
@@ -89,11 +72,11 @@ infl_14 Face IPs 1 rows 1 tables 0 charts
 infl_15 Additional Activities 137 rows 1 tables 0 charts
 infl_17 Tracker Dashboard 36 rows 1 tables 0 charts
 infl_19 Influencer Tracker 34 rows 1 tables 0 charts
-ads_engine: 96 dash rows, 3239 weekly/monthly rows, end 2026-12-08
+ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 791 videos refreshed, 2 new
+YouTube: 794 videos refreshed, 5 new
 
 == sources
-sources: {'adjust': '2026-12-09', 'admin': '2026-12-08', 'ads': '2026-12-08', 'built': '2026-12-10', 'ga': '2026-12-08', 'ig': '2026-12-09', 'oem': '2026-12-09', 'yt': '2026-12-09'}
+sources: {'adjust': '2026-12-09', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-10', 'ga': '2026-12-08', 'ig': '2026-12-09', 'oem': '2026-12-09', 'yt': '2026-12-09'}
