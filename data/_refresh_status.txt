@@ -1,23 +1,40 @@
-Run 2026-12-10 11:03 IST  (schedule)
-onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
+Run 2026-12-10 12:51 IST  (schedule)
+onedrive=success ads_rebuild=failure ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,422,730 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 649,563 bytes
-Tuktuki Business Performance Tracker.xlsx: 42,250 bytes
+Tuktuki Business Performance Tracker.xlsx: 36,469 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,651 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,053,151 bytes
 
 == ads
-files from Tuktuki Meta Daily Report/_engine (do not edit): 64
-Daily Ads data up to 2026-12-08 (last run Wed Dec 9, 9:05 am )
-pm extract: 0 new comment lines from prev.xlsx (run 2026-12-09); total 62
-trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
-cpi_trend: rows 87
-creative rows 445 | why 41 | playbook events 6
-saved /tmp/eng/out.xlsx | summary rows 59 | recs 21 | ledger 1065 | suggestions 362 | day-wise rows 10213
-Daily Ads workbook rebuilt from the engine files
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 94, in tree
+    n += tree(src + "/" + it["name"], path, token, ())
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 96, in tree
+    with urllib.request.urlopen(it["@microsoft.graph.downloadUrl"]) as r, open(path, "wb") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
@@ -36,7 +53,7 @@ behaviour/paychan.csv: 54 rows, 2026-09-01 to 2026-12-09
 behaviour/backcamp.csv: 342 rows, 2026-03-01 to 2026-12-09
 behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-09
 behaviour/chanday.csv: 1069 rows, 2026-08-01 to 2026-12-09
-!! behaviour/funnel.csv: The read operation timed out - kept the old file
+behaviour/funnel.csv: 15 rows, 2026-11-25 to 2026-12-09
 behaviour/funnelchan.csv: 210 rows, 2026-11-25 to 2026-12-09
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
 oem/oem_daily.csv: 100 rows, 2026-12-01 to 2026-12-09
@@ -76,7 +93,7 @@ ads_engine: 96 dash rows, 3239 weekly/monthly rows, end 2026-12-08
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 789 videos refreshed, 0 new
+YouTube: 791 videos refreshed, 2 new
 
 == sources
 sources: {'adjust': '2026-12-09', 'admin': '2026-12-08', 'ads': '2026-12-08', 'built': '2026-12-10', 'ga': '2026-12-08', 'ig': '2026-12-09', 'oem': '2026-12-09', 'yt': '2026-12-09'}
