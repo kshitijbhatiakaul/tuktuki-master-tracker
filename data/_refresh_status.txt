@@ -1,16 +1,16 @@
-Run 2026-12-10 08:57 IST  (schedule)
+Run 2026-12-10 11:03 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,422,730 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 641,954 bytes
-Tuktuki Business Performance Tracker.xlsx: 42,299 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 649,563 bytes
+Tuktuki Business Performance Tracker.xlsx: 42,250 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,651 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,053,151 bytes
 
 == ads
-files from Tuktuki Meta Daily Report/_engine (do not edit): 60
+files from Tuktuki Meta Daily Report/_engine (do not edit): 64
 Daily Ads data up to 2026-12-08 (last run Wed Dec 9, 9:05 am )
 pm extract: 0 new comment lines from prev.xlsx (run 2026-12-09); total 62
 trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
@@ -21,8 +21,8 @@ Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-09 (status full )
-{"rows": 800, "with_insights": 800, "frozen": 741, "youtube": {"yt_videos": 786, "yt_shorts": 599, "yt_with_retention": 749, "yt_frozen": 607}, "out": "/tmp/igp/out.xlsx"}
+Instagram data saved on 2026-12-10 (status running )
+{"rows": 803, "with_insights": 803, "frozen": 749, "youtube": {"yt_videos": 803, "yt_shorts": 609, "yt_with_retention": 768, "yt_frozen": 583}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
@@ -36,7 +36,7 @@ behaviour/paychan.csv: 54 rows, 2026-09-01 to 2026-12-09
 behaviour/backcamp.csv: 342 rows, 2026-03-01 to 2026-12-09
 behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-09
 behaviour/chanday.csv: 1069 rows, 2026-08-01 to 2026-12-09
-behaviour/funnel.csv: 15 rows, 2026-11-25 to 2026-12-09
+!! behaviour/funnel.csv: The read operation timed out - kept the old file
 behaviour/funnelchan.csv: 210 rows, 2026-11-25 to 2026-12-09
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
 oem/oem_daily.csv: 100 rows, 2026-12-01 to 2026-12-09
@@ -48,8 +48,8 @@ ga_monthly.json: 15 months
 ga_breakdowns.json: 953 rows
 
 == export
-ig_04 YT Video Log 790 rows 1 tables 0 charts
-ig_05 YT What Works 217 rows 1 tables 0 charts
+ig_04 YT Video Log 807 rows 1 tables 0 charts
+ig_05 YT What Works 220 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
 biz_00 Business Performance 341 rows 12 tables 0 charts
 biz_02 Syndication people 27 rows 1 tables 0 charts
@@ -76,7 +76,7 @@ ads_engine: 96 dash rows, 3239 weekly/monthly rows, end 2026-12-08
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 789 videos refreshed, 17 new
+YouTube: 789 videos refreshed, 0 new
 
 == sources
-sources: {'adjust': '2026-12-09', 'admin': '2026-12-08', 'ads': '2026-12-08', 'built': '2026-12-10', 'ga': '2026-12-08', 'ig': '2026-12-08', 'oem': '2026-12-09', 'yt': '2026-12-09'}
+sources: {'adjust': '2026-12-09', 'admin': '2026-12-08', 'ads': '2026-12-08', 'built': '2026-12-10', 'ga': '2026-12-08', 'ig': '2026-12-09', 'oem': '2026-12-09', 'yt': '2026-12-09'}
