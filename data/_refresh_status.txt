@@ -1,5 +1,5 @@
-Run 2026-12-10 00:20 IST  (schedule)
-onedrive=success ads_rebuild=failure ig_rebuild=success adjust=success ga=success export=success social=success
+Run 2026-12-10 06:17 IST  (schedule)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,422,730 bytes
@@ -10,31 +10,14 @@ engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,053,151 bytes
 
 == ads
-                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 94, in tree
-    n += tree(src + "/" + it["name"], path, token, ())
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 96, in tree
-    with urllib.request.urlopen(it["@microsoft.graph.downloadUrl"]) as r, open(path, "wb") as f:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
-    response = self._open(req, data)
-               ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1360, in do_open
-    raise URLError(err)
-urllib.error.URLError: <urlopen error [Errno 101] Network is unreachable>
+files from Tuktuki Meta Daily Report/_engine (do not edit): 60
+Daily Ads data up to 2026-12-08 (last run Wed Dec 9, 9:05 am )
+pm extract: 0 new comment lines from prev.xlsx (run 2026-12-09); total 62
+trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
+cpi_trend: rows 87
+creative rows 445 | why 41 | playbook events 6
+saved /tmp/eng/out.xlsx | summary rows 59 | recs 21 | ledger 1065 | suggestions 362 | day-wise rows 10213
+Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
@@ -62,7 +45,7 @@ oem/oem_daily.csv: 100 rows, 2026-12-01 to 2026-12-09
 ga_daily.csv: 22 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 953 rows
+ga_breakdowns.json: 952 rows
 
 == export
 ig_04 YT Video Log 790 rows 1 tables 0 charts
