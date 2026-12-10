@@ -337,19 +337,19 @@
 },
 {
 "dim": "country",
-"value": "United States",
-"users": 192,
-"new_users": 96,
-"sessions": 170,
-"minutes_per_user": 3
-},
-{
-"dim": "country",
 "value": "United Arab Emirates",
 "users": 192,
 "new_users": 86,
 "sessions": 230,
 "minutes_per_user": 11.2
+},
+{
+"dim": "country",
+"value": "United States",
+"users": 192,
+"new_users": 96,
+"sessions": 170,
+"minutes_per_user": 3
 },
 {
 "dim": "country",
@@ -417,19 +417,19 @@
 },
 {
 "dim": "country",
-"value": "Malaysia",
-"users": 40,
-"new_users": 11,
-"sessions": 53,
-"minutes_per_user": 4
-},
-{
-"dim": "country",
 "value": "(not set)",
 "users": 40,
 "new_users": 40,
 "sessions": 40,
 "minutes_per_user": 1.6
+},
+{
+"dim": "country",
+"value": "Malaysia",
+"users": 40,
+"new_users": 11,
+"sessions": 53,
+"minutes_per_user": 4
 },
 {
 "dim": "country",
@@ -601,19 +601,19 @@
 },
 {
 "dim": "language",
-"value": "ta-in",
-"users": 64,
-"new_users": 35,
-"sessions": 70,
-"minutes_per_user": 0.4
-},
-{
-"dim": "language",
 "value": "en-mm",
 "users": 64,
 "new_users": 32,
 "sessions": 88,
 "minutes_per_user": 16.3
+},
+{
+"dim": "language",
+"value": "ta-in",
+"users": 64,
+"new_users": 35,
+"sessions": 70,
+"minutes_per_user": 0.4
 },
 {
 "dim": "language",
