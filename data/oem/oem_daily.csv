@@ -21,7 +21,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-03,Oppo India OEM,oppo,3,0,3,3.0,3,0.0,0.0
 2026-12-03,Oppo India OEM,unknown,3,0,6,4.0,3,0.0,0.0
 2026-12-03,Transsion Holdings,transsion_pai,0,0,29,25.0,2,0.0,0.0
-2026-12-03,Vivo Affinity,Affinity_Vivo,71,5,246,180.0,60,0.0789,0.0167
+2026-12-03,Vivo Affinity,Affinity_Vivo,71,5,246,180.0,60,0.0789,0.029
 2026-12-03,Xiaomi,Xiaomi,169,15,486,350.0,108,0.1141,0.0
 2026-12-03,Xiaomi,xiaomi_direct,0,0,42,39.0,0,0.0,0.0
 2026-12-04,Affiliate,LitmusMedia_VIVO,0,0,1,1.0,1,0.0,0.0
@@ -85,17 +85,17 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-08,Vivo Affinity,Affinity_Vivo,20,1,54,47.0,6,0.0476,0.0
 2026-12-08,Xiaomi,Xiaomi,141,11,284,232.0,30,0.0592,0.0
 2026-12-08,Xiaomi,xiaomi_direct,0,0,18,18.0,0,0.0,0.0
-2026-12-09,Affiliate_Efra,Efra,156,1,162,159.0,44,0.0072,0.0
-2026-12-09,Agami Media,Agami_1196-011_03687_59934,31,1,58,41.0,1,0.2941,0.0
+2026-12-09,Affiliate_Efra,Efra,156,1,162,159.0,44,0.0069,0.0
+2026-12-09,Agami Media,Agami_1196-011_03687_59934,31,1,58,41.0,1,0.3,0.0
 2026-12-09,Agami Media,Agami_CP,0,0,2,2.0,0,0.0,0.0
-2026-12-09,Agami Media,Agami_[Sub_Source_id],56,1,118,79.0,1,0.1111,0.0
+2026-12-09,Agami Media,Agami_[Sub_Source_id],56,1,118,79.0,1,0.1667,0.0
 2026-12-09,Agami Media,Agami_{Sub_Source_id},4,0,5,4.0,0,0.0,0.0
 2026-12-09,Oppo Affinity,OppoAffinity,1,0,90,84.0,0,0.0,0.0
 2026-12-09,Oppo Affinity,Oppo_Affinity,0,0,14,12.0,0,0.0,0.0
 2026-12-09,Oppo India OEM,oppo,7,0,9,9.0,1,0.0,0.0
-2026-12-09,Oppo India OEM,oppocd,519,13,779,550.0,46,0.0823,0.0
+2026-12-09,Oppo India OEM,oppocd,519,13,779,550.0,46,0.0794,0.0
 2026-12-09,Oppo India OEM,unknown,2,0,3,3.0,0,0.0,0.0
 2026-12-09,Transsion Holdings,transsion_pai,21,0,42,37.0,1,0.0,0.0
-2026-12-09,Vivo Affinity,Affinity_Vivo,122,3,231,156.0,10,0.0617,0.0
-2026-12-09,Xiaomi,Xiaomi,580,20,931,681.0,37,0.0508,0.0
+2026-12-09,Vivo Affinity,Affinity_Vivo,122,3,231,156.0,10,0.0583,0.0
+2026-12-09,Xiaomi,Xiaomi,580,20,931,681.0,37,0.0542,0.0
 2026-12-09,Xiaomi,xiaomi_direct,0,0,19,18.0,0,0.0,0.0
