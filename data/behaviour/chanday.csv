@@ -693,7 +693,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-04,Social Media,48,44,20,21,23,0
 2026-11-04,tuktuki,137,112,48,48,49,0
 2026-11-05,Affiliate,4,0,0,0,0,0
-2026-11-05,Facebook,1805,1409,677,603,602,0
+2026-11-05,Facebook,1806,1409,677,603,602,0
 2026-11-05,Google Ads,48,34,21,20,12,0
 2026-11-05,Google Organic Search,4,4,1,1,1,0
 2026-11-05,Influencer,421,301,135,123,114,0
@@ -746,7 +746,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-11,Google Ads,46,36,19,18,16,0
 2026-11-11,Google Organic Search,3,3,2,1,1,0
 2026-11-11,Influencer,423,312,139,138,125,0
-2026-11-11,Organic,219,49,17,12,10,0
+2026-11-11,Organic,220,49,17,12,10,0
 2026-11-11,ShareChat,38,26,14,14,14,0
 2026-11-11,Social Media,54,49,27,28,25,0
 2026-11-11,tuktuki,98,84,31,36,35,0
@@ -1054,7 +1054,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-09,AI Markit,1,1,0,0,0,0
 2026-12-09,Affiliate_Efra,156,35,5,2,0,1
 2026-12-09,Agami Media,91,80,24,20,19,39
-2026-12-09,Facebook,1840,1422,600,565,507,438
+2026-12-09,Facebook,1840,1423,600,565,507,438
 2026-12-09,Google Ads,80,50,24,21,17,13
 2026-12-09,Google Organic Search,2,2,1,2,1,1
 2026-12-09,Influencer,172,108,43,47,41,35
@@ -1067,4 +1067,4 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-09,Transsion Holdings,21,2,0,0,0,0
 2026-12-09,Vivo 国际 | Vivo Global,122,92,41,41,38,34
 2026-12-09,Xiaomi Global,580,416,180,154,145,122
-2026-12-09,tuktuki,123,90,41,47,37,34
+2026-12-09,tuktuki,123,90,42,47,37,34
