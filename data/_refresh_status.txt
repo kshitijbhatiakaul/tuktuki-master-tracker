@@ -1,4 +1,4 @@
-Run 2026-12-11 17:18 IST  (push)
+Run 2026-12-11 18:41 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
@@ -34,7 +34,7 @@ behaviour/paycohort.csv: 118 rows, 2026-08-15 to 2026-12-10
 behaviour/channels.csv: 199 rows, 2025-10-01 to 2026-12-10
 behaviour/paychan.csv: 55 rows, 2026-09-01 to 2026-12-10
 behaviour/backcamp.csv: 343 rows, 2026-03-01 to 2026-12-10
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-10
+!! behaviour/mau.csv: The read operation timed out - kept the old file
 behaviour/chanday.csv: 1087 rows, 2026-08-01 to 2026-12-10
 behaviour/funnel.csv: 16 rows, 2026-11-25 to 2026-12-10
 behaviour/funnelchan.csv: 228 rows, 2026-11-25 to 2026-12-10
@@ -45,9 +45,10 @@ oem/oem_daily.csv: 113 rows, 2026-12-01 to 2026-12-10
 sheet skipped: Files.Read.All not granted yet - run 'Connect OneDrive' once (invalid_grant)
 adjust: 9 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
+data/creators/data.json updated
 
 == ga
-ga_daily.csv: 23 days
+ga_daily.csv: 24 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
 ga_breakdowns.json: 953 rows
@@ -81,7 +82,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 810 videos refreshed, 7 new
+YouTube: 811 videos refreshed, 8 new
 
 == sources
-sources: {'adjust': '2026-12-10', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-11', 'ga': '2026-12-09', 'ig': '2026-12-10', 'oem': '2026-12-10', 'yt': '2026-12-10'}
+sources: {'adjust': '2026-12-10', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-11', 'ga': '2026-12-10', 'ig': '2026-12-10', 'oem': '2026-12-10', 'yt': '2026-12-10'}
