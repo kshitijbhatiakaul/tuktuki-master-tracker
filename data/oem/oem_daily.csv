@@ -21,8 +21,8 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-03,Oppo India OEM,oppo,3,0,3,3.0,3,0.0,0.0
 2026-12-03,Oppo India OEM,unknown,3,0,6,4.0,3,0.0,0.0
 2026-12-03,Transsion Holdings,transsion_pai,0,0,29,25.0,2,0.0,0.0
-2026-12-03,Vivo Affinity,Affinity_Vivo,71,5,246,180.0,60,0.0789,0.0267
-2026-12-03,Xiaomi,Xiaomi,169,15,486,350.0,108,0.1141,0.0
+2026-12-03,Vivo Affinity,Affinity_Vivo,71,5,246,180.0,60,0.0789,0.0263
+2026-12-03,Xiaomi,Xiaomi,169,15,486,350.0,108,0.1141,0.0054
 2026-12-03,Xiaomi,xiaomi_direct,0,0,42,39.0,0,0.0,0.0
 2026-12-04,Affiliate,LitmusMedia_VIVO,0,0,1,1.0,1,0.0,0.0
 2026-12-04,Agami Media,Agami_CP,1,0,1,1.0,0,0.0,0.0
@@ -86,16 +86,29 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-08,Xiaomi,Xiaomi,141,11,284,232.0,30,0.0724,0.0
 2026-12-08,Xiaomi,xiaomi_direct,0,0,18,18.0,0,0.0,0.0
 2026-12-09,Affiliate_Efra,Efra,156,1,162,159.0,44,0.0064,0.0
-2026-12-09,Agami Media,Agami_1196-011_03687_59934,31,1,58,41.0,1,0.3548,0.0
+2026-12-09,Agami Media,Agami_1196-011_03687_59934,31,1,58,41.0,1,0.375,0.0
 2026-12-09,Agami Media,Agami_CP,0,0,2,2.0,0,0.0,0.0
 2026-12-09,Agami Media,Agami_[Sub_Source_id],56,1,118,79.0,1,0.1754,0.0
 2026-12-09,Agami Media,Agami_{Sub_Source_id},4,0,5,4.0,0,0.0,0.0
 2026-12-09,Oppo Affinity,OppoAffinity,1,0,90,84.0,0,0.0,0.0
 2026-12-09,Oppo Affinity,Oppo_Affinity,0,0,14,12.0,0,0.0,0.0
 2026-12-09,Oppo India OEM,oppo,7,0,9,9.0,1,0.0,0.0
-2026-12-09,Oppo India OEM,oppocd,519,13,779,550.0,46,0.1173,0.0
+2026-12-09,Oppo India OEM,oppocd,519,13,779,550.0,46,0.1147,0.0
 2026-12-09,Oppo India OEM,unknown,2,0,3,3.0,0,0.0,0.0
 2026-12-09,Transsion Holdings,transsion_pai,21,0,42,37.0,1,0.0,0.0
-2026-12-09,Vivo Affinity,Affinity_Vivo,122,3,231,156.0,10,0.1034,0.0
-2026-12-09,Xiaomi,Xiaomi,580,20,932,681.0,37,0.0748,0.0
+2026-12-09,Vivo Affinity,Affinity_Vivo,122,3,231,156.0,10,0.096,0.0
+2026-12-09,Xiaomi,Xiaomi,580,20,933,681.0,37,0.08,0.0
 2026-12-09,Xiaomi,xiaomi_direct,0,0,19,18.0,0,0.0,0.0
+2026-12-10,Advishwa,Advishwa,8,2,11,9.0,0,0.0,0.0
+2026-12-10,Affiliate_Efra,Efra,140,0,147,143.0,0,0.0,0.0
+2026-12-10,Agami Media,Agami_1196-011_03687_59934,2,0,24,22.0,0,0.0,0.0
+2026-12-10,Agami Media,Agami_CP,1,0,3,2.0,0,0.0,0.0
+2026-12-10,Agami Media,Agami_[Sub_Source_id],60,3,134,80.0,0,0.0,0.0
+2026-12-10,Oppo Affinity,OppoAffinity,0,0,77,74.0,0,0.0,0.0
+2026-12-10,Oppo Affinity,Oppo_Affinity,0,0,20,20.0,0,0.0,0.0
+2026-12-10,Oppo India OEM,oppo,18,0,19,19.0,0,0.0,0.0
+2026-12-10,Oppo India OEM,oppocd,628,24,994,752.0,0,0.0,0.0
+2026-12-10,Transsion Holdings,transsion_pai,29,0,47,44.0,0,0.0,0.0
+2026-12-10,Vivo Affinity,Affinity_Vivo,181,7,311,236.0,0,0.0,0.0
+2026-12-10,Xiaomi,Xiaomi,519,38,909,664.0,0,0.0,0.0
+2026-12-10,Xiaomi,xiaomi_direct,0,0,20,19.0,0,0.0,0.0

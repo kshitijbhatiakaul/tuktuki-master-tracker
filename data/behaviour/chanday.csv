@@ -519,7 +519,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-10-15,Google Ads,43,35,19,20,0,0
 2026-10-15,Google Organic Search,4,3,0,1,0,0
 2026-10-15,Influencer,277,212,82,81,0,0
-2026-10-15,Organic,329,90,30,22,0,0
+2026-10-15,Organic,330,90,30,22,0,0
 2026-10-15,ShareChat,203,155,74,62,0,0
 2026-10-15,Social Media,26,24,15,12,0,0
 2026-10-15,tuktuki,123,98,47,42,0,0
@@ -645,7 +645,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-10-30,Google Organic Search,2,1,0,0,0,0
 2026-10-30,Influencer,426,286,123,121,106,0
 2026-10-30,OPPO国际 | OPPO Global,1,0,0,0,0,0
-2026-10-30,Organic,252,38,16,13,14,0
+2026-10-30,Organic,253,38,16,13,14,0
 2026-10-30,ShareChat,65,49,19,11,12,0
 2026-10-30,Social Media,33,32,13,17,19,0
 2026-10-30,tuktuki,110,88,39,46,33,0
@@ -653,7 +653,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-10-31,Google Ads,56,42,19,21,18,0
 2026-10-31,Google Organic Search,6,4,0,0,0,0
 2026-10-31,Influencer,435,302,136,132,127,0
-2026-10-31,Organic,201,37,10,14,12,0
+2026-10-31,Organic,202,37,10,14,12,0
 2026-10-31,ShareChat,95,65,24,20,15,0
 2026-10-31,Social Media,55,48,22,23,25,0
 2026-10-31,tuktuki,110,76,35,30,27,0
@@ -1066,5 +1066,23 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-09,Social Media,52,46,26,24,24,21
 2026-12-09,Transsion Holdings,21,2,0,0,0,0
 2026-12-09,Vivo 国际 | Vivo Global,122,92,42,42,38,34
-2026-12-09,Xiaomi Global,580,416,180,154,145,122
+2026-12-09,Xiaomi Global,580,416,181,154,145,122
 2026-12-09,tuktuki,123,90,42,47,37,34
+2026-12-10,AI Markit,4,0,0,0,0,0
+2026-12-10,Advishwa,8,2,1,0,0,0
+2026-12-10,Affiliate_Efra,140,34,2,1,1,1
+2026-12-10,Agami Media,63,48,19,23,21,22
+2026-12-10,Facebook,2053,1539,681,655,626,513
+2026-12-10,Google Ads,185,101,37,37,37,24
+2026-12-10,Google Organic Search,6,5,1,1,1,0
+2026-12-10,Influencer,160,95,46,38,36,31
+2026-12-10,Oppo India OEM,646,429,173,169,168,137
+2026-12-10,Organic,196,46,7,7,4,4
+2026-12-10,ShareChat,65,52,17,16,10,8
+2026-12-10,Snapchat,9,7,3,2,0,1
+2026-12-10,Social Media,43,65,42,26,33,29
+2026-12-10,Transsion Holdings,29,5,1,0,0,0
+2026-12-10,Vivo 国际 | Vivo Global,181,136,54,50,51,38
+2026-12-10,Xiaomi Global,519,361,141,145,142,107
+2026-12-10,YouTube,9,0,0,0,0,0
+2026-12-10,tuktuki,153,160,77,74,62,57
