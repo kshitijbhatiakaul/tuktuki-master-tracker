@@ -14,7 +14,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-02,Xiaomi,Xiaomi,309,9,601,461.0,160,0.1384,0.0314
 2026-12-02,Xiaomi,xiaomi_direct,0,0,26,25.0,1,0.0,0.0
 2026-12-03,Affiliate,LitmusMedia_VIVO,0,0,1,1.0,0,0.0,0.0
-2026-12-03,Agami Media,Agami_[Sub_Source_id],24,2,27,26.0,12,0.1538,0.0385
+2026-12-03,Agami Media,Agami_[Sub_Source_id],24,2,27,26.0,12,0.1538,0.0769
 2026-12-03,Agami Media,unknown,1,0,2,1.0,0,0.0,0.0
 2026-12-03,Oppo Affinity,OppoAffinity,0,0,149,144.0,4,0.0,0.0
 2026-12-03,Oppo Affinity,Oppo_Affinity,0,0,70,61.0,3,0.0,0.0
@@ -93,7 +93,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-09,Oppo Affinity,OppoAffinity,1,0,93,87.0,0,0.0,0.0
 2026-12-09,Oppo Affinity,Oppo_Affinity,0,0,14,12.0,0,0.0,0.0
 2026-12-09,Oppo India OEM,oppo,7,0,9,9.0,1,0.0,0.0
-2026-12-09,Oppo India OEM,oppocd,519,13,779,550.0,46,0.1391,0.0
+2026-12-09,Oppo India OEM,oppocd,519,13,779,550.0,46,0.1429,0.0
 2026-12-09,Oppo India OEM,unknown,2,0,3,3.0,0,0.0,0.0
 2026-12-09,Transsion Holdings,transsion_pai,21,0,43,38.0,1,0.0,0.0
 2026-12-09,Vivo Affinity,Affinity_Vivo,122,3,233,157.0,10,0.104,0.0
@@ -103,12 +103,12 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-10,Affiliate_Efra,Efra,140,0,147,143.0,0,0.0071,0.0
 2026-12-10,Agami Media,Agami_1196-011_03687_59934,2,0,24,22.0,0,0.5,0.0
 2026-12-10,Agami Media,Agami_CP,1,0,3,2.0,0,1.0,0.0
-2026-12-10,Agami Media,Agami_[Sub_Source_id],60,3,134,80.0,0,0.0,0.0
+2026-12-10,Agami Media,Agami_[Sub_Source_id],60,3,134,80.0,0,0.0317,0.0
 2026-12-10,Oppo Affinity,OppoAffinity,0,0,77,74.0,0,0.0,0.0
 2026-12-10,Oppo Affinity,Oppo_Affinity,0,0,20,20.0,0,0.0,0.0
-2026-12-10,Oppo India OEM,oppo,18,0,19,19.0,0,0.1333,0.0
-2026-12-10,Oppo India OEM,oppocd,630,24,1000,754.0,0,0.0514,0.0
+2026-12-10,Oppo India OEM,oppo,18,0,19,19.0,0,0.125,0.0
+2026-12-10,Oppo India OEM,oppocd,630,24,1000,754.0,0,0.0659,0.0
 2026-12-10,Transsion Holdings,transsion_pai,29,0,47,44.0,0,0.0,0.0
-2026-12-10,Vivo Affinity,Affinity_Vivo,181,7,313,237.0,0,0.0537,0.0
-2026-12-10,Xiaomi,Xiaomi,520,38,915,666.0,0,0.05,0.0
+2026-12-10,Vivo Affinity,Affinity_Vivo,181,7,314,237.0,0,0.0539,0.0
+2026-12-10,Xiaomi,Xiaomi,520,38,915,666.0,0,0.0577,0.0
 2026-12-10,Xiaomi,xiaomi_direct,0,0,20,19.0,0,0.0,0.0
