@@ -1,10 +1,10 @@
-Run 2026-12-11 08:53 IST  (schedule)
-onedrive=success ads_rebuild=success ig_rebuild=success adjust=failure ga=success export=success social=success
+Run 2026-12-11 10:51 IST  (schedule)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 3,565,905 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 649,563 bytes
-Tuktuki Business Performance Tracker.xlsx: 36,483 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,573,360 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 655,385 bytes
+Tuktuki Business Performance Tracker.xlsx: 36,488 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,601 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -21,25 +21,25 @@ Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-10 (status full )
-{"rows": 803, "with_insights": 803, "frozen": 749, "youtube": {"yt_videos": 803, "yt_shorts": 609, "yt_with_retention": 768, "yt_frozen": 583}, "out": "/tmp/igp/out.xlsx"}
+Instagram data saved on 2026-12-11 (status full )
+{"rows": 806, "with_insights": 806, "frozen": 752, "youtube": {"yt_videos": 817, "yt_shorts": 619, "yt_with_retention": 784, "yt_frozen": 607}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
-!! behaviour/daily.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"7e63bc9c-f026-4680-a452-37089b8a3d7b"}' - kept the old file
-!! behaviour/events.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"59a6a1c7-7776-45db-b1d9-7b6acfcf26c7"}' - kept the old file
-!! behaviour/cohorts.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"ab4e2310-47e8-4ef6-ae24-99f1a25e79ec"}' - kept the old file
-!! behaviour/purchases.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"bad95aff-164d-49bd-a7cd-f88148d769c7"}' - kept the old file
-!! behaviour/paycohort.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"394fbf6c-cc33-4d6d-a9da-495e42026f19"}' - kept the old file
-!! behaviour/channels.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"97414a43-72d7-40dd-8d21-3a728caa3c14"}' - kept the old file
-!! behaviour/paychan.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"1c304c79-5e2d-4769-bf8e-8d30dc103340"}' - kept the old file
-!! behaviour/backcamp.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"513754e6-c6c5-4133-90e1-31bd54c16119"}' - kept the old file
-!! behaviour/mau.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"24cc10d9-d72b-49b4-a5e1-8e3e14ea51eb"}' - kept the old file
-!! behaviour/chanday.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"c23c3c47-dcb4-47c7-a7dd-3ebd87621264"}' - kept the old file
-!! behaviour/funnel.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"e365def8-2678-4482-8852-05c04f7f01fc"}' - kept the old file
-!! behaviour/funnelchan.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"eeab66aa-ca3a-4bb9-864f-1c614af7214b"}' - kept the old file
-!! oem/oem_monthly.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"12d7fed9-3a32-49d5-8ad6-b80f3fa3b7df"}' - kept the old file
-!! oem/oem_daily.csv: HTTP 500 b'{"error_code":"service_error","error_desc":"Internal Service Error: OutOfMemoryError","correlation_id":"0640032b-7048-45ef-abbd-24fb8c44273a"}' - kept the old file
+behaviour/daily.csv: 431 rows, 2025-10-06 to 2026-12-10
+behaviour/events.csv: 431 rows, 2025-10-06 to 2026-12-10
+behaviour/cohorts.csv: 431 rows, 2025-10-06 to 2026-12-10
+behaviour/purchases.csv: 132 rows, 2026-08-01 to 2026-12-10
+behaviour/paycohort.csv: 118 rows, 2026-08-15 to 2026-12-10
+behaviour/channels.csv: 199 rows, 2025-10-01 to 2026-12-10
+behaviour/paychan.csv: 55 rows, 2026-09-01 to 2026-12-10
+behaviour/backcamp.csv: 343 rows, 2026-03-01 to 2026-12-10
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-10
+behaviour/chanday.csv: 1087 rows, 2026-08-01 to 2026-12-10
+behaviour/funnel.csv: 16 rows, 2026-11-25 to 2026-12-10
+behaviour/funnelchan.csv: 228 rows, 2026-11-25 to 2026-12-10
+oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
+oem/oem_daily.csv: 113 rows, 2026-12-01 to 2026-12-10
 
 == ga
 ga_daily.csv: 23 days
@@ -48,7 +48,7 @@ ga_monthly.json: 15 months
 ga_breakdowns.json: 954 rows
 
 == export
-ig_04 YT Video Log 807 rows 1 tables 0 charts
+ig_04 YT Video Log 821 rows 1 tables 0 charts
 ig_05 YT What Works 219 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
 biz_00 Business Performance 341 rows 12 tables 0 charts
@@ -76,7 +76,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 803 videos refreshed, 14 new
+YouTube: 803 videos refreshed, 0 new
 
 == sources
-sources: {'adjust': '2026-12-10', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-11', 'ga': '2026-12-09', 'ig': '2026-12-09', 'oem': '2026-12-10', 'yt': '2026-12-10'}
+sources: {'adjust': '2026-12-10', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-11', 'ga': '2026-12-09', 'ig': '2026-12-10', 'oem': '2026-12-10', 'yt': '2026-12-10'}
