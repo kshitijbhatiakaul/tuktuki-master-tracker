@@ -105,7 +105,31 @@ def instagram(rows):
         if m and u:
             want.setdefault(u.group(1), set()).add(m.group(1))
     out = {}
+    # 1) Reels posted as a Collab with Tuktuki (or by Tuktuki) sit in Tuktuki's own media: full insights incl. shares + saves.
+    allc = {c for cs in want.values() for c in cs}
+    url, params = GRAPH + uid + "/media", {"fields": "id,permalink", "limit": 100, "access_token": tok}
+    for _ in range(10):
+        page = gget(url, params)
+        for it in page.get("data", []):
+            c = re.search(r"/(?:reel|p)/([A-Za-z0-9_-]+)", it.get("permalink", ""))
+            if c and c.group(1) in allc:
+                try:
+                    ins = gget(GRAPH + it["id"] + "/insights", {"metric": "views,reach,likes,comments,shares,saved", "access_token": tok})
+                    v = {m["name"]: (m.get("values") or [{}])[0].get("value") for m in ins.get("data", [])}
+                    out[c.group(1)] = {"views": v.get("views"), "reach": v.get("reach"), "likes": v.get("likes"), "comments": v.get("comments"),
+                                       "shares": v.get("shares"), "saves": v.get("saved"), "via": "collab"}
+                except urllib.error.HTTPError as e:
+                    print("instagram insights failed:", json.load(e).get("error", {}).get("message", "")[:80])
+        nxt = page.get("paging", {}).get("next")
+        if not nxt:
+            break
+        url, params = nxt, {}
+    print(f"instagram collab reels with full insights: {len(out)}")
+    # 2) Everything else: public numbers from the creator's account (likes, comments, views where Instagram gives them).
     for user, codes in want.items():
+        codes = {c for c in codes if c not in out}
+        if not codes:
+            continue
         for fields in ("permalink,like_count,comments_count,view_count", "permalink,like_count,comments_count"):
             try:
                 q = f"business_discovery.username({user}){{media.limit(60){{{fields}}}}}"
@@ -119,7 +143,7 @@ def instagram(rows):
         for it in media:
             c = re.search(r"/(?:reel|p)/([A-Za-z0-9_-]+)", it.get("permalink", ""))
             if c and c.group(1) in codes:
-                out[c.group(1)] = {"likes": it.get("like_count"), "comments": it.get("comments_count"), "views": it.get("view_count")}
+                out[c.group(1)] = {"likes": it.get("like_count"), "comments": it.get("comments_count"), "views": it.get("view_count"), "via": "public"}
         print(f"instagram @{user}: {sum(1 for c in codes if c in out)} of {len(codes)} reels read")
     return out
 
