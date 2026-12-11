@@ -97,11 +97,11 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-06,برنامج مسلسل الهندي,Google Organic Search,6,0,0
 2026-07,Arvindji_Podcast,Influencer,0,1,0
 2026-07,Dushyant_Viral_Zindagi,Influencer,10,20,3
-2026-07,Expired Attributions,Facebook,121,82,33
+2026-07,Expired Attributions,Facebook,122,82,33
 2026-07,Facebook,tuktuki,8,35,2
 2026-07,Gautam_Naman_Podcast,Influencer,0,1,0
 2026-07,Instagram,Social Media,0,1,0
-2026-07,Install_Campaign_Experiment,Facebook,47,103,38
+2026-07,Install_Campaign_Experiment,Facebook,46,103,38
 2026-07,LS - Andriod App Subscription - India - In Market_07April26,Google Ads,1,0,0
 2026-07,LS - Andriod App installation - India - In Market,Google Ads,20,1,0
 2026-07,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,10,0,0
@@ -282,7 +282,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,TT_Meta_Purchase_Sep,Facebook,27,34,9
 2026-11,TT_Sharechat/Moj_20s_Sep,ShareChat,24,70,15
 2026-11,TT_Sharechat/Moj_30s_Sep,ShareChat,64,296,30
-2026-11,VP_2,Influencer,280,222,166
+2026-11,VP_2,Influencer,281,222,166
 2026-11,VP_3,Influencer,1,0,0
 2026-11,Xiaomi,Xiaomi Global,21,24,19
 2026-11,download tuktuki app,Google Organic Search,1,1,1
@@ -304,7 +304,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,Google/10VV/3011,Google Ads,6,6,4
 2026-12,Google/3VV_0712,Google Ads,1,2,1
 2026-12,Google/5VV_7VV/1611,Google Ads,125,132,95
-2026-12,Google/7VV_0712,Google Ads,12,18,12
+2026-12,Google/7VV_0712,Google Ads,13,19,13
 2026-12,Google/FVV_0712,Google Ads,1,1,1
 2026-12,Google/FVV_3VV_Sub/2809,Google Ads,85,190,43
 2026-12,IG_Show,Social Media,1,38,1
@@ -326,7 +326,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,16,68,12
 2026-12,TT_Meta_10VV_ABO,Facebook,2,18,2
 2026-12,TT_Meta_3VV_Sep,Facebook,50,98,6
-2026-12,TT_Meta_5VV_Oct,Facebook,4,7,1
+2026-12,TT_Meta_5VV_Oct,Facebook,5,7,1
 2026-12,TT_Meta_7VV_Nov,Facebook,5,12,2
 2026-12,TT_Meta_FVV_Sep,Facebook,75,104,13
 2026-12,TT_Meta_Purchase_Sep,Facebook,6,20,3
