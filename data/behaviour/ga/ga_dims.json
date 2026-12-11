@@ -401,19 +401,19 @@
 },
 {
 "dim": "country",
-"value": "United Kingdom",
-"users": 46,
-"new_users": 21,
-"sessions": 62,
-"minutes_per_user": 8.4
-},
-{
-"dim": "country",
 "value": "Malaysia",
 "users": 46,
 "new_users": 14,
 "sessions": 57,
 "minutes_per_user": 3.5
+},
+{
+"dim": "country",
+"value": "United Kingdom",
+"users": 46,
+"new_users": 21,
+"sessions": 62,
+"minutes_per_user": 8.4
 },
 {
 "dim": "country",
