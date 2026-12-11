@@ -43,4 +43,5 @@ add it to `LAYOUT` in `build.py` to give it a tab.
 Public page: https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/creators/ — `source/creators/index.html` + `data/creators/data.json`, copied into `docs/creators/` by every Action run.
 - `tools/creators_fetch.py` (hourly, in the same Action) reads the **Review Campaign** tab of Divya's *REVIEW FOR ARTIST* sheet through Graph and Adjust link clicks + installs for campaign `Review_Campaign` (ad group = series, creative = creator). 10-digit numbers are blanked before publishing.
 - The sheet lives in Divya's OneDrive, so it needs **Files.Read.All**: run **Connect OneDrive** once (it now asks for that permission). Until then the Adjust half still refreshes and the sheet half keeps its last rows.
+- Reel views, likes and comments come from Instagram itself (business discovery on each creator's account, using the same Meta key as the Instagram step). Until that key is added, the sheet's numbers are shown. Shares and saves are never public, so they stay with the sheet.
 - Columns are matched by header name, so adding "Saves Received" or "Status" columns to the sheet is picked up automatically.

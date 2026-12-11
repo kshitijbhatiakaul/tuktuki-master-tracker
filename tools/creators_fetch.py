@@ -73,6 +73,57 @@ def adjust_csv():
     return "\n".join(out) + "\n"
 
 
+GRAPH = "https://graph.facebook.com/v21.0/"
+
+
+def gget(url, params):
+    with urllib.request.urlopen(url + "?" + urllib.parse.urlencode(params), timeout=60) as r:
+        return json.load(r)
+
+
+def instagram(rows):
+    """Views, likes and comments of each creator's reel, read from Instagram (business discovery).
+    Works for creator/business accounts; shares and saves are never public, so they stay with the sheet."""
+    tok = os.environ.get("META_TOKEN")
+    if not tok:
+        print("instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet")
+        return None
+    uid = os.environ.get("IG_USER_ID")
+    if not uid:
+        pages = gget(GRAPH + "me/accounts", {"fields": "instagram_business_account", "access_token": tok}).get("data", [])
+        uid = next((p["instagram_business_account"]["id"] for p in pages if p.get("instagram_business_account")), None)
+        if not uid:
+            print("instagram skipped: no Instagram business account on this token")
+            return None
+    head = [str(h).strip().lower() for h in rows[0]]
+    hc = next(i for i, h in enumerate(head) if "channel" in h)
+    vc = next(i for i, h in enumerate(head) if "video link" in h)
+    want = {}
+    for r in rows[1:]:
+        m = re.search(r"instagram\.com/(?:reel|reels|p)/([A-Za-z0-9_-]+)", str(r[vc]) if vc < len(r) else "")
+        u = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", str(r[hc]) if hc < len(r) else "")
+        if m and u:
+            want.setdefault(u.group(1), set()).add(m.group(1))
+    out = {}
+    for user, codes in want.items():
+        for fields in ("permalink,like_count,comments_count,view_count", "permalink,like_count,comments_count"):
+            try:
+                q = f"business_discovery.username({user}){{media.limit(60){{{fields}}}}}"
+                media = gget(GRAPH + uid, {"fields": q, "access_token": tok})["business_discovery"]["media"]["data"]
+                break
+            except urllib.error.HTTPError as e:
+                media, err = None, json.load(e).get("error", {}).get("message", "")
+        if media is None:
+            print(f"instagram @{user}: not readable ({err[:80]})")
+            continue
+        for it in media:
+            c = re.search(r"/(?:reel|p)/([A-Za-z0-9_-]+)", it.get("permalink", ""))
+            if c and c.group(1) in codes:
+                out[c.group(1)] = {"likes": it.get("like_count"), "comments": it.get("comments_count"), "views": it.get("view_count")}
+        print(f"instagram @{user}: {sum(1 for c in codes if c in out)} of {len(codes)} reels read")
+    return out
+
+
 def main():
     d = json.load(open(OUT)) if os.path.exists(OUT) else {}
     old = json.dumps(d, sort_keys=True)
@@ -96,6 +147,15 @@ def main():
             print(f"adjust: {a.count(chr(10)) - 1} creatives")
         except Exception as e:
             print("adjust failed:", e)
+    if d.get("rows"):
+        try:
+            g = instagram(d["rows"])
+            if g:
+                ig = {**d.get("ig", {}), **g}
+                if ig != d.get("ig"):
+                    d["ig"], d["igAt"] = ig, NOW.isoformat(timespec="minutes")
+        except Exception as e:
+            print("instagram failed:", e)
     if json.dumps(d, sort_keys=True) != old:
         os.makedirs(os.path.dirname(OUT), exist_ok=True)
         json.dump(d, open(OUT, "w"), ensure_ascii=False)
