@@ -8616,8 +8616,8 @@
 "month": "2026-12",
 "active_users": 3143,
 "new_users": 1497,
-"engaged_sessions": 3500,
-"engagement_rate": 0.5866,
+"engaged_sessions": 3502,
+"engagement_rate": 0.5869,
 "avg_engagement_sec": 808,
 "revenue_usd": 13.32
 },
@@ -8761,7 +8761,7 @@
 "new_users": 459,
 "engaged_sessions": 933,
 "engagement_rate": 0.6968,
-"avg_engagement_sec": 1143,
+"avg_engagement_sec": 1144,
 "revenue_usd": 0.0
 },
 {
@@ -8946,8 +8946,8 @@
 "month": "2026-12",
 "active_users": 2475,
 "new_users": 1149,
-"engaged_sessions": 2807,
-"engagement_rate": 0.5943,
+"engaged_sessions": 2808,
+"engagement_rate": 0.5945,
 "avg_engagement_sec": 779,
 "revenue_usd": 2.02
 },
@@ -9023,8 +9023,8 @@
 "month": "2026-12",
 "active_users": 1201,
 "new_users": 598,
-"engaged_sessions": 1406,
-"engagement_rate": 0.6213,
+"engaged_sessions": 1407,
+"engagement_rate": 0.6215,
 "avg_engagement_sec": 781,
 "revenue_usd": 2.63
 },
@@ -9681,7 +9681,7 @@
 "dimension": "State",
 "name": "Maharashtra",
 "month": "2026-12",
-"active_users": 6740,
+"active_users": 6742,
 "new_users": 3614,
 "engaged_sessions": 8086,
 "engagement_rate": 0.5883,
@@ -9736,7 +9736,7 @@
 "dimension": "State",
 "name": "West Bengal",
 "month": "2026-12",
-"active_users": 3485,
+"active_users": 3486,
 "new_users": 1927,
 "engaged_sessions": 3564,
 "engagement_rate": 0.5537,
@@ -9750,7 +9750,7 @@
 "active_users": 3462,
 "new_users": 1910,
 "engaged_sessions": 4329,
-"engagement_rate": 0.6305,
+"engagement_rate": 0.6304,
 "avg_engagement_sec": 1052,
 "revenue_usd": 9.62
 },
@@ -9771,8 +9771,8 @@
 "month": "2026-12",
 "active_users": 1918,
 "new_users": 1043,
-"engaged_sessions": 2354,
-"engagement_rate": 0.5999,
+"engaged_sessions": 2355,
+"engagement_rate": 0.6002,
 "avg_engagement_sec": 894,
 "revenue_usd": 3.16
 },
@@ -9795,7 +9795,7 @@
 "new_users": 1006,
 "engaged_sessions": 1706,
 "engagement_rate": 0.524,
-"avg_engagement_sec": 711,
+"avg_engagement_sec": 712,
 "revenue_usd": 3.03
 },
 {

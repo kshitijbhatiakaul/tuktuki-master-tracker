@@ -4,186 +4,205 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Review campaign creators</title>
-<meta name="claude:search" content="A creator dashboard for an influencer series-review campaign: reel views, likes, comments, shares and saves per creator, link clicks on each creator's tracking link, app installs, cost per view and cost per install. Every section folds open and closed; each creator row expands, and a popup shows the script. Sober grey and slate styling with ruled tables.">
+<meta name="claude:search" content="An insights dashboard for an influencer series-review campaign, styled like a social app's professional insights screens: overview figures, interactions (likes, comments, shares, saves), link clicks and app installs per creator, and a grid of reel tiles that open a reel-insights sheet with the script. Every section folds open and closed.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE work: a calm campaign report the team checks daily
-   IDEA an analyst's binder: labelled panels that fold open, ruled figures, nothing shouting
-   PICTURE the views → link clicks → installs funnel and the link-clicks ranking
-   COLOUR warm grey ground, white panels, graphite ink, one slate-blue accent, muted green/amber/red for status
-   TYPE Inter throughout, weights for hierarchy, tabular figures
-   LAYOUT stacked full-width panels, each with a summary line; creators as expandable rows; phone stacks the same */
-:root{color-scheme:light dark;--bg:light-dark(#f4f4f2,#111315);--card:light-dark(#ffffff,#1a1d20);--sub:light-dark(#f7f7f5,#212428);--ink:light-dark(#1f2328,#e8eaed);--mut:light-dark(#636a72,#9aa1a9);--line:light-dark(#e2e2de,#2c3035);--acc:light-dark(#35587a,#8fb3d6);--accs:light-dark(#e6edf4,#22303d);--ok:light-dark(#2f7354,#7cc6a2);--wa:light-dark(#9a6510,#d9a957);--bad:light-dark(#9c3a3f,#e08a8f)}
+/* VOICE work: the team's campaign insights, read like a creator reads their own insights
+   IDEA a social app's professional dashboard: plain white screen, list rows with big numbers, reel grid, a reel-insights sheet
+   PICTURE the reel grid (one 9:16 tile per creator with views) and the interactions row of icons with totals
+   COLOUR white/black ground, near-black ink, grey secondary, one action blue; a warm gradient only on avatar rings
+   TYPE Inter, 600/700 for figures, 14–15px body like the app
+   LAYOUT one centred 960px column of collapsible sections; grid 3 across, 2 on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#000000);--card:light-dark(#ffffff,#0c0c0c);--sub:light-dark(#f5f5f5,#1a1a1a);--ink:light-dark(#000000,#f5f5f5);--sec:light-dark(#737373,#a8a8a8);--line:light-dark(#dbdbdb,#262626);--blue:light-dark(#0095f6,#4cb5f9);--ok:light-dark(#1f8f4e,#58c27d);--wa:light-dark(#b26b00,#e0a040);--bad:light-dark(#d1293d,#f06070)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
-body{background:var(--bg);color:var(--ink);font:15.5px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
-.in{max-width:1200px;margin:0 auto;padding:0 max(3.5vw,16px)}
-h1,h2,h3{margin:0;letter-spacing:-.015em}
+body{background:var(--bg);color:var(--ink);font:14.5px/1.45 Inter,-apple-system,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.col{max-width:960px;margin:0 auto;padding:0 16px}
+h1,h2,h3{margin:0}
 .num{font-variant-numeric:tabular-nums;white-space:nowrap}
 button{font:inherit;color:inherit;cursor:pointer}
-a{color:var(--acc)}
-:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+a{color:var(--blue);text-decoration:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-header{background:var(--card);border-bottom:1px solid var(--line);padding:22px 0 18px}
-.hr{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:flex-end}
-header h1{font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.15;text-wrap:balance;max-width:34ch}
-header p{margin:6px 0 0;color:var(--mut);font-size:15px;max-width:72ch}
-.bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.sync{font-size:13px;color:var(--mut);display:flex;gap:7px;align-items:center}
-.sync i{width:8px;height:8px;border-radius:50%;background:var(--wa)}.sync.ok i{background:var(--ok)}
-.btn{min-height:38px;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:14px;font-weight:500}
-.btn:hover{background:var(--sub)}
-.btn.p{background:var(--acc);border-color:var(--acc);color:var(--card)}
-.note{margin-top:12px;font-size:13.5px;border-left:3px solid var(--wa);background:var(--sub);padding:8px 12px;border-radius:0 6px 6px 0;display:none}
-.note.on{display:block}
+.top{position:sticky;top:0;z-index:6;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .col{display:flex;align-items:center;gap:12px;min-height:60px}
+.ring{padding:2.5px;border-radius:50%;background:conic-gradient(from 210deg,#f9ce34,#ee2a7b,#6228d7,#f9ce34);flex:none}
+.ring>span{display:grid;place-items:center;border-radius:50%;background:var(--bg);border:2px solid var(--bg);font-weight:700;color:var(--ink)}
+.top .ring>span{width:38px;height:38px;font-size:13px}
+.top h1{font-size:16px;font-weight:700;line-height:1.2}
+.top p{margin:0;font-size:13px;color:var(--sec)}
+.tb{margin-left:auto;display:flex;gap:4px;align-items:center}
+.lnk{border:0;background:none;color:var(--blue);font-weight:600;font-size:14px;padding:8px 10px;border-radius:8px;min-height:40px}
+.lnk:hover{background:var(--sub)}
+.pill{border:0;background:var(--blue);color:#fff;font-weight:600;font-size:14px;padding:0 16px;border-radius:8px;min-height:34px}
+@media(max-width:560px){.lnk.hide{display:none}}
+.hero{padding:22px 0 8px}
+.hero h2{font-size:clamp(22px,3.4vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
+.hero p{margin:8px 0 0;color:var(--sec);font-size:15px;max-width:70ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:6px 12px;border-radius:8px;background:var(--sub)}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--wa)}.chip.ok i{background:var(--ok)}
+.bn{margin-top:12px;font-size:13.5px;background:var(--sub);border-radius:10px;padding:10px 14px;display:none;line-height:1.5}.bn.on{display:block}
 </style>
-<header><div class="in">
-  <div class="hr">
-    <div><h1 id="finding">Review Campaign creators</h1><p id="lede">Influencer series reviews, tracked from the casting sheet, the reels on Instagram and Adjust.</p></div>
-    <div class="bar"><span class="sync" id="sync"><i></i><span id="syncT">Loading…</span></span><button class="btn" id="expAll">Expand all</button><button class="btn" id="colAll">Collapse all</button><button class="btn p" id="refresh">Refresh</button></div>
-  </div>
-  <div class="note" id="note"></div>
-</div></header>
+<div class="top"><div class="col">
+  <span class="ring"><span>TT</span></span>
+  <div><h1>Review Campaign</h1><p id="range">Insights · creators</p></div>
+  <div class="tb"><button class="lnk hide" id="expAll">Expand all</button><button class="lnk hide" id="colAll">Collapse all</button><button class="pill" id="refresh">Refresh</button></div>
+</div></div>
+<div class="col hero">
+  <h2 id="finding">Review Campaign insights</h2>
+  <p id="lede"></p>
+  <div class="chips"><span class="chip" id="sync"><i></i><span id="syncT">Loading…</span></span><span class="chip" id="igChip"><i></i><span id="igT">Reels</span></span></div>
+  <div class="bn" id="bn"></div>
+</div>
 
 <style>
-main{padding:18px 0 40px;display:grid;gap:14px}
-details.pn{background:var(--card);border:1px solid var(--line);border-radius:12px}
-details.pn>summary{list-style:none;cursor:pointer;display:flex;gap:12px;align-items:center;padding:14px 18px;min-height:56px}
-details.pn>summary::-webkit-details-marker{display:none}
-details.pn>summary::before{content:"";width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(-45deg);transition:transform .2s;flex:none;margin-right:2px}
-details.pn[open]>summary::before{transform:rotate(45deg)}
-details.pn>summary h2{font-size:16.5px;font-weight:600}
-details.pn>summary .sm{margin-left:auto;font-size:13.5px;color:var(--mut);text-align:right}
-details.pn[open]>summary{border-bottom:1px solid var(--line)}
-.pb{padding:16px 18px 18px}
-.kg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.kg div{padding:12px 14px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.kg b{display:block;font-size:22px;font-weight:600;line-height:1.2;font-variant-numeric:tabular-nums}
-.kg span{font-size:12.5px;color:var(--mut)}
-.src{display:inline-block;font-size:11px;font-weight:600;border-radius:4px;padding:0 5px;margin-left:5px;vertical-align:1px;background:var(--accs);color:var(--acc)}
-.src.s{background:var(--sub);color:var(--mut);border:1px solid var(--line)}
-.fn{display:grid;gap:10px}
-.fr{display:grid;grid-template-columns:9.5em minmax(0,1fr) 8em;gap:12px;align-items:center}
-.fr .l{font-size:14px;font-weight:500}.fr .l small{display:block;color:var(--mut);font-weight:400;font-size:12.5px}
-.fr .t{height:28px;background:var(--sub);border-radius:6px;overflow:hidden}.fr .t i{display:block;height:100%;background:var(--acc);border-radius:6px;opacity:.85;transition:width .6s}
-.fr .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.fr .v small{display:block;color:var(--mut);font-weight:400;font-size:12.5px}
-@media(max-width:560px){.fr{grid-template-columns:minmax(0,1fr) 6.5em}.fr .t{grid-column:1/-1;grid-row:2;height:12px}}
+main.col{padding-bottom:40px}
+details.sec{border-top:1px solid var(--line)}
+details.sec:last-of-type{border-bottom:1px solid var(--line)}
+details.sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:16px 0;min-height:56px}
+details.sec>summary::-webkit-details-marker{display:none}
+details.sec>summary h3{font-size:17px;font-weight:700}
+details.sec>summary .sm{margin-left:auto;color:var(--sec);font-size:13.5px;text-align:right}
+details.sec>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg);transition:transform .2s;flex:none;margin:0 4px 4px 6px}
+details.sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.sb{padding:0 0 20px}
+.big{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.big b{font-size:34px;font-weight:700;letter-spacing:-.02em}.big span{color:var(--sec)}
+.rows{display:grid}
+.rw{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rw:last-child{border-bottom:0}
+.rw span{color:var(--ink)}.rw span small{display:block;color:var(--sec);font-size:12.5px}
+.rw b{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.tag{font-size:11px;font-weight:600;color:var(--sec);border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-left:6px;vertical-align:1px;white-space:nowrap}
+.ic{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;padding:8px 0 16px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.ic div{display:grid;justify-items:center;gap:6px}
+.ic svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.ic b{font-size:20px;font-weight:700}.ic span{font-size:12.5px;color:var(--sec)}
+@media(max-width:480px){.ic b{font-size:16px}.ic svg{width:22px;height:22px}}
+.hb{display:grid;grid-template-columns:minmax(7em,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;padding:7px 0;font-size:14px;width:100%;border:0;background:none;text-align:left}
+button.hb:hover{background:var(--sub)}
+.hb .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hb .t{height:8px;border-radius:9px;background:var(--sub);overflow:hidden;position:relative}
+.hb .t i{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--blue)}
+.hb .t u{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--ok)}
+.hb b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.sub2{font-size:13px;color:var(--sec);margin:14px 0 4px;font-weight:600}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
+.seg button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;min-height:34px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 </style>
-<main><div class="in" style="display:grid;gap:14px">
-
-<details class="pn" open data-k="summary"><summary><h2>Summary</h2><span class="sm" id="sumS"></span></summary><div class="pb">
-  <div class="kg" id="kpis"></div>
-  <p style="margin:10px 0 0;font-size:12.5px;color:var(--mut)"><span class="src">IG</span> read from the reel on Instagram · <span class="src s">Sheet</span> entered in the casting sheet (shares and saves are visible only to the creator, so they come from the creator's insights)</p>
+<main class="col">
+<details class="sec" open data-k="ov"><summary><h3>Overview</h3><span class="sm" id="ovS"></span></summary><div class="sb">
+  <div class="big"><b id="ovBig">—</b><span id="ovBigL">views on live reels</span></div>
+  <div class="rows" id="ovRows"></div>
 </div></details>
 
-<details class="pn" open data-k="funnel"><summary><h2>Views to installs</h2><span class="sm" id="fnS"></span></summary><div class="pb"><div class="fn" id="funnel"></div></div></details>
+<details class="sec" open data-k="int"><summary><h3>Interactions</h3><span class="sm" id="inS"></span></summary><div class="sb">
+  <div class="ic" id="icons"></div>
+  <div class="seg" id="intSeg"></div>
+  <div id="intBars"></div>
+</div></details>
 
-<style>
-.cl{display:grid}
-.cr{display:grid;grid-template-columns:minmax(8em,13em) minmax(0,1fr) 4.5em 4.5em 5.5em;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);background:none;border-left:0;border-right:0;border-top:0;text-align:left;width:100%}
-.cr:last-child{border-bottom:0}.cr.h{font-size:12.5px;color:var(--mut);cursor:default}
-button.cr:hover{background:var(--sub)}
-.cr .n{font-size:14px;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cr .n small{display:block;color:var(--mut);font-weight:400;font-size:12.5px}
-.cr .t{height:16px;background:var(--sub);border-radius:4px;position:relative;overflow:hidden}
-.cr .t i{position:absolute;inset:0 auto 0 0;background:var(--acc);opacity:.75;border-radius:4px}.cr .t u{position:absolute;inset:0 auto 0 0;background:var(--ok);border-radius:4px}
-.cr .v{text-align:right;font-variant-numeric:tabular-nums;font-size:14px}
-.lg{display:flex;gap:16px;font-size:12.5px;color:var(--mut);margin-top:10px}.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
-@media(max-width:600px){.cr{grid-template-columns:minmax(0,1fr) 3.6em 3.6em 4.4em}.cr .t{grid-column:1/-1;grid-row:2;height:10px}.cr.h>span:nth-child(2){display:none}}
-@media(max-width:600px){details.pn>summary{flex-wrap:wrap}details.pn>summary .sm{margin-left:22px;flex-basis:100%;text-align:left}}
-</style>
-<details class="pn" open data-k="clicks"><summary><h2>Link clicks by creator</h2><span class="sm" id="clS"></span></summary><div class="pb">
-  <div class="cl" id="clicks"></div>
-  <div class="lg"><span><i style="background:var(--acc);opacity:.75"></i>Link clicks</span><span><i style="background:var(--ok)"></i>Installs, same scale</span></div>
+<details class="sec" open data-k="clk"><summary><h3>Link clicks and installs</h3><span class="sm" id="clS"></span></summary><div class="sb">
+  <div class="big"><b id="clBig">—</b><span id="clBigL">people clicked a creator's link</span></div>
+  <div id="clBars"></div>
+  <p style="font-size:12.5px;color:var(--sec);margin:8px 0 0"><span style="color:var(--blue)">■</span> link clicks &nbsp; <span style="color:var(--ok)">■</span> installs, same scale · Adjust, Review_Campaign</p>
 </div></details>
 
 <style>
-.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
-.tabs{display:flex;gap:6px;flex-wrap:wrap;flex:1 1 360px}
-.tab{min-height:34px;border-radius:7px;border:1px solid var(--line);background:var(--card);padding:0 11px;font-size:13.5px}
-.tab span{color:var(--mut);margin-left:4px}
-.tab[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}.tab[aria-pressed=true] span{color:inherit;opacity:.7}
-.tools select,.tools input{font:inherit;font-size:16px;min-height:38px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px}
-.tools input{width:190px}
-@media(max-width:600px){.tools input{flex:1 1 100%;width:auto}}
-details.cv{border-bottom:1px solid var(--line)}
-details.cv:last-child{border-bottom:0}
-details.cv>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:36px minmax(0,1fr) 7.5em 5.5em 5em 4.5em 5.5em 14px;gap:12px;align-items:center;padding:10px 4px}
-details.cv>summary::-webkit-details-marker{display:none}
-details.cv>summary::after{content:"";width:7px;height:7px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(45deg);transition:transform .2s}
-details.cv[open]>summary::after{transform:rotate(-135deg)}
-details.cv>summary:hover{background:var(--sub)}
-.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;background:var(--accs);color:var(--acc)}
-.nm b{display:block;font-weight:600;font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nm span{font-size:12.5px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
-.st{font-size:12px;font-weight:500;border-radius:5px;padding:2px 8px;white-space:nowrap;justify-self:start;border:1px solid}
-.cv .c{text-align:right;font-variant-numeric:tabular-nums;font-size:14px}.cv .c small{display:block;font-size:11.5px;color:var(--mut)}
-.hd{display:grid;grid-template-columns:36px minmax(0,1fr) 7.5em 5.5em 5em 4.5em 5.5em 14px;gap:12px;padding:0 4px 8px;font-size:12px;color:var(--mut);border-bottom:1px solid var(--line)}
-.hd span{text-align:right}.hd span:nth-child(-n+3){text-align:left}
-@media(max-width:760px){details.cv>summary,.hd{grid-template-columns:32px minmax(0,1fr) 4.6em 4.6em 12px}.cv .x,.hd .x{display:none}}
-.cvb{padding:4px 4px 16px 52px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:18px}
-@media(max-width:760px){.cvb{grid-template-columns:minmax(0,1fr);padding-left:4px}}
-.mg{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.mg div{padding:8px 10px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.mg b{display:block;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}.mg span{font-size:12px;color:var(--mut)}
-.side{display:grid;gap:8px;align-content:start;font-size:13.5px}
-.side .row{display:flex;gap:8px;flex-wrap:wrap}
-.warn{font-size:13px;color:var(--wa);display:grid;gap:2px}
-.empty{padding:28px;text-align:center;color:var(--mut)}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.ctl select,.ctl input{font:inherit;font-size:16px;min-height:38px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 10px}
+.ctl input{flex:1 1 180px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+@media(max-width:760px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{position:relative;aspect-ratio:3/4;border:0;padding:0;overflow:hidden;color:#fff;text-align:left;border-radius:4px}
+.tile .bgd{position:absolute;inset:0}
+.tile .bgd::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.65) 100%)}
+.tile .tt{position:absolute;left:10px;right:10px;top:10px;display:flex;justify-content:space-between;gap:6px;align-items:flex-start;z-index:1}
+.tile .ser{font-size:11.5px;font-weight:600;background:rgba(0,0,0,.35);padding:2px 7px;border-radius:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tile .stt{font-size:11px;font-weight:700;background:#fff;color:#000;padding:2px 7px;border-radius:5px;white-space:nowrap}
+.tile .mid{position:absolute;left:12px;right:12px;top:42%;transform:translateY(-50%);z-index:1}
+.tile .mid b{display:block;font-size:clamp(15px,2.2vw,19px);font-weight:700;line-height:1.15}
+.tile .mid span{font-size:12.5px;opacity:.85}
+.tile .bt{position:absolute;left:10px;right:10px;bottom:10px;display:flex;justify-content:space-between;align-items:center;z-index:1;font-size:13px;font-weight:600}
+.tile .bt span{display:flex;gap:4px;align-items:center}
+.tile svg{width:15px;height:15px;fill:#fff}
+.tile:hover .bgd{filter:brightness(1.08)}
+.tile.dim .bgd{filter:grayscale(.85) brightness(.75)}
+.empty{grid-column:1/-1;padding:30px;text-align:center;color:var(--sec)}
 </style>
-<details class="pn" open data-k="creators"><summary><h2>Creators</h2><span class="sm" id="crS"></span></summary><div class="pb">
-  <div class="tools"><div class="tabs" id="tabs"></div>
-    <select id="sort" aria-label="Sort"><option value="ins">Most installs</option><option value="clk">Most link clicks</option><option value="v">Most views</option><option value="lk">Most likes</option><option value="cm">Most comments</option><option value="sh">Most shares</option><option value="cpi">Lowest ₹/install</option><option value="cpv">Lowest ₹/view</option><option value="cost">Highest cost</option></select>
-    <input id="q" type="search" placeholder="Search creator or series" aria-label="Search"></div>
-  <div class="hd"><span></span><span>Creator</span><span class="x">Status</span><span>Views</span><span class="x">Link clicks</span><span>Installs</span><span class="x">₹ / install</span><span></span></div>
-  <div id="list"></div>
+<details class="sec" open data-k="content"><summary><h3>Reels</h3><span class="sm" id="ctS"></span></summary><div class="sb">
+  <div class="seg" id="tabs"></div>
+  <div class="ctl"><select id="sort" aria-label="Sort reels"><option value="ins">Most installs</option><option value="clk">Most link clicks</option><option value="v">Most views</option><option value="lk">Most likes</option><option value="cm">Most comments</option><option value="sh">Most shares</option><option value="sv">Most saves</option><option value="cpi">Lowest cost per install</option><option value="cpv">Lowest cost per view</option></select><input id="q" type="search" placeholder="Search creator or series" aria-label="Search"></div>
+  <div class="grid" id="grid"></div>
 </div></details>
 
 <style>
 .tw{overflow-x:auto}
 table{border-collapse:collapse;width:100%;font-size:13.5px}
-th{font-size:12px;color:var(--mut);font-weight:500;text-align:right;padding:8px 9px;border-bottom:1px solid var(--ink);white-space:nowrap}
-td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th{font-size:12px;color:var(--sec);font-weight:600;text-align:right;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 th:first-child,td:first-child{text-align:left}
-tfoot td{font-weight:600;border-bottom:0;border-top:1px solid var(--ink)}
 tbody tr{cursor:pointer}tbody tr:hover{background:var(--sub)}
-.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
-.sc{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-.sc h3{font-size:15px;font-weight:600;margin-bottom:6px}
-.sc dl{display:grid;grid-template-columns:1fr auto;gap:3px 10px;margin:0;font-size:13.5px}.sc dt{color:var(--mut)}.sc dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
-.pipe{display:flex;height:26px;border-radius:6px;overflow:hidden;margin-bottom:10px}
-.pipe div{display:grid;place-items:center;font-size:12.5px;font-weight:600;color:#fff}
-.pl{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mut)}.pl i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
-.srcs{font-size:13.5px;color:var(--mut);display:grid;gap:6px;margin:0;padding-left:18px}
+tfoot td{font-weight:700;border-bottom:0}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.sc{background:var(--sub);border-radius:12px;padding:14px}
+.sc h4{margin:0 0 6px;font-size:15px}
+.pp{display:flex;height:10px;border-radius:9px;overflow:hidden;margin:6px 0 12px}
 </style>
-<details class="pn" data-k="engage"><summary><h2>Engagement per reel</h2><span class="sm" id="enS"></span></summary><div class="pb"><div class="tw" id="engTable"></div></div></details>
-<details class="pn" data-k="series"><summary><h2>By series</h2><span class="sm" id="seS"></span></summary><div class="pb"><div class="sg" id="series"></div></div></details>
-<details class="pn" data-k="pipe"><summary><h2>Pipeline</h2><span class="sm" id="piS"></span></summary><div class="pb"><div class="pipe" id="pipe"></div><div class="pl" id="pipeL"></div></div></details>
-<details class="pn" data-k="sources"><summary><h2>Where the numbers come from</h2><span class="sm" id="soS"></span></summary><div class="pb"><ul class="srcs" id="srcs"></ul></div></details>
-</div></main>
+<details class="sec" data-k="tbl"><summary><h3>All numbers by creator</h3><span class="sm">table</span></summary><div class="sb"><div class="tw" id="tbl"></div></div></details>
+<details class="sec" data-k="ser"><summary><h3>By series</h3><span class="sm" id="seS"></span></summary><div class="sb"><div class="sg" id="series"></div></div></details>
+<details class="sec" data-k="pipe"><summary><h3>Creator pipeline</h3><span class="sm" id="piS"></span></summary><div class="sb"><div class="pp" id="pipe"></div><div class="rows" id="pipeR"></div></div></details>
+<details class="sec" data-k="src"><summary><h3>About these numbers</h3><span class="sm" id="soS"></span></summary><div class="sb"><div class="rows" id="srcs"></div></div></details>
+</main>
 
 <style>
-dialog{border:1px solid var(--line);padding:0;border-radius:14px;width:min(820px,calc(100vw - 20px));max-height:calc(100dvh - 20px);background:var(--card);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.25)}
-dialog::backdrop{background:rgba(15,18,22,.5)}
-.dh{display:flex;gap:12px;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
-.dh h3{font-size:19px;font-weight:600}.dh p{margin:0;font-size:13.5px;color:var(--mut)}
-.xb{margin-left:auto;width:38px;height:38px;border-radius:8px;border:1px solid var(--line);background:var(--card);font-size:20px;line-height:1;flex:none}
-.db{padding:16px 20px 20px;overflow:auto;max-height:calc(100dvh - 100px)}
-.script{font-size:15.5px;line-height:1.7;white-space:pre-wrap;background:var(--sub);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.steps{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 14px}
-.steps span{flex:1 1 6em;font-size:12px;text-align:center;padding:6px;border-radius:6px;background:var(--sub);color:var(--mut)}
-.steps span.on{background:var(--accs);color:var(--acc);font-weight:600}.steps span.dr{background:var(--bad);color:#fff}
-.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--card);padding:9px 16px;border-radius:8px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
+dialog{border:0;padding:0;border-radius:16px;width:min(560px,calc(100vw - 16px));max-height:calc(100dvh - 16px);background:var(--bg);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dh{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:1}
+.dh .ring>span{width:40px;height:40px;font-size:13px}
+.dh b{display:block;font-size:15px}.dh small{color:var(--sec);font-size:13px}
+.xb{margin-left:auto;border:0;background:none;font-size:26px;line-height:1;width:40px;height:40px}
+.dbody{padding:4px 16px 18px;overflow:auto;max-height:calc(100dvh - 90px)}
+.dbody .ic{padding-top:16px}
+details.in{border-top:1px solid var(--line)}
+details.in>summary{list-style:none;cursor:pointer;display:flex;align-items:center;padding:13px 0;font-weight:700;font-size:15px}
+details.in>summary::-webkit-details-marker{display:none}
+details.in>summary span{margin-left:auto;color:var(--sec);font-weight:500;font-size:13px}
+details.in>summary::after{content:"";width:7px;height:7px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg);margin-left:10px;transition:transform .2s}
+details.in[open]>summary::after{transform:rotate(-135deg)}
+.script{white-space:pre-wrap;line-height:1.65;font-size:15px;background:var(--sub);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.steps{display:grid;gap:2px;margin-bottom:12px}
+.steps div{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--sec);padding:4px 0}
+.steps i{width:12px;height:12px;border-radius:50%;border:2px solid var(--line)}
+.steps .on{color:var(--ink);font-weight:600}.steps .on i{background:var(--blue);border-color:var(--blue)}
+.warn{color:var(--wa);font-size:13px;margin:6px 0 0}
+.act{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 2px}
+.ab{border:0;background:var(--sub);border-radius:8px;padding:0 14px;min-height:36px;font-weight:600;font-size:14px;display:inline-flex;align-items:center;color:var(--ink)}
+.ab.p{background:var(--blue);color:#fff}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#262626;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30}
 .toast.on{opacity:1}
 </style>
-<dialog id="dlg"><div class="dh"><div class="av" id="dAv"></div><div style="min-width:0"><h3 id="dName"></h3><p id="dSub"></p></div><button class="xb" id="dX" aria-label="Close">×</button></div>
-<div class="db"><div class="steps" id="dSteps"></div>
-<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px"><b>Script</b><button class="btn" id="cpS">Copy script</button></div>
-<div class="script" id="dScript"></div><div class="warn" id="dWarn" style="margin-top:10px"></div></div></dialog>
+<dialog id="dlg">
+  <div class="dh"><span class="ring"><span id="dAv"></span></span><div style="min-width:0"><b id="dName"></b><small id="dSub"></small></div><button class="xb" id="dX" aria-label="Close">×</button></div>
+  <div class="dbody">
+    <div class="ic" id="dIcons"></div>
+    <div class="rows" id="dRows"></div>
+    <div class="act" id="dAct"></div>
+    <p class="warn" id="dWarn"></p>
+    <details class="in" open><summary>Script<span id="dScS"></span></summary><div class="script" id="dScript"></div><button class="ab" id="cpS">Copy script</button></details>
+    <details class="in"><summary>Script status<span id="dStS"></span></summary><div class="steps" id="dSteps"></div></details>
+    <details class="in"><summary>Tracking link</summary><p style="overflow-wrap:anywhere;font-size:13px;color:var(--sec);margin:0 0 10px" id="dUtm"></p></details>
+  </div>
+</dialog>
 <div class="toast" id="toast"></div>
 
 <script type="application/json" id="snapSheet">"## Sheet: Review Campaign  — 23 rows × 27 columns (A1:AA23)\nInfluencer Name \tChannel Link \tFollowers\tCost \tCampaign Details \tSeries Reviewed\tBrief \tUTM Link \tVideo Link \tLive Date\tExpected Reach \tReach Recived \tExpected Shares\tShares Recieved \tExpected comments\tComments Recieved \tRepost \tExpected Installs \tInstalls Recieved\t\t\t\t\t\t\t\t8000\nPraveen Mishra\thttps://www.instagram.com/filmyhood__?bqrl=MTNycnQ5dzF5bWRpOQ==\t83.5k\t7000\tSeries Review + Auto DM\tAccidental Wife \tSochiye aap dulhan banke mandal me khadi hi aur dulha ata hi nahi! Upar se uski maa sabke samne aap ke muu par blank cheque phek de. Ha kyuki aisa hi hota hi ishaani ke saath jo ki ek orphan junior architect hai jise paiso ke ghamad se sakt nafrat hi aur samar bansal ki maa use  sabke samne zaleel krti hi ye kehkar ki uski aukaat nahi hi unke ghr ki bahu banne ki. Aur fir gusse me ishaani mandap ke bahar khade ek mamuli security guard se shaadi ka ailaan kr deti hi. Lekin usse andaja bhi nahi hi ki he koi mamuli security guard nahi balki desh ke sab se bade business empire ka waaris, abhimanyu ahuja hai. Lekin isahaani ke liye wo bs ek berozgaar pati hi jo chupke chupke uski life ki har problem solve kr rha hi pr ye raaz kab tak chupega? Aur iske baad bhai story me aise aise twist aate hi jo tumne bilkul bhi imagine nahi kiya hoga kyuki kuch aisa hone wala hi jo ishaani aur abhimanyu ki poori zindagi badal kr rakh deta hi. Ab inke saath aage kya kya hota hi wo sb jaane ke liye abhi dek…\thttps://tuktuki.go.link/video?series_id=3dd678c9-a80b-44db-8c48-bcee6271a67d&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Accidental_Wife&adj_creative=Praveen_Mishra&adj_deep_link_id=431905\thttps://www.instagram.com/reel/Dgu5B9nItrm/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==\t9th Dec\t65k\t14000\t\t36\t\t30\t5\t350\t\t\t\t\t\t\t\t\t\nShahnawaz saifi\thttps://www.instagram.com/saifi_flix/\t288K\t15000\tSeries Review + Auto DM\tDouble Trouble \tBhai, socho… ek company se 40 crore rupaye chori ho jaate hain, aur sabse shocking baat ye hai ki chor koi bahar wala nahi, balki company ke andar hi chhupa hua hai!  Kahani mein entry hoti hai Raju ki, jiska kirdaar Ajaz Khan nibha rahe hain. Jab company ke business transactions mein gadbad saamne aati hai, toh Raju seedha apne boss se sawaal karne pahunch jaata hai. Lekin jaise-jaise woh is 40 crore ki chori ki sachchai jaanne ki koshish karta hai, waise-waise kahani mein saamne aate hain aise raaz, double-role ka twist aur unexpected turns, jo tumhein confuse bhi karenge aur suspense mein bhi rakhenge. Aur yahi wajah hai ki iska naam hai Double Trouble! Agar tumhein short episodes mein suspense, thriller aur unexpected twists dekhna pasand hai, toh is series ko TukTuki App par zaroor check karna. Aur agar tumhe iska direct link chahiye to jaldi se comment section mein “Link” type kardo.\thttps://tuktuki.go.link/video?series_id=3c3fba29-7bab-4173-91b3-9bcc890e9611&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Double_Trouble&adj_creative=Shahnawaz&adj_deep_link_id=431392\thttps://www.instagram.com/reel/DgrKNSPKOFc/?evlk=b2pobW8wdHpyazh3\t8th Dec\t100k\t40000\t\t259\t\t114\t28\t750\t2\t\t\t\t\t\t\t\t\nCinema popcorn\thttps://www.instagram.com/cinema_popcorn1/reels/\t74.4K\t3000\tSeries Review + Auto DM\tAccidental Wife \tYaar, these vertical dramas are honestly mind-blowing! Jis tarah se ye apni stories present karte hain, woh genuinely incredible hai. Recently maine ek show dekha tha, Tuk Tuki, aur mujhe iska concept kaafi interesting laga. Aur ab ek aur show mila hai, Accidental Wife. Story hai Ishaani ki, jo apni shaadi ke din apne fiancé aur uski rich family ke haathon buri tarah insult hoti hai. Gusse aur badle ki aag mein woh ek security guard Abhimanyu se shaadi kar leti hai. Lekin twist ye hai ki jise woh ek normal security guard samajh rahi hai, woh actually desh ke sabse bade business empire ka billionaire heir hai! Ab Abhimanyu apni asli identity chhupakar Ishaani ke saath ek chhote se 1-BHK flat mein rehne lagta hai. Lekin jab secrets, jealousy aur revenge saamne aate hain, toh inki zindagi mein kya hota hai, ye dekhna kaafi interesting hai!       !\tDropped\t\t\t50k\t\tAgreement pending \t\t\t\t\t150\t\t\t\t\t\t\t\t\t\nPriyanshu\thttps://www.instagram.com/cinemaminister?gwpx=aDFveHJlMXYwbzB3\t26.3K\t7000\tSeries Review + Auto DM\tMadanika \tBhai, socho agar tumhari life mein ek aisi ladki aa jaaye jo tumhari har wish poori kar sakti hai, toh kya tum usse apni life mein jagah doge Toh Madanika ki story bhi kuch aisi hi hai! Kahani hai Arjun ki, jiski life mein paisa, respect aur khushiyan sab kuch khatam ho chuka hota hai. Lekin ek din usse milti hai ek mysterious book, jiske through woh Madanika naam ki ek supernatural ladki ko summon karta hai. Aur uske baad Arjun ki life completely change ho jaati hai. Paisa, power aur respect sab kuch milne lagta hai. Lekin twist tab aata hai jab Madanika apni powers ke badle Arjun se kuch aisa maangti hai, jiski usne kabhi imagination bhi nahi ki hoti! Ab kya Arjun apni wishes ki keemat chuka payega Ye jaanne ke liye dekhna Madanika, available on TukTuki app\thttps://tuktuki.go.link/video?series_id=a7b35db0-6418-40d4-8664-d6612865e108&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Madanika&adj_creative=Priyanshu&adj_deep_link_id=431800\thttps://www.instagram.com/reel/Dgu-dtDB6jl/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==\t9th Dec\t50k\t25000\t\t739\t\t94\t24\t350\t\t\t\t\t\t\t\t\t\nMr sameer\thttps://www.instagram.com/mr_sam_reviews?hvrq=MWp1aTBkOW1mNjB4MQ==\t219K\t12000\tSeries Review + Auto DM\tDouble Trouble \tJiske naam se poora underworld kaanpta hai, uska khud ka beta use ek gareeb auto wala samajhta hai. Kahani hai Raju ki, jo asal mein hai Arjun Raizada, shehar ka sabse khatarnak Don. Biwi se kiye vaade ki wajah se wo bete ke liye auto chalata hai aur sabki beizzati chup-chaap sehta hai. Phir ek billionaire businesswoman Reema seedha usi auto wale ko shaadi ka proposal de deti hai. Ghar mein dushman ghus aate hain, aur ek ₹100 crore ka necklace Raju ko chor bana deta hai. Aur yahin se shuru hoti hai asli kahani. Aise-aise twist aate hain ki big budget movies bhi feeki lagengi. Peeth pe goli, black suit, haath mein gulaab… aur phir hoti hai Don ki wapsi. Ajaz Khan ko aapne controversies mein toh bahut dekha hoga, par yahan unki dhaasu acting dekhoge. Ye ek micro drama hai jo ek second ke liye bhi bore nahi hone deta. Show ka naam hai Double Trouble, Show ka naam hai Double Trouble. Dekhna chahte ho? Comment mein \"TukTuki\" likho, aur show ka link aapke DM mein aa jayega!\thttps://tuktuki.go.link/video?series_id=3c3fba29-7bab-4173-91b3-9bcc890e9611&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Double_Trouble&adj_creative=Sameer&adj_deep_link_id=431913\thttps://www.instagram.com/reel/Dgul8Iiye0t/?evlk=MWxnN3B3ZWRsbmU1eQ==\t9th Dec\t90k\t147000\t\t\t\t68\t\t600\t\t\t\t\t\t\t\t\t\nVikas dikshit\thttps://www.instagram.com/watchit.bro?lqvp=MWUzZGh1NHpwZGUxZg==\t150K\t8000\tSeries Review + Auto DM\tAccidental Wife \tAaj kal aise vertical drama bhut tabahi macha rhe hai, ek video dekho pe wo aise moment pe rukegi  ki uska dusra part dekhne ke liye mai kuchh bhi kar sakta hu kuchh bhi  Abhi maine ek aisa hi drama dekha accidental wife  Kahani hai ishani ki jo apne hone wale pati or uski ameer family ke hatho gandi tarah bezzati karwake tanatani me waha khade ek security gaurd se shadi krleti hai ab twist ye hai jise wo ek gareeb security gaurd smjh ri hai wo desh ki sabse bade business empire ka hone wala malik hai  Ab ye security gaurd jiska naam abhimanyu hai ye ishani ke sath uske 1 bhk me rehne lagta hai or chhup chhup ke uski har problem solve krne lagt hai  Mai to paglaya hua hu ye janne ke liye ki jab ishani ko pata chlega ki ye security gaurd kitni badi top hai to kya hi dhamaka machega mai to kehta hu tum bhi dekho ye show link bio me mil jayega\tWill share the video today\t\t11th Dec\t50k\t\t\t\t\t\t\t400\t\t\t\t\t\t\t\t\t\nAnubhav Mishra\thttps://www.instagram.com/chaloreviewkaren?cnvx=azc0bWJ6NWpsbm1q\t179K\t15000\tSeries Review + Auto DM\tMadanika \tBhai es auraat se Bach ke rhna, aisi auraat nai dekhi, kya hai ye      ( THIS IS HOOK LINE). Socho, ek aisi khoobsurat aurat tumhari zindagi badalne aa jaye, tumhe paisa, power aur woh sab kuch de de jiska tumne kabhi sapna dekha tha… Lekin badle mein woh tumse tumhari MOHABBAT hi maang le! 😨 Yes yes Bhai aisa hi khatranak plot twist es series me dekhne ko milega jiska naam Hai madanika. Story hai Arjun ki, jiski life mein kuch bhi sahi nahi chal raha. Na paisa, na respect aur na hi koi apna. Lekin tabhi uski mulaqat ek mysterious old man se hoti hai, jo use ek ancient book deta hai. Aur fir us book se arjun ki life me aati h madanika, jo ki arjun ko wo sab deti Hai jo usse chaiye, paisa , job , ejjat sab kuch. Aur yahin se shuru hota hai asli game, qunki madanika ko chaiye priya joki arjun ki life me hai.  Ab Arjun ke saamne ek taraf hai woh luxurious life jo Madanika ne use di hai, aur doosri taraf woh genuine love jo Priya ke saath hai. Toh kya Arjun Madanika ke obsession se bach p…\thttps://tuktuki.go.link/video?series_id=a7b35db0-6418-40d4-8664-d6612865e108&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Madanika&adj_creative=Anubhav_Mishra&adj_deep_link_id=431900\thttps://www.instagram.com/reel/DgzDVooxEK7/?knvt=eXdnbGFtYzFkZDh0\t11th Dec\t100k\t\t\t\t\t\t\t750\t\t\t\t\t\t\t\t\t\nSiddhanth bharadwaj\thttps://www.instagram.com/newverse01?cnvx=enB3NmlvNms1Y3Rs\t211K\t15000\tSeries Review\tDouble Trouble \tImagine a driver… jo khud ek multi-billionaire hai, aur jise poori duniya mara hua samajhti hai. Aakhir aisa kya hua hoga uski life mein… ki woh hazaaron crore ka saamraajya chhodkar, apni asli pehchaan chhupaye ek driver ki zindagi jee raha hai? Is series ka plot by God itna crazy hai ki Taarak Mehta ki jagah pichhle teen din se khaana khaate time main ye series dekh raha hoon. Ye ek addiction jaisi hai, boss! Iska plot suno, phir khud decide karna dekhna hai ki nahi. Kahani hai Raju ki, jo Mira naam ki ek ameer businesswoman ka driver hai. Log iski roz beizzati karte hain, ise iski aukaat yaad dilaate hain. Magar ye sab chupchaap sehta rehta hai. Magar kahani tab paagalon jaisi crazy ho jaati hai, jab ek din Mira khud apne hi driver se shaadi kar leti hai… Haan, Raju se! Aur doosri taraf Raju ka beta ek facial recognition technology par kaam kar raha hai. Jiske banne ke baad use pata lagta hai ki iske baap ka chehra ek mare hue multi-billionaire ki shakal se 96% match hota hai. Magar…\tWill share the video today\t\t11th Dec\t80k \t\t\t\t\t\t\t750\t\t\t\t\t\t\t\t\t\nVipin kumar\thttps://www.instagram.com/thefilmyman0007?hvrq=OHBhejI2bjY2YXIz\t178K\t8000\tSeries Review + Auto DM\tAccidental Wife \tSocho, ek ladki jisne badle ki aag mein ek security guard se shaadi kar li, lekin use kya pata tha ki jise woh gareeb samajh rahi hai, woh asal mein ek billionaire hai! Story hai Ishaani ki, jise shaadi ke din uska fiancé Samar mandap mein akela chhodkar bhaag jaata hai. Gusse aur majboori mein Ishaani ek security guard Abhimanyu se shaadi kar leti hai. Lekin Ishaani ko bilkul idea nahi hota ki Abhimanyu koi normal security guard nahi, balki ek bahut bade business empire ka waaris hai. Woh apni billionaire identity chhupakar Ishaani ke saath ek chhote se flat mein rehta hai aur secretly uski har problem solve karta hai. Lekin kahani mein twist tab aata hai jab Samar dobara unki life mein entry leta hai aur Abhimanyu ko barbaad karne ki planning karta hai. Ab jab Ishaani ke saamne Abhimanyu ki asli identity aayegi, toh kya unka rishta bach paayega? Watch Accidental Wife to find out!\tVideo Pending\t\t\t50k\t\tAgreement pending \t\t\t\t\t400\t\t\t\t\t\t\t\t\t\nThe cinema circus (Ankit Raghav)\thttps://www.instagram.com/thecinemacircus?knvt=eGRoejlsd3ZobW0x\t106K\t10000\tSeries Review + Auto DM\tDouble Trouble \tkon kehta hai india mai acche shows nahi bante ek baar aap is show ko to dekho&#x20; Kahani hai Raju ki, jo ek normal auto-rickshaw driver bankar apne bete Shiv ke saath zindagi guzaar raha hai. Lekin uski asli pehchaan kuch or hi hai vo ek aisa Don jiske naam se bade-bade log darte hain. Darasal, apni wife se kiye ek waade ki wajah se usne apni poori criminal duniya se doori bana li hai, taaki uske bete ko kabhi uske past ki wajah se koi takleef na ho. Lekin twist tab aata hai jab Raju ki life mein entry hoti hai Reema ki, jo khud ek billionaire businesswoman hai. Aur fir kuch esa hota jai  jiske baad dono ki shaadi bhi ho jaati hai. Ab ek taraf hai billionaire wife, doosri taraf hai bete ki problems, aur teesri taraf Raju ka woh khatarnak past jo kabhi bhi uske saamne aa sakta hai. Lekin asli maza tab aata hai jab kuch log Raju ko ek normal auto driver samajhkar uske parivaar ko nuksaan pahunchane ki koshish karte hain. or fir jo aage hota hai vo aapne socha bhi nahi hoga agar aap is…\tokay\thttps://www.instagram.com/reel/Dgw_LPdRdsc/?fqnt=c2JkcGw3ZDRvMDc2\t10th Dec\t50k\t9000\tAgreement pending \t\t\t16\t\t500\t\t\t\t\t\t\t\t\t\nFilmy varun\thttps://www.instagram.com/filmyvarun5?gwpx=ZnJ6ZWFsbmE4dDhu\t16.7K\t7000\tSeries Review + Auto DM\tMadanika \thttps://docs.google.com/document/d/1pQzT-SlX1NC1GfM14wi5XsLYiB_G8dW2IrhTGI0finw/edit?usp=drivesdk\thttps://tuktuki.go.link/video?series_id=a7b35db0-6418-40d4-8664-d6612865e108&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Madanika&adj_creative=Varun&adj_deep_link_id=431393\thttps://www.instagram.com/reel/Dgr6SuyRR2x/?gwpx=YnBveDE5aG54MXh4\t8th Dec\t20k\t1800\t\t\t\t\t\t350\t\t\t\t\t\t\t\t\t\nZakir Akram \thttps://www.instagram.com/zakstudioz?dmpr=aDc0eXRyM3BhazBq\t269k\t15000\tSeries Review + Auto DM\tAccidental Wife \tBhai, imagine karo… ek shaadi ka mandap saja hua hai, dulhan apni nayi zindagi shuru karne wali hai, lekin use zara bhi andaaza nahi ki uski jaan khatre mein hai! Aur tabhi entry hoti hai ek aise security guard ki, jo dikhne mein toh aam guard lagta hai, lekin uska asli maksad aur pehchaan kisi ko bhi hila sakti hai! Kahani mein entry hoti hai Sharad Malhotra ki, jo ek security guard ka disguise lekar shaadi mein pahunchte hain. Lekin bhai, woh yahan sirf dulhan ki security karne nahi, balki use ek bade khatre se bachane aaye hain. Ab jaise-jaise shaadi aage badhti hai, waise-waise saamne aate hain chhupe hue raaz, secret identities, laakhon ke offers aur family ke aise shocking twists, jahan apna hi apna dushman ban sakta hai! Lekin sabse interesting baat ye hai ki jis security guard ko sab ek aam insaan samajh rahe hain, aakhir woh hai kaun? Aur dulhan ko bachane ke peeche uska asli raaz kya hai? Bhai, agar tumhein romance, suspense, family drama aur har episode mein naye twists wali…\thttps://tuktuki.go.link/video?series_id=3dd678c9-a80b-44db-8c48-bcee6271a67d&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Accidental_wife&adj_creative=Zak&adj_deep_link_id=431796\thttps://www.instagram.com/reel/Dgt3wI3Tohg/?bqrl=MXYxZmVxcTQzcmkx\t9th Dec\t100k\t35300\t\t10\t\t59\t9\t750\t\t\t\t\t\t\t\t\t\nHarshit\thttps://www.instagram.com/mrcinefyre?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==\t24.4K\t8000\t\t\t\t\t\t\t\t\t\t\t\t\t\t400\t\t\t\t\t\t\t\t\t\nSameer\thttps://www.instagram.com/im_megablow?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==\t33.2K\t6000\t\tMadanika \tWill share the script today \t\t\t\t\t\t\t\t\t\t\t300\t\t\t\t\t\t\t\t\t\nAifilmverss\thttps://www.instagram.com/aifilmverss?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw==\t3658\t3000\t\t\t\t\t\t\t\t\t\t\t\t\t\t150\t\t\t\t\t\t\t\t\t\nDilip jhadav\thttps://www.instagram.com/cinedarshak?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==\t247K\t15000\t\tDouble Trouble \tभाई, विचार करा तुम्ही ज्या साध्या रिक्षावाल्याला भिकारी म्हणून हिणवताय तोच माणूस तुमच्या कंपनीचा खरा मालक निघाला तर? सिरीयसली ही स्टोरी ऐकून तुमचं डोकं चक्रावून जाईल. राजू बाहेरून एकदम सिम्पल रिक्षावाला बनून राहतो पण ॲक्च्युअली तो अर्जुन रायजादा आहे एक असा खतरनाक अंडरवर्ल्ड डॉन ज्याचे स्वतःचे मोठमोठे बिझनेस एम्पायर आहेत.  बायकोला दिलेल्या एका प्रॉमिसमुळे तो आपली ही पॉवर आणि पैसा स्वतःच्या मुलापासून सुद्धा लपवून जगतोय. पण भाई गेम तेव्हा पलटतो जेव्हा राजू एका बिलियनेअर बिझनेसवुमनला रीमाला किडनॅपर्सपासून वाचवतो आणि ती थेट या रिक्षावाल्याला प्रपोज करून लग्न करते.  लग्नानंतर खरी मजा सुरू होते. रीमाचा भाऊ आणि आजूबाजूचे श्रीमंत लोक राजूला गरीब रिक्षावाला समजून त्याचा प्रचंड इन्सल्ट करतात. इतकंच नाही तर त्याने रीमाला गिफ्ट केलेल्या १०० कोटींच्या डायमंड नेकलेसवरून त्याच्यावर चोरीचा आळ लावतात आणि थेट रीमाच्या जीवावर उठतात. आणि मग भाई तो शांत बसलेला रिक्षावाला संपतो आणि ब्लॅक सूटमध्ये खरा डॉन अर्जुन रायजादा एन्ट्री मारतो.  भाई त्यानंतर जो काही रिव्हेंज आणि राडा होतो ना बघून अंगावर काटा येईल. एकदा…\thttps://tuktuki.go.link/video?series_id=3c3fba29-7bab-4173-91b3-9bcc890e9611&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Double_Trouble&adj_creative=Dilip_Jhadav&adj_deep_link_id=431542\t\t8th Dec\t\t\tAgreement details shared\t\t\t\t\t750\t\t\t\t\t\t\t\t\t\nJaspal\thttps://www.instagram.com/shredsandcuts?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==\t28.1K\t4500\t\tMadanika \t\t\t\t\t\t19000\t\t\t\t42\t9\t225\t\t\t\t\t\t\t\t\t\nVijay pal\thttps://www.instagram.com/vijay.talkies?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==\t24.7K\t5000\t\t\t\t\t\t\t\t\t\t\t\t\t\t250\t\t\t\t\t\t\t\t\t\nDharmdev\thttps://www.instagram.com/feku_reviwe?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==\t13.8K\t800\t\t\t\t\t\t\t\t\t\t\t\t\t\t40\t\t\t\t\t\t\t\t\t\nAnkit jaswal\thttps://www.instagram.com/movies_with_ankit?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==\t4496\t2500\t\tAccidental Wife \t\t\t\t\t\t\t\t\t\t\t\t125\t\t\t\t\t\t\t\t\t\nSandeshkanoj\thttps://www.instagram.com/sandesh_review?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==\t26.8K\t1500\t\t\t\t\t\t\t\t\t\t\t\t\t\t75\t\t\t\t\t\t\t\t\t\nAakansha\thttps://www.instagram.com/cinetalezz?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==\t70.8K\t10000\t\t\t\t\t\t\t\t\t\t\t\t\t\t500\t\t\t\t\t\t\t\t\t\nFormulas:\nAA1: =120000/15\nR2: =D2/20\nR3: =D3/20\nR4: =D4/20\nR5: =D5/20\nR6: =D6/20\nR7: =D7/20\nR8: =D8/20\nR9: =D9/20\nR10: =D10/20\nR11: =D11/20\nR12: =D12/20\nR13: =D13/20\nR14: =D14/20\nR15: =D15/20\nR16: =D16/20\nR17: =D17/20\nR18: =D18/20\nR19: =D19/20\nR20: =D20/20\nR21: =D21/20\nR22: =D22/20\nR23: =D23/20"</script>
@@ -194,12 +213,14 @@ const URI = "file:///b!kfFGft6xhECpoLt9ElaBjUDT33dNEEtMiGNys47OxxUBGmkEXLThQaEFj
 const SHEET_URL = "https://nxblocktradespvtltd-my.sharepoint.com/:x:/g/personal/divya_pandey_tuktuki_com/IQDd7Dx4xQnvQIyd40d-gJysAZPRDMhhveBO9Pzhq4bibmo?e=H785uM";
 const START = "2026-12-01";
 const STEPS = ["Onboarding","Script pending","Script ready","Agreement pending","Video pending","Live"];
-const SCOL = {"Onboarding":"#8b9198","Script pending":"#b07a1f","Script ready":"#9a6a2e","Agreement pending":"#6c5a8c","Video pending":"#3f6b94","Live":"#2f7354","Dropped":"#9c3a3f"};
+const SCOL = {"Onboarding":"#8e8e8e","Script pending":"#c98a1b","Script ready":"#b5651d","Agreement pending":"#7a52b3","Video pending":"#2a7bd4","Live":"#1f8f4e","Dropped":"#d1293d"};
+const TILE = [["#833ab4","#fd1d1d"],["#405de6","#5851db"],["#f56040","#fcaf45"],["#0f766e","#14b8a6"],["#374151","#6b7280"]];
+const IC = {view:'<svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>', like:'<svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.2-9.1C1.6 7.6 3.7 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.3 0 5.4 3.1 4.2 6.4C19.5 15.4 12 20 12 20z"/></svg>', com:'<svg viewBox="0 0 24 24"><path d="M20.5 11.5a8.5 8.5 0 1 1-3.6-6.9A8.4 8.4 0 0 1 20.5 11.5z"/><path d="M20.5 11.5c0 2-.6 3.8-1.7 5.3l1.2 3.7-3.9-1.1"/></svg>', share:'<svg viewBox="0 0 24 24"><path d="M22 3 9.2 10.1"/><path d="M22 3l-7 18-3.8-8.9L2 9.5z"/></svg>', save:'<svg viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V4.5A1.5 1.5 0 0 1 6.5 3h11A1.5 1.5 0 0 1 19 4.5z"/></svg>', play:'<svg viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></svg>'};
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const okUrl = u => /^https:\/\//i.test(u||"") ? u : "";
 const fmt = n => n == null || !isFinite(n) ? "—" : Math.round(n).toLocaleString("en-IN");
-const k = n => n == null || !isFinite(n) ? "—" : n >= 1e5 ? (n/1e5).toFixed(2).replace(/\.?0+$/,"") + " L" : n >= 1000 ? (n/1000).toFixed(1).replace(/\.0$/,"") + "k" : String(Math.round(n));
+const k = n => n == null || !isFinite(n) ? "—" : n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,"") + "M" : n >= 1e5 ? (n/1e5).toFixed(2).replace(/\.?0+$/,"") + "L" : n >= 1000 ? (n/1000).toFixed(1).replace(/\.0$/,"") + "K" : String(Math.round(n));
 const rs = (n, d) => n == null || !isFinite(n) ? "—" : "₹" + (n < 10 && d ? n.toFixed(2) : fmt(n));
 const pc = (a, b, d=1) => a != null && b ? (a/b*100).toFixed(d) + "%" : "—";
 const toast = t => { const e = $("toast"); e.textContent = t; e.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(()=>e.classList.remove("on"), 1600); };
@@ -207,7 +228,6 @@ const copy = (t, m) => navigator.clipboard.writeText(t).then(()=>toast(m), ()=>t
 const num = s => { s = String(s??"").trim().toLowerCase().replace(/,/g,""); const m = s.match(/^([\d.]+)\s*(k|m|l|lakh)?$/); return m ? Math.round(parseFloat(m[1]) * ({k:1e3,m:1e6,l:1e5,lakh:1e5}[m[2]] || 1)) : null; };
 const today = () => { const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
 const code = u => (String(u||"").match(/instagram\.com\/(?:reel|reels|p)\/([A-Za-z0-9_-]+)/) || [])[1] || null;
-
 const rowsFromText = t => {
   const i = String(t||"").search(/## Sheet: Review Campaign/i); if (i < 0) return null;
   let b = t.slice(i).split("\n").slice(1); const f = b.findIndex(l => /^Formulas:/.test(l)); if (f >= 0) b = b.slice(0, f);
@@ -215,7 +235,7 @@ const rowsFromText = t => {
   return b.map(l => l.split("\t"));
 };
 let sheetRows = null, adjCsv = "", ig = {}, at = {sheet:Date.parse("2026-12-11T16:10:00+05:30"), adj:Date.parse("2026-12-11T15:58:00+05:30"), ig:null}, mode = "snapshot";
-let rows = [], tab = "All";
+let rows = [], tab = "All", intBy = "lk";
 
 const parseSheet = R => {
   if (!Array.isArray(R) || R.length < 2) return null;
@@ -232,8 +252,8 @@ const parseSheet = R => {
     if (u && !/^https?:/i.test(u) && !/^(okay|dropped)$/i.test(u)) notes.push(u);
     if (vd && !/^https?:/i.test(vd)) notes.push(vd);
     let brief = g("brief"); if (/script/i.test(brief) && brief.length < 60) { notes.push(brief); brief = ""; }
-    const r = {n, h:g("h").split("?")[0], f:g("f"), cost:num(g("cost")) || 0, det:g("det"), ser:g("ser"), brief, utm:/^https:/i.test(u) ? u : "", vid:/^https:/i.test(vd) ? vd.split("?")[0] : "", live:g("live"), er:val("er"), sv:val("sv"), sh:val("sh"), rp:val("rp"), ei:num(g("ei")) ?? Math.round((num(g("cost"))||0)/20), stSheet:g("st")};
-    r.vS = (C.views >= 0 ? val("views") : null) ?? val("reach"); r.cmS = val("cm"); r.lkS = val("lk"); r.irS = val("ir"); val("es"); val("ec");
+    const r = {n, h:g("h").split("?")[0], f:g("f"), cost:num(g("cost")) || 0, det:g("det"), ser:g("ser"), brief, utm:/^https:/i.test(u) ? u : "", vid:/^https:/i.test(vd) ? vd.split("?")[0] : "", live:g("live"), er:val("er"), ei:num(g("ei")) ?? Math.round((num(g("cost"))||0)/20), stSheet:g("st")};
+    r.s = {v:(C.views >= 0 ? val("views") : null) ?? val("reach"), cm:val("cm"), lk:val("lk"), sh:val("sh"), sv:val("sv"), rp:val("rp")}; r.irS = val("ir"); val("es"); val("ec");
     r.notes = [...new Set(notes)];
     const m = r.utm.match(/adj_creative=([^&]+)/); r.cr = m ? decodeURIComponent(m[1]) : null;
     r.dropped = /drop/i.test(u) || /drop/i.test(r.stSheet);
@@ -252,113 +272,119 @@ const statusOf = r => {
   if (r.brief.length > 60 || /^https:/.test(r.brief)) return "Script ready";
   return r.ser ? "Script pending" : "Onboarding";
 };
+const MAP = {v:"views", lk:"likes", cm:"comments", sh:"shares", sv:"saves"};
 const build = () => {
   const base = parseSheet(sheetRows) || [], adj = parseAdj(adjCsv), used = new Set();
   for (const r of base) { const a = r.cr && adj.find(x => x.creative.toLowerCase() === r.cr.toLowerCase()); if (a) { r.a = a; used.add(a); } }
   for (const a of adj.filter(x => !used.has(x))) { const key = a.creative.replace(/_/g," ").toLowerCase(); const r = base.find(r => !r.a && r.n.toLowerCase().includes(key)); if (r) { r.a = a; used.add(a); } }
+  const sers = [...new Set(base.map(r=>r.ser).filter(Boolean))];
   for (const r of base) {
-    const g = ig[code(r.vid)] || null; r.ig = g;
-    r.v = g?.views ?? r.vS; r.vSrc = g?.views != null ? "IG" : r.vS != null ? "Sheet" : "";
-    r.lk = g?.likes ?? r.lkS; r.lkSrc = g?.likes != null ? "IG" : r.lkS != null ? "Sheet" : "";
-    r.cm = g?.comments ?? r.cmS; r.cmSrc = g?.comments != null ? "IG" : r.cmS != null ? "Sheet" : "";
+    const g = ig[code(r.vid)] || null; r.ig = g; r.src = {};
+    for (const [f, key] of Object.entries(MAP)) { if (g && g[key] != null) { r[f] = g[key]; r.src[f] = "reel"; } else { r[f] = r.s[f]; r.src[f] = r.s[f] != null ? "sheet" : ""; } }
+    r.rp = r.s.rp;
     r.clk = r.a ? +r.a.clicks : null; r.ins = r.a ? +r.a.installs : r.irS;
     r.st = statusOf(r);
-    r.eng = (r.lk||0) + (r.cm||0) + (r.sh||0) + (r.sv||0);
+    r.inter = (r.lk||0) + (r.cm||0) + (r.sh||0) + (r.sv||0);
     r.cpv = r.v ? r.cost / r.v : null; r.cpi = r.ins ? r.cost / r.ins : null;
+    r.col = TILE[r.ser ? sers.indexOf(r.ser) % TILE.length : 4];
   }
   rows = base;
 };
 const ini = n => n.replace(/\(.*\)/,"").trim().split(/\s+/).slice(0,2).map(w=>w[0]).join("").toUpperCase();
 const handle = h => (String(h||"").match(/instagram\.com\/([^/?]+)/)||[])[1] || "";
-const stb = s => `<span class="st" style="color:${SCOL[s]};border-color:${SCOL[s]}55">${esc(s)}</span>`;
-const sb = s => s ? `<span class="src ${s==="Sheet"?"s":""}">${s}</span>` : "";
 const short = n => n.split(" (")[0];
+const tagOf = (R, f) => R.some(r => r.src[f] === "sheet") ? `<span class="tag">${R.every(r=>r.src[f]!=="reel")?"sheet":"part sheet"}</span>` : "";
 
 const render = () => {
   build();
   const live = rows.filter(r => r.st === "Live"), S = (a, f) => a.reduce((s,r)=>s+(r[f]||0),0);
   const spend = S(live,"cost"), views = S(live,"v"), vSpend = live.filter(r=>r.v).reduce((s,r)=>s+r.cost,0);
-  const lk = S(live,"lk"), cm = S(live,"cm"), sh = S(live,"sh"), sv = S(live,"sv"), clk = S(rows,"clk"), ins = S(rows,"ins");
-  const igN = live.filter(r=>r.ig).length;
+  const T = {lk:S(live,"lk"), cm:S(live,"cm"), sh:S(live,"sh"), sv:S(live,"sv"), rp:S(live,"rp")}, inter = T.lk + T.cm + T.sh + T.sv;
+  const clk = S(rows,"clk"), ins = S(rows,"ins");
   const top = [...rows].sort((a,b)=>(b.clk||0)-(a.clk||0))[0];
-  $("finding").textContent = top?.clk ? `${fmt(clk)} people clicked creators' links and ${fmt(ins)} installed; ${short(top.n)} drove ${pc(top.clk, clk, 0)} of the clicks` : "Review Campaign creators";
-  $("lede").textContent = `${live.length} of ${rows.length} creators are live. ₹${fmt(spend)} spent on live reels: ${k(views)} views at ${rs(vSpend/views,1)} per view and ${ins ? rs(spend/ins) : "—"} per install.`;
-  $("sumS").textContent = `₹${k(spend)} spent · ${k(views)} views · ${fmt(ins)} installs`;
-  const K = [["₹"+fmt(spend),"Spent on live creators",""],[fmt(views),"Reel views",igN?"IG":"Sheet"],[lk?fmt(lk):"—","Likes",lk?"IG":""],[fmt(cm),"Comments",igN?"IG":"Sheet"],[fmt(sh),"Shares","Sheet"],[sv?fmt(sv):"—","Saves","Sheet"],[fmt(clk),"Link clicks","Adjust"],[fmt(ins),"Installs","Adjust"],[rs(vSpend/views,1),"Cost per view",""],[rs(ins?spend/ins:null),"Cost per install",""],[pc(clk,views,2),"Viewers who clicked",""],[pc(ins,clk),"Clicks that installed",""]];
-  $("kpis").innerHTML = K.map(([b,s,src])=>`<div><b>${esc(b)}</b><span>${esc(s)}${src&&src!=="Adjust"?sb(src):""}</span></div>`).join("");
-  const F = [["Views",views,k(views),"on live reels"],["Link clicks",clk,fmt(clk),pc(clk,views,2)+" of views"],["Installs",ins,fmt(ins),pc(ins,clk)+" of clicks"]];
-  const lg = v => Math.log10(Math.max(v,1)+1), mx = lg(views||1);
-  $("funnel").innerHTML = F.map(([l,v,b,sub])=>`<div class="fr"><span class="l">${l}<small>${esc(sub)}</small></span><span class="t"><i style="width:${Math.max(2,lg(v)/mx*100)}%"></i></span><span class="v">${esc(b)}</span></div>`).join("") + `<p style="margin:4px 0 0;font-size:12.5px;color:var(--mut)">Bar lengths on a log scale so all three stages stay readable.</p>`;
-  $("fnS").textContent = `${pc(clk,views,2)} clicked · ${pc(ins,clk)} installed`;
-  renderClicks(); renderTabs(); renderList(); renderEng(); renderSeries(); renderPipe(); renderSources();
-};
-const renderClicks = () => {
-  const R = rows.filter(r => r.clk != null || r.st === "Live").sort((a,b)=>(b.clk||0)-(a.clk||0)||(b.ins||0)-(a.ins||0));
-  const tc = R.reduce((s,r)=>s+(r.clk||0),0), ti = R.reduce((s,r)=>s+(r.ins||0),0), mx = Math.max(...R.map(r=>r.clk||0),1);
-  $("clS").textContent = `${fmt(tc)} total clicks · ${fmt(ti)} installs · ${pc(ti,tc)} converted`;
-  $("clicks").innerHTML = `<div class="cr h"><span>Creator</span><span></span><span class="v">Clicks</span><span class="v">Installs</span><span class="v">Click→install</span></div>` + R.map(r=>`<button class="cr" data-open="${esc(r.n)}"><span class="n">${esc(short(r.n))}<small>${esc(r.ser||"")}${r.clk==null?" · no tracking link":""}</small></span><span class="t"><i style="width:${(r.clk||0)/mx*100}%"></i><u style="width:${(r.ins||0)/mx*100}%;min-width:${r.ins?3:0}px"></u></span><span class="v">${r.clk==null?"—":fmt(r.clk)}</span><span class="v">${r.ins??"—"}</span><span class="v">${pc(r.ins,r.clk)}</span></button>`).join("") + `<div class="cr h" style="color:var(--ink);font-weight:600"><span>Total</span><span></span><span class="v">${fmt(tc)}</span><span class="v">${fmt(ti)}</span><span class="v">${pc(ti,tc)}</span></div>`;
+  $("range").textContent = `Insights · ${new Date(START).toLocaleDateString("en-IN",{day:"numeric",month:"short"})} – today`;
+  $("finding").textContent = top?.clk ? `${k(views)} views, ${fmt(clk)} link clicks, ${fmt(ins)} installs` : "Review Campaign insights";
+  $("lede").textContent = top?.clk ? `${live.length} of ${rows.length} creators are live. ${short(top.n)}'s ${top.ser} reel brought ${pc(top.clk, clk, 0)} of all link clicks and ${top.ins} of ${ins} installs.` : "";
+  $("ovBig").textContent = k(views);
+  $("ovS").textContent = `₹${k(spend)} spent`;
+  const O = [["Views",fmt(views),"on "+live.filter(r=>r.v).length+" live reels",tagOf(live,"v")],["Interactions",fmt(inter),"likes, comments, shares and saves",""],["Link clicks",fmt(clk),"people who tapped a creator's tracking link",""],["Installs",fmt(ins),pc(ins,clk)+" of link clicks",""],["Amount spent",rs(spend),"on live creators",""],["Cost per view",rs(vSpend/views,1),"",""],["Cost per link click",rs(clk?spend/clk:null,1),"",""],["Cost per install",rs(ins?spend/ins:null),"",""]];
+  $("ovRows").innerHTML = O.map(([l,b,s,t])=>`<div class="rw"><span>${esc(l)}${t}${s?`<small>${esc(s)}</small>`:""}</span><b>${esc(b)}</b></div>`).join("");
+  const I = [["like",T.lk,"Likes","lk"],["com",T.cm,"Comments","cm"],["share",T.sh,"Shares","sh"],["save",T.sv,"Saves","sv"]];
+  $("icons").innerHTML = `<div>${IC.view}<b class="num">${k(views)}</b><span>Views</span></div>` + I.map(([i,v,l,f])=>`<div>${IC[i]}<b class="num">${v?k(v):"—"}</b><span>${l}${tagOf(live,f)}</span></div>`).join("");
+  $("inS").textContent = `${fmt(inter)} interactions`;
+  $("intSeg").innerHTML = [["lk","Likes"],["cm","Comments"],["sh","Shares"],["sv","Saves"]].map(([f,l])=>`<button data-int="${f}" aria-pressed="${intBy===f}">${l}</button>`).join("");
+  const IR = live.filter(r=>r[intBy]!=null).sort((a,b)=>b[intBy]-a[intBy]), imx = Math.max(...IR.map(r=>r[intBy]),1);
+  $("intBars").innerHTML = (IR.length ? IR.map(r=>`<button class="hb" data-open="${esc(r.n)}"><span class="n">${esc(short(r.n))}</span><span class="t"><i style="width:${r[intBy]/imx*100}%"></i></span><b>${fmt(r[intBy])}</b></button>`).join("") : `<p style="color:var(--sec)">No ${({lk:"likes",cm:"comments",sh:"shares",sv:"saves"})[intBy]} read for live reels yet.</p>`);
+  $("clBig").textContent = fmt(clk);
+  $("clS").textContent = `${fmt(ins)} installs · ${pc(ins,clk)}`;
+  const CR = rows.filter(r=>r.clk!=null||r.st==="Live").sort((a,b)=>(b.clk||0)-(a.clk||0)), cmx = Math.max(...CR.map(r=>r.clk||0),1);
+  $("clBars").innerHTML = `<div class="hb" style="color:var(--sec);font-size:12.5px"><span>Creator</span><span>clicks · installs</span><b style="font-weight:500">clicks</b></div>` + CR.map(r=>`<button class="hb" data-open="${esc(r.n)}"><span class="n">${esc(short(r.n))} <span style="color:var(--sec)">· ${r.ins??"—"} inst.</span></span><span class="t"><i style="width:${(r.clk||0)/cmx*100}%"></i><u style="width:${(r.ins||0)/cmx*100}%;min-width:${r.ins?4:0}px"></u></span><b>${r.clk==null?"—":fmt(r.clk)}</b></button>`).join("") + `<div class="hb" style="font-weight:700;border-top:1px solid var(--line);margin-top:4px"><span>Total</span><span>${fmt(ins)} installs · ${pc(ins,clk)} of clicks</span><b>${fmt(clk)}</b></div>`;
+  renderTabs(); renderGrid(); renderTable(); renderSeries(); renderPipe(); renderSrc(); setSync();
 };
 const renderTabs = () => {
   const T = ["All",...STEPS.slice().reverse(),"Dropped"].map(t=>[t, t==="All"?rows.length:rows.filter(r=>r.st===t).length]).filter(x=>x[1]||x[0]==="All");
-  $("tabs").innerHTML = T.map(([t,n])=>`<button class="tab" data-tab="${esc(t)}" aria-pressed="${tab===t}">${esc(t)}<span>${n}</span></button>`).join("");
+  $("tabs").innerHTML = T.map(([t,n])=>`<button data-tab="${esc(t)}" aria-pressed="${tab===t}">${esc(t)} ${n}</button>`).join("");
+  $("ctS").textContent = `${rows.filter(r=>r.st==="Live").length} live of ${rows.length}`;
 };
-const list = () => {
+const renderGrid = () => {
   const q = $("q").value.toLowerCase(), s = $("sort").value, asc = s==="cpv"||s==="cpi";
-  return rows.filter(r => (tab==="All"||r.st===tab) && (!q || (r.n+" "+r.ser).toLowerCase().includes(q)))
+  const L = rows.filter(r => (tab==="All"||r.st===tab) && (!q || (r.n+" "+r.ser).toLowerCase().includes(q)))
     .sort((a,b)=>{ const x=a[s], y=b[s]; if (x==null&&y==null) return STEPS.indexOf(b.st)-STEPS.indexOf(a.st)||b.cost-a.cost; if (x==null) return 1; if (y==null) return -1; return asc?x-y:y-x; });
+  $("grid").innerHTML = L.length ? L.map(r=>`<button class="tile ${r.st==="Live"?"":"dim"}" data-open="${esc(r.n)}" aria-label="${esc(r.n)} reel insights"><span class="bgd" style="background:linear-gradient(150deg,${r.col[0]},${r.col[1]})"></span>
+    <span class="tt"><span class="ser">${esc(r.ser||"No series")}</span>${r.st!=="Live"?`<span class="stt">${esc(r.st)}</span>`:""}</span>
+    <span class="mid"><b>${esc(short(r.n))}</b><span>@${esc(handle(r.h))}</span></span>
+    <span class="bt"><span>${IC.play}${k(r.v)}</span><span>${r.clk!=null?fmt(r.clk)+" clicks":"₹"+fmt(r.cost)}</span></span></button>`).join("") : `<div class="empty">No reels match.</div>`;
 };
-const renderList = () => {
-  const L = list(), openSet = new Set([...document.querySelectorAll("details.cv[open]")].map(d=>d.dataset.n));
-  $("crS").textContent = `${rows.length} creators · ${rows.filter(r=>r.st==="Live").length} live`;
-  $("list").innerHTML = L.length ? L.map(r => {
-    const w = [...r.notes]; if (r.st==="Live" && !r.utm) w.push(r.clk!=null ? "Tracking link missing in sheet; Adjust still counts its clicks" : "No tracking link, so installs can't be counted"); if (r.st==="Live" && !r.vid) w.push("Reel link missing in sheet, so Instagram numbers can't be read");
-    const M = [[fmt(r.v),"Views",r.vSrc],[fmt(r.lk),"Likes",r.lkSrc],[fmt(r.cm),"Comments",r.cmSrc],[fmt(r.sh),"Shares",r.sh!=null?"Sheet":""],[fmt(r.sv),"Saves",r.sv!=null?"Sheet":""],[fmt(r.rp),"Reposts",r.rp!=null?"Sheet":""],[r.clk==null?"—":fmt(r.clk),"Link clicks",""],[r.ins==null?"—":`${r.ins} / ${fmt(r.ei)}`,"Installs / planned",""],["₹"+fmt(r.cost),"Cost",""],[rs(r.cpv,1),"₹ / view",""],[rs(r.cpi),"₹ / install",""],[pc(r.eng,r.v,2),"Engagement rate",""],[pc(r.clk,r.v,2),"Viewers who clicked",""],[pc(r.ins,r.clk),"Click to install",""]];
-    return `<details class="cv" data-n="${esc(r.n)}"${openSet.has(r.n)?" open":""}><summary><span class="av">${esc(ini(r.n))}</span><span class="nm"><b>${esc(r.n)}</b><span>${esc(r.ser||"Series not set")}${r.live?" · live "+esc(r.live):""} · ₹${fmt(r.cost)}</span></span><span class="x">${stb(r.st)}</span><span class="c">${k(r.v)}<small>${r.cpv?rs(r.cpv,1)+"/view":""}</small></span><span class="c x">${r.clk==null?"—":fmt(r.clk)}</span><span class="c">${r.ins??"—"}</span><span class="c x">${rs(r.cpi)}</span></summary>
-      <div class="cvb"><div class="mg">${M.map(([b,s,src])=>`<div><b>${esc(b)}</b><span>${esc(s)}${sb(src)}</span></div>`).join("")}</div>
-      <div class="side"><div class="row"><button class="btn p" data-open="${esc(r.n)}">Open script</button>${r.utm?`<button class="btn" data-copy="${esc(r.n)}">Copy tracking link</button>`:""}</div>
-      <div class="row">${okUrl(r.vid)?`<a href="${esc(r.vid)}" target="_blank" rel="noopener">Open reel</a>`:""}${okUrl(r.h)?`<a href="${esc(r.h)}" target="_blank" rel="noopener">@${esc(handle(r.h))}</a>`:""}<span style="color:var(--mut)">${esc(r.f)} followers · ${esc(r.det||"")}</span></div>
-      ${r.er?`<div style="color:var(--mut)">${r.v?`${pc(r.v,r.er,0)} of ${k(r.er)} expected views`:`Expected ${k(r.er)} views`}</div>`:""}
-      ${w.length?`<div class="warn">${w.map(x=>`<span>${esc(x)}</span>`).join("")}</div>`:""}</div></div></details>`; }).join("") : `<div class="empty">No creators match.</div>`;
-};
-const renderEng = () => {
-  const L = rows.filter(r=>r.st==="Live").sort((a,b)=>(b.v||0)-(a.v||0)), S = f => L.reduce((s,r)=>s+(r[f]||0),0);
-  $("enS").textContent = `${fmt(S("lk"))} likes · ${fmt(S("cm"))} comments · ${fmt(S("sh"))} shares · ${fmt(S("sv"))} saves`;
-  $("engTable").innerHTML = `<table><thead><tr><th>Creator</th><th>Views</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Saves</th><th>Reposts</th><th>Engagement</th><th>Link clicks</th></tr></thead><tbody>${L.map(r=>`<tr data-open="${esc(r.n)}"><td>${esc(short(r.n))}</td><td>${fmt(r.v)}</td><td>${fmt(r.lk)}</td><td>${fmt(r.cm)}</td><td>${fmt(r.sh)}</td><td>${fmt(r.sv)}</td><td>${fmt(r.rp)}</td><td>${pc(r.eng,r.v,2)}</td><td>${r.clk==null?"—":fmt(r.clk)}</td></tr>`).join("")}</tbody><tfoot><tr><td>Total</td><td>${fmt(S("v"))}</td><td>${fmt(S("lk"))}</td><td>${fmt(S("cm"))}</td><td>${fmt(S("sh"))}</td><td>${fmt(S("sv"))}</td><td>${fmt(S("rp"))}</td><td>${pc(S("eng"),S("v"),2)}</td><td>${fmt(S("clk"))}</td></tr></tfoot></table>`;
+const renderTable = () => {
+  const L = [...rows].sort((a,b)=>(b.clk||0)-(a.clk||0)||(b.v||0)-(a.v||0)), S = f => L.reduce((s,r)=>s+(r[f]||0),0);
+  $("tbl").innerHTML = `<table><thead><tr><th>Creator</th><th>Status</th><th>Cost</th><th>Views</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Saves</th><th>Link clicks</th><th>Installs</th><th>₹/view</th><th>₹/install</th></tr></thead><tbody>${L.map(r=>`<tr data-open="${esc(r.n)}"><td>${esc(short(r.n))}</td><td style="color:${SCOL[r.st]}">${esc(r.st)}</td><td>${fmt(r.cost)}</td><td>${fmt(r.v)}</td><td>${fmt(r.lk)}</td><td>${fmt(r.cm)}</td><td>${fmt(r.sh)}</td><td>${fmt(r.sv)}</td><td>${r.clk==null?"—":fmt(r.clk)}</td><td>${r.ins??"—"}</td><td>${rs(r.cpv,1)}</td><td>${rs(r.cpi)}</td></tr>`).join("")}</tbody><tfoot><tr><td>Total</td><td></td><td>${fmt(L.filter(r=>r.st!=="Dropped").reduce((s,r)=>s+r.cost,0))}</td><td>${fmt(S("v"))}</td><td>${fmt(S("lk"))}</td><td>${fmt(S("cm"))}</td><td>${fmt(S("sh"))}</td><td>${fmt(S("sv"))}</td><td>${fmt(S("clk"))}</td><td>${fmt(S("ins"))}</td><td></td><td></td></tr></tfoot></table>`;
 };
 const renderSeries = () => {
-  const D = [...new Set(rows.map(r=>r.ser).filter(Boolean))].map(s => { const R = rows.filter(r=>r.ser===s), L = R.filter(r=>r.st==="Live"), c = L.reduce((a,r)=>a+r.cost,0), v = L.reduce((a,r)=>a+(r.v||0),0), i = R.reduce((a,r)=>a+(r.ins||0),0), cl = R.reduce((a,r)=>a+(r.clk||0),0); return {s,n:R.length,l:L.length,c,v,i,cl}; }).sort((a,b)=>b.cl-a.cl);
-  $("seS").textContent = D[0] ? `${D[0].s} leads with ${fmt(D[0].cl)} clicks` : "";
-  $("series").innerHTML = D.map(d=>`<div class="sc"><h3>${esc(d.s)}</h3><dl><dt>Creators live</dt><dd>${d.l} of ${d.n}</dd><dt>Spent on live</dt><dd>₹${fmt(d.c)}</dd><dt>Views</dt><dd>${fmt(d.v)}</dd><dt>Link clicks</dt><dd>${fmt(d.cl)}</dd><dt>Installs</dt><dd>${d.i}</dd><dt>₹ / install</dt><dd>${rs(d.i?d.c/d.i:null)}</dd></dl></div>`).join("");
+  const D = [...new Set(rows.map(r=>r.ser).filter(Boolean))].map(s => { const R = rows.filter(r=>r.ser===s), L = R.filter(r=>r.st==="Live"), c = L.reduce((a,r)=>a+r.cost,0); return {s,n:R.length,l:L.length,c,v:L.reduce((a,r)=>a+(r.v||0),0),i:R.reduce((a,r)=>a+(r.ins||0),0),cl:R.reduce((a,r)=>a+(r.clk||0),0),col:R[0].col}; }).sort((a,b)=>b.cl-a.cl);
+  $("seS").textContent = D[0] ? `${D[0].s} leads on clicks` : "";
+  $("series").innerHTML = D.map(d=>`<div class="sc"><h4><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:linear-gradient(150deg,${d.col[0]},${d.col[1]});margin-right:8px"></span>${esc(d.s)}</h4><div class="rows">${[["Creators live",`${d.l} of ${d.n}`],["Spent",rs(d.c)],["Views",fmt(d.v)],["Link clicks",fmt(d.cl)],["Installs",fmt(d.i)],["Cost per install",rs(d.i?d.c/d.i:null)]].map(([a,b])=>`<div class="rw" style="font-size:14px;padding:7px 0"><span>${a}</span><b>${b}</b></div>`).join("")}</div></div>`).join("");
 };
 const renderPipe = () => {
-  const C = STEPS.concat("Dropped").map(s=>[s, rows.filter(r=>r.st===s).length]).filter(x=>x[1]);
-  $("piS").textContent = C.map(([s,n])=>`${n} ${s.toLowerCase()}`).join(" · ");
-  $("pipe").innerHTML = C.map(([s,n])=>`<div style="flex:${n};background:${SCOL[s]}">${n}</div>`).join("");
-  $("pipeL").innerHTML = C.map(([s,n])=>`<span><i style="background:${SCOL[s]}"></i>${esc(s)} ${n}</span>`).join("");
+  const C = STEPS.concat("Dropped").map(s=>[s, rows.filter(r=>r.st===s)]).filter(x=>x[1].length);
+  $("piS").textContent = `${rows.filter(r=>!["Live","Dropped"].includes(r.st)).length} in the works`;
+  $("pipe").innerHTML = C.map(([s,R])=>`<div style="flex:${R.length};background:${SCOL[s]}"></div>`).join("");
+  $("pipeR").innerHTML = C.map(([s,R])=>`<div class="rw"><span><span style="color:${SCOL[s]}">●</span> ${esc(s)}<small>${esc(R.map(r=>short(r.n)).join(", "))}</small></span><b>${R.length}</b></div>`).join("");
 };
 const tm = t => t ? new Date(t).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"}) : "not yet";
-const renderSources = () => {
-  $("soS").textContent = `Sheet ${tm(at.sheet)} · Adjust ${tm(at.adj)} · Instagram ${tm(at.ig)}`;
-  $("srcs").innerHTML = `<li>Creators, cost, series, script, tracking and reel links, shares, saves and reposts: the Review Campaign tab of the <a href="${SHEET_URL}" target="_blank" rel="noopener">REVIEW FOR ARTIST sheet</a> (${tm(at.sheet)}). Columns are matched by name, so a new "Saves Received" or "Status" column is picked up.</li><li>Views, likes and comments: read from each reel on Instagram (${tm(at.ig)}); the sheet's numbers fill in until a reel has been read. Shares and saves are shown only to the creator, so they stay with the sheet.</li><li>Link clicks and installs: Adjust, campaign Review_Campaign, matched on the creative name in each tracking link, ${START} to today, IST (${tm(at.adj)}).</li>`;
+const renderSrc = () => {
+  const n = rows.filter(r=>r.ig).length, live = rows.filter(r=>r.st==="Live"&&r.vid).length;
+  $("soS").textContent = `Reels ${n} of ${live} read`;
+  $("srcs").innerHTML = [["Views, likes, comments, shares, saves",`Read from each creator's reel on Instagram (${tm(at.ig)}). Reels posted as a Collab with Tuktuki give all five; for the others Instagram only makes views, likes and comments public. Until a reel is read, its figure is the creator's number from the sheet and is marked "sheet".`],["Link clicks and installs",`Adjust, campaign Review_Campaign, ad group = series, creative = creator, ${START} to today, IST (${tm(at.adj)}).`],["Creators, cost, script, links, status",`The Review Campaign tab of the casting sheet (${tm(at.sheet)}).`]].map(([a,b])=>`<div class="rw" style="display:block"><span><b style="display:block;text-align:left">${esc(a)}</b><small style="font-size:13.5px">${esc(b)}</small></span></div>`).join("") + `<div class="rw"><span><a href="${SHEET_URL}" target="_blank" rel="noopener">Open the casting sheet</a></span></div>`;
 };
-
 const openM = n => {
   const r = rows.find(x=>x.n===n); if (!r) return; openM.r = r;
   $("dAv").textContent = ini(r.n); $("dName").textContent = r.n;
-  $("dSub").textContent = `${r.ser||"Series not set"} · ${r.det||"Deliverables not set"} · ₹${fmt(r.cost)}`;
+  $("dSub").textContent = `@${handle(r.h)} · ${r.ser||"no series"}${r.live?" · live "+r.live:""}`;
+  const cell = (i,v,l,f) => `<div>${IC[i]}<b class="num">${v==null?"—":k(v)}</b><span>${l}${f&&r.src[f]==="sheet"?'<span class="tag">sheet</span>':""}</span></div>`;
+  $("dIcons").innerHTML = cell("view",r.v,"Views","v")+cell("like",r.lk,"Likes","lk")+cell("com",r.cm,"Comments","cm")+cell("share",r.sh,"Shares","sh")+cell("save",r.sv,"Saves","sv");
+  const D = [["Link clicks",r.clk==null?"—":fmt(r.clk),pc(r.clk,r.v,2)+" of viewers"],["Installs",r.ins==null?"—":fmt(r.ins),pc(r.ins,r.clk)+" of clicks · "+fmt(r.ei)+" planned"],["Interactions",fmt(r.inter),pc(r.inter,r.v,2)+" of views"],["Reposts",fmt(r.rp),""],["Cost of this creator",rs(r.cost),r.det],["Cost per view",rs(r.cpv,1),""],["Cost per install",rs(r.cpi),""]];
+  $("dRows").innerHTML = D.map(([a,b,s])=>`<div class="rw"><span>${esc(a)}${s?`<small>${esc(s)}</small>`:""}</span><b>${esc(b)}</b></div>`).join("");
+  $("dAct").innerHTML = `${okUrl(r.vid)?`<a class="ab p" href="${esc(r.vid)}" target="_blank" rel="noopener">View reel</a>`:""}${okUrl(r.h)?`<a class="ab" href="${esc(r.h)}" target="_blank" rel="noopener">Profile</a>`:""}${r.utm?`<button class="ab" data-copy="${esc(r.n)}">Copy tracking link</button>`:""}`;
+  const w = [...r.notes]; if (r.st==="Live"&&!r.vid) w.push("Reel link missing in the sheet, so its numbers can't be read from Instagram."); if (r.st==="Live"&&!r.utm&&r.clk==null) w.push("No tracking link, so clicks and installs can't be counted.");
+  $("dWarn").textContent = w.join(" · ");
+  $("dScript").innerHTML = r.brief ? (/^https:/.test(r.brief) ? `The script is in a Google Doc: <a href="${esc(r.brief)}" target="_blank" rel="noopener">open it</a>` : esc(r.brief)) : `<span style="color:var(--sec)">No script shared yet.</span>`;
+  $("dScS").textContent = r.brief.endsWith("…") ? "shortened · full text in sheet" : "";
   const si = STEPS.indexOf(r.st);
-  $("dSteps").innerHTML = r.st==="Dropped" ? `<span class="dr">Dropped</span>` : STEPS.map((s,i)=>`<span class="${i<=si?"on":""}">${esc(s)}</span>`).join("");
-  $("dScript").innerHTML = r.brief ? (/^https:/.test(r.brief) ? `The script is in a Google Doc: <a href="${esc(r.brief)}" target="_blank" rel="noopener">open it</a>` : esc(r.brief)) : `<span style="color:var(--mut)">No script shared yet.</span>`;
-  $("dWarn").textContent = r.brief.endsWith("…") ? "The script is cut short here; the full text is in the sheet." : "";
+  $("dStS").textContent = r.st;
+  $("dSteps").innerHTML = r.st==="Dropped" ? `<div class="on"><i style="background:var(--bad);border-color:var(--bad)"></i>Dropped</div>` : STEPS.map((s,i)=>`<div class="${i<=si?"on":""}"><i></i>${esc(s)}</div>`).join("");
+  $("dUtm").textContent = r.utm || "No tracking link yet.";
   $("dlg").showModal();
 };
-
 const setSync = () => {
-  const ok = mode !== "snapshot";
-  $("sync").className = "sync" + (ok ? " ok" : "");
-  $("syncT").textContent = mode === "live" ? `Live from sheet + Adjust · ${tm(Math.min(at.sheet, at.adj))}` : mode === "published" ? `Updated ${tm(Math.min(at.sheet||Infinity, at.adj||Infinity))} · refreshes hourly` : `Snapshot from ${tm(at.adj)}`;
+  const n = rows.filter(r=>r.ig).length, live = rows.filter(r=>r.st==="Live"&&r.vid).length;
+  $("sync").className = "chip" + (mode!=="snapshot" ? " ok" : "");
+  $("syncT").textContent = mode==="live" ? `Sheet + Adjust live · ${tm(Math.min(at.sheet,at.adj))}` : mode==="published" ? `Updated ${tm(Math.max(at.sheet||0,at.adj||0))} · hourly` : `Snapshot · ${tm(at.adj)}`;
+  $("igChip").className = "chip" + (n ? " ok" : "");
+  $("igT").textContent = n ? `${n} of ${live} reels read from Instagram` : "Reel numbers not read from Instagram yet";
+  const bn = $("bn"); bn.classList.toggle("on", n < live);
+  bn.textContent = n ? `${live - n} live reels haven't been read from Instagram yet; their figures marked "sheet" come from the casting sheet until they are.` : `Reel numbers will come straight from each reel on Instagram once the Meta key is added to the tracker's refresh. Until then the figures marked "sheet" are the creators' numbers from the casting sheet.`;
 };
-const note = t => { $("note").textContent = t || ""; $("note").classList.toggle("on", !!t); };
+const note = t => { if (t) { $("bn").textContent = t; $("bn").classList.add("on"); } };
 const loadJson = async () => {
   try {
     const r = await fetch("data.json?t=" + Date.now(), {cache:"no-store"}); if (!r.ok) throw 0;
@@ -367,49 +393,47 @@ const loadJson = async () => {
     if (typeof d.adj === "string" && /^campaign,/.test(d.adj)) { adjCsv = d.adj; at.adj = Date.parse(d.adjAt) || at.adj; }
     if (d.ig && typeof d.ig === "object") { ig = d.ig; at.ig = Date.parse(d.igAt) || null; }
     mode = "published"; render();
-  } catch(e) {}
-  setSync();
+  } catch(e) { setSync(); }
 };
 const textOf = res => typeof res?.payload === "string" ? res.payload : (res?.content||[]).filter(b=>b.type==="text").map(b=>b.text).join("\n");
 const adjIn = () => ({metrics:["installs","clicks"], dimensions:["campaign","adgroup","creative"], date_period:`${START}:${today()}`, additional_filters:{campaign__contains:"Review", utc_offset:"+05:30"}});
 const shIn = {uri:URI, startPage:2, endPage:2};
-const takeSheet = res => { const R = rowsFromText(textOf(res)); if (parseSheet(R)?.length) { sheetRows = R; at.sheet = res.cache?.storedAt || Date.now(); mode = "live"; render(); setSync(); return true; } return false; };
-const takeAdj = res => { let p = res.payload; if (typeof p === "string") { try { p = JSON.parse(p); } catch(e) {} } if (typeof p?.data === "string" && /^campaign,/.test(p.data)) { adjCsv = p.data; at.adj = res.cache?.storedAt || Date.now(); mode = "live"; render(); setSync(); return true; } return false; };
+const takeSheet = res => { const R = rowsFromText(textOf(res)); if (parseSheet(R)?.length) { sheetRows = R; at.sheet = res.cache?.storedAt || Date.now(); mode = "live"; render(); } };
+const takeAdj = res => { let p = res.payload; if (typeof p === "string") { try { p = JSON.parse(p); } catch(e) {} } if (typeof p?.data === "string" && /^campaign,/.test(p.data)) { adjCsv = p.data; at.adj = res.cache?.storedAt || Date.now(); mode = "live"; render(); } };
 const ERR = {needs_reauth:"needs reconnecting in claude.ai Settings → Connectors", server_not_connected:"isn't connected: check claude.ai Settings → Connectors", approval_required:"needs your approval: press Refresh", not_in_manifest:"is turned off for this page", blocked_by_policy:"isn't available to this page"};
-const errs = {};
-const onErr = (who, e) => { errs[who] = e; const L = Object.entries(errs).filter(([,v])=>v); note(L.length ? L.map(([w,v])=>`${w} ${ERR[v.code]||"couldn't be reached just now; showing the last numbers"}.`).join(" ") : ""); };
+const onErr = (who, e) => { if (e) note(`${who} ${ERR[e.code] || "couldn't be reached just now; showing the last numbers"}.`); };
 let mcp = null;
 const start = async () => {
   try { mcp = await window.claude?.use?.("mcp"); } catch(e) { mcp = null; }
   if (!mcp) { await loadJson(); return; }
-  mcp.watchTool("Microsoft 365","read_resource",shIn, ev => ev.type==="data" ? (takeSheet(ev.result), onErr("The sheet",null)) : onErr("The sheet",ev.error), {refetchInterval:10*60e3});
-  mcp.watchTool("Adjust","reporting_tool",adjIn(), ev => ev.type==="data" ? (takeAdj(ev.result), onErr("Adjust",null)) : onErr("Adjust",ev.error), {refetchInterval:15*60e3});
+  mcp.watchTool("Microsoft 365","read_resource",shIn, ev => ev.type==="data" ? takeSheet(ev.result) : onErr("The sheet",ev.error), {refetchInterval:10*60e3});
+  mcp.watchTool("Adjust","reporting_tool",adjIn(), ev => ev.type==="data" ? takeAdj(ev.result) : onErr("Adjust",ev.error), {refetchInterval:15*60e3});
 };
 const refresh = async () => {
   $("syncT").textContent = "Refreshing…";
   if (!mcp) { await loadJson(); toast("Loaded the latest numbers"); return; }
   const [a, b] = await Promise.allSettled([mcp.callTool("Microsoft 365","read_resource",shIn,{cache:{refresh:true}}), mcp.callTool("Adjust","reporting_tool",adjIn(),{cache:{refresh:true}})]);
-  a.status==="fulfilled" ? (takeSheet(a.value), onErr("The sheet",null)) : onErr("The sheet",a.reason);
-  b.status==="fulfilled" ? (takeAdj(b.value), onErr("Adjust",null)) : onErr("Adjust",b.reason);
+  a.status==="fulfilled" ? takeSheet(a.value) : onErr("The sheet",a.reason);
+  b.status==="fulfilled" ? takeAdj(b.value) : onErr("Adjust",b.reason);
   setSync(); toast("Refreshed");
 };
-
-let saved = {}; try { saved = JSON.parse(localStorage.getItem("tt-creators-open") || "{}"); } catch(e) {}
-document.querySelectorAll("details.pn").forEach(d => { if (d.dataset.k in saved) d.open = saved[d.dataset.k]; d.addEventListener("toggle", () => { saved[d.dataset.k] = d.open; try { localStorage.setItem("tt-creators-open", JSON.stringify(saved)); } catch(e) {} }); });
-$("expAll").onclick = () => document.querySelectorAll("details.pn,details.cv").forEach(d => d.open = true);
-$("colAll").onclick = () => document.querySelectorAll("details.pn,details.cv").forEach(d => d.open = false);
+let saved = {}; try { saved = JSON.parse(localStorage.getItem("tt-creators-v4") || "{}"); } catch(e) {}
+document.querySelectorAll("details.sec").forEach(d => { if (d.dataset.k in saved) d.open = saved[d.dataset.k]; d.addEventListener("toggle", () => { saved[d.dataset.k] = d.open; try { localStorage.setItem("tt-creators-v4", JSON.stringify(saved)); } catch(e) {} }); });
+$("expAll").onclick = () => document.querySelectorAll("details.sec").forEach(d => d.open = true);
+$("colAll").onclick = () => document.querySelectorAll("details.sec").forEach(d => d.open = false);
 $("refresh").onclick = refresh;
-$("sort").onchange = renderList; $("q").oninput = renderList;
+$("sort").onchange = renderGrid; $("q").oninput = renderGrid;
 $("dX").onclick = () => $("dlg").close();
 $("dlg").addEventListener("click", e => { if (e.target === $("dlg")) $("dlg").close(); });
 $("cpS").onclick = () => openM.r?.brief ? copy(openM.r.brief, "Script copied") : toast("No script to copy");
 document.addEventListener("click", e => {
   const c = e.target.closest("[data-copy]"); if (c) { const r = rows.find(x=>x.n===c.dataset.copy); if (r?.utm) copy(r.utm, "Tracking link copied"); return; }
-  const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; renderTabs(); renderList(); return; }
-  const o = e.target.closest("[data-open]"); if (o) { e.preventDefault(); openM(o.dataset.open); }
+  const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; renderTabs(); renderGrid(); return; }
+  const i = e.target.closest("[data-int]"); if (i) { intBy = i.dataset.int; render(); return; }
+  const o = e.target.closest("[data-open]"); if (o) openM(o.dataset.open);
 });
 sheetRows = rowsFromText(JSON.parse($("snapSheet").textContent)); adjCsv = JSON.parse($("snapAdj").textContent);
-render(); setSync(); start();
+render(); start();
 }
 </script>
 </body>
