@@ -457,19 +457,19 @@
 },
 {
 "dim": "country",
-"value": "Switzerland",
-"users": 26,
-"new_users": 4,
-"sessions": 13,
-"minutes_per_user": 1.8
-},
-{
-"dim": "country",
 "value": "Mexico",
 "users": 26,
 "new_users": 1,
 "sessions": 51,
 "minutes_per_user": 0.2
+},
+{
+"dim": "country",
+"value": "Switzerland",
+"users": 26,
+"new_users": 4,
+"sessions": 13,
+"minutes_per_user": 1.8
 },
 {
 "dim": "country",
@@ -601,19 +601,19 @@
 },
 {
 "dim": "language",
-"value": "ta-in",
-"users": 64,
-"new_users": 35,
-"sessions": 70,
-"minutes_per_user": 0.4
-},
-{
-"dim": "language",
 "value": "en-mm",
 "users": 64,
 "new_users": 32,
 "sessions": 88,
 "minutes_per_user": 16.3
+},
+{
+"dim": "language",
+"value": "ta-in",
+"users": 64,
+"new_users": 35,
+"sessions": 70,
+"minutes_per_user": 0.4
 },
 {
 "dim": "language",
