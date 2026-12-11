@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Review campaign creators</title>
+<meta name="claude:search" content="A live creator dashboard for an influencer series-review campaign that reads its tracker sheet and app-attribution installs each time it opens. Creator cards show cost, views, shares, comments, saves, link clicks, installs, cost per view and cost per install; clicking one opens a popup with the script, status steps and links. Bold red header with a conversion funnel, card grid and a sortable table.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a creator-campaign room the marketing team opens daily
+   IDEA a reel's own world: a bold red header like a creator-platform campaign page, creators as profile cards
+   PICTURE white conversion funnel on the red band: spend → views → engagements → link clicks → installs
+   COLOUR red #e5213f band, warm white ground, ink; teal for good, amber for pending; night is the same at dark
+   TYPE Manrope 800 display + Inter text
+   LAYOUT laptop: title+sync left, funnel full width under it, then filters, card grid, series strip, table. Phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f5,#131011);--card:light-dark(#ffffff,#1e1a1b);--sub:light-dark(#f3eeea,#272223);--ink:light-dark(#18120f,#f4eeea);--mut:light-dark(#6e6460,#a99f9a);--line:light-dark(#e9e1db,#342d2e);--red:light-dark(#e5213f,#c81a36);--redk:light-dark(#b0122c,#ff6a80);--teal:light-dark(#0b8a78,#3cc4ae);--amb:light-dark(#b86e00,#f0a93a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--red);color:#fff;padding:clamp(22px,3.5vw,44px) 0 clamp(22px,3vw,36px)}
+.hrow{display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:space-between;align-items:flex-start}
+.hero h1{font-size:clamp(28px,4vw,46px);line-height:1.05;font-weight:800;max-width:22ch;text-wrap:balance}
+.hero .lede{margin:10px 0 0;font-size:16px;opacity:.92;max-width:62ch}
+.sync{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:500}
+.chip i{width:9px;height:9px;border-radius:50%;background:#ffd34d}
+.chip.ok i{background:#7dffc8}.chip.bad i{background:#fff}
+.hbtn{min-height:44px;border-radius:99px;border:1.5px solid rgba(255,255,255,.7);background:transparent;color:#fff;padding:0 18px;font-weight:600;font-size:15px}
+.hbtn:hover{background:rgba(255,255,255,.12)}
+.funnel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:26px;align-items:end}
+.fs{display:flex;flex-direction:column;gap:6px}
+.fs .bar{background:#fff;border-radius:10px;transition:height .7s ease;min-height:8px}
+.fs b{font-family:Manrope,sans-serif;font-size:clamp(22px,2.8vw,34px);font-weight:800;line-height:1}
+.fs span{font-size:13.5px;opacity:.9}
+.fs em{font-style:normal;font-size:13px;background:rgba(0,0,0,.18);border-radius:99px;padding:2px 9px;align-self:flex-start}
+.kline{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:10px;margin-top:20px;border-top:1px solid rgba(255,255,255,.35);padding-top:16px}
+.kline div{font-size:14px;opacity:.95}.kline b{display:block;font-family:Manrope,sans-serif;font-size:24px;font-weight:800}
+.err{margin-top:14px;background:#fff;color:#18120f;border-radius:10px;padding:12px 14px;font-size:14px;display:none}
+.err.on{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.err button{min-height:40px;border-radius:99px;border:0;background:#18120f;color:#fff;padding:0 16px;font-weight:600}
+@media(max-width:700px){.funnel{grid-template-columns:repeat(2,minmax(0,1fr))}.fs .bar{display:none}.fs:last-child{grid-column:span 2}}
+</style>
+<header class="hero"><div class="in">
+  <div class="hrow">
+    <div>
+      <h1 id="finding">Review Campaign creators</h1>
+      <p class="lede" id="lede">Influencer series reviews for Accidental Wife, Double Trouble and Madanika, tracked from the casting sheet and Adjust.</p>
+    </div>
+    <div class="sync"><span class="chip" id="chip"><i></i><span id="chipT">Connecting to sheet and Adjust…</span></span><button class="hbtn" id="refresh">Refresh</button></div>
+  </div>
+  <div class="err" id="err"><span id="errT"></span><button id="errB" hidden>Allow live data</button></div>
+  <div class="funnel" id="funnel"></div>
+  <div class="kline" id="kline"></div>
+</div></header>
+
+<style>
+.clk{padding:clamp(24px,3vw,40px) 0 8px}
+.clk .hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:14px}
+.clk h2{font-size:clamp(22px,2.6vw,30px);line-height:1.1;max-width:30ch}
+.clk .hd p{margin:4px 0 0;color:var(--mut);font-size:14.5px}
+.tot{display:flex;gap:22px}.tot div{text-align:right}.tot b{display:block;font-family:Manrope,sans-serif;font-size:30px;font-weight:800;line-height:1}.tot span{font-size:13px;color:var(--mut)}
+.cl{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px 16px}
+.cr{display:grid;grid-template-columns:minmax(8em,13em) minmax(0,1fr) 4.5em 4.5em 5.5em;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer;width:100%;background:none;border-left:0;border-right:0;border-top:0;text-align:left}
+.cr:last-child{border-bottom:0}.cr.h{cursor:default;font-size:12.5px;color:var(--mut);padding:10px 0 6px}
+.cr .n{font-weight:600;font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.cr .n small{display:block;font-weight:400;font-size:12.5px;color:var(--mut)}
+.cr .t{height:22px;background:var(--sub);border-radius:6px;position:relative;overflow:hidden}
+.cr .t i{position:absolute;inset:0 auto 0 0;background:var(--red);border-radius:6px}.cr .t u{position:absolute;inset:0 auto 0 0;background:var(--teal);border-radius:6px;text-decoration:none}
+.cr .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;font-size:14.5px}
+.cr .v.m{color:var(--mut);font-weight:500}
+.lgd{display:flex;gap:16px;font-size:13px;color:var(--mut);margin-top:10px;flex-wrap:wrap}.lgd i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+@media(max-width:600px){.cr{grid-template-columns:minmax(0,1fr) 3.6em 3.6em 4.6em}.cr .t{grid-column:1/-1;grid-row:2;height:14px}.tot b{font-size:24px}}
+</style>
+<section class="clk"><div class="in">
+  <div class="hd"><div><h2 id="clkH">Who sent people to the app</h2><p>Link clicks on each creator's tracking link and the installs that followed (Adjust, Review_Campaign)</p></div><div class="tot" id="clkTot"></div></div>
+  <div class="cl" id="clkList"></div>
+  <div class="lgd"><span><i style="background:var(--red)"></i>Link clicks</span><span><i style="background:var(--teal)"></i>Installs, drawn on the same scale</span></div>
+</div></section>
+
+<style>
+.ctl{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.ctl .in{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-top:12px;padding-bottom:12px}
+.tabs{display:flex;gap:6px;overflow-x:auto;flex:1 1 420px;scrollbar-width:none}
+.tab{flex:none;min-height:40px;border-radius:99px;border:1px solid var(--line);background:var(--card);padding:0 14px;font-size:14px;font-weight:600;display:flex;gap:7px;align-items:center}
+.tab span{color:var(--mut);font-weight:500}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.tab[aria-pressed=true] span{color:inherit;opacity:.7}
+.ctl select,.ctl input{font:inherit;font-size:16px;min-height:42px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+.ctl input{width:200px}
+.seg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.seg button{min-height:40px;padding:0 14px;border:0;background:var(--card);font-size:14px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:600px){.ctl{position:static}.ctl input{flex:1 1 100%;width:auto}}
+</style>
+<nav class="ctl"><div class="in">
+  <div class="tabs" id="tabs"></div>
+  <select id="sort" aria-label="Sort creators"><option value="ins">Most installs</option><option value="v">Most views</option><option value="cpv">Lowest ₹/view</option><option value="cpi">Lowest ₹/install</option><option value="cost">Highest cost</option><option value="clk">Most link clicks</option><option value="sh">Most shares</option><option value="cm">Most comments</option></select>
+  <input id="q" type="search" placeholder="Search creator or series" aria-label="Search">
+  <div class="seg"><button id="vCards" aria-pressed="true">Cards</button><button id="vTable" aria-pressed="false">Table</button></div>
+</div></nav>
+
+<style>
+main{padding:22px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.cc:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(40,10,10,.10)}
+.ch{display:flex;gap:12px;align-items:center}
+.av{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;color:#fff;font-family:Manrope,sans-serif;font-weight:800;font-size:17px}
+.cn{flex:1;min-width:0}.cn h3{font-size:17px;line-height:1.2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cn div{font-size:13px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st{flex:none;font-size:12.5px;font-weight:600;border-radius:99px;padding:4px 10px;white-space:nowrap}
+.tags{display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
+.tags span{background:var(--sub);border-radius:6px;padding:2px 8px;color:var(--mut)}
+.tags span.s{color:#fff}
+.m4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.m4 div{padding:9px 4px 8px 0}.m4 b{display:block;font-family:Manrope,sans-serif;font-size:19px;font-weight:800;line-height:1.15}
+.m4 span{font-size:12.5px;color:var(--mut)}
+.m4 .good b{color:var(--teal)}
+.eng{font-size:13.5px;color:var(--mut);display:flex;gap:12px;flex-wrap:wrap}
+.eng b{color:var(--ink);font-weight:600}
+.pg{font-size:12.5px;color:var(--mut)}
+.pg .t{height:6px;border-radius:9px;background:var(--sub);margin-top:5px;overflow:hidden}.pg .t i{display:block;height:100%;background:var(--red);border-radius:9px}
+.acts{display:flex;gap:8px;margin-top:auto}
+.ab{flex:1;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:600}
+.ab.p{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.empty{padding:40px;text-align:center;color:var(--mut);background:var(--card);border-radius:16px;border:1px dashed var(--line)}
+</style>
+<main><div class="in">
+  <div id="cards" class="grid"></div>
+  <div id="tableWrap" hidden></div>
+</div></main>
+
+<style>
+.ser{padding:26px 0 40px}
+.ser h2{font-size:22px;margin-bottom:12px}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;border-top:5px solid}
+.sc h3{font-size:18px;margin-bottom:8px}
+.sc dl{display:grid;grid-template-columns:auto auto;gap:4px 10px;margin:0;font-size:14px}
+.sc dt{color:var(--mut)}.sc dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{font-size:12.5px;color:var(--mut);font-weight:600;text-align:right;padding:12px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:10px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+tbody tr{cursor:pointer}tbody tr:hover{background:var(--sub)}
+tfoot td{font-weight:700;border-bottom:0}
+.foot{font-size:13px;color:var(--mut);margin-top:14px;max-width:85ch}
+.foot a{color:var(--redk)}
+</style>
+<section class="ser"><div class="in">
+  <h2 id="serH">By series</h2>
+  <div class="sg" id="series"></div>
+  <p class="foot" id="foot"></p>
+</div></section>
+
+<style>
+dialog{border:0;padding:0;border-radius:20px;width:min(980px,calc(100vw - 20px));max-height:calc(100dvh - 20px);background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4);overflow:hidden}
+dialog::backdrop{background:rgba(25,8,10,.6)}
+.mt{background:var(--red);color:#fff;padding:18px 22px;display:flex;gap:14px;align-items:center}
+.mt .av{border:2px solid rgba(255,255,255,.7)}
+.mt h3{font-size:24px;line-height:1.1}.mt p{margin:2px 0 0;font-size:14px;opacity:.92}
+.mt a{color:#fff}
+.x{margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:24px;line-height:1;flex:none}
+.mbody{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);max-height:calc(100dvh - 110px);overflow:auto}
+.mL{padding:18px 22px;border-right:1px solid var(--line)}.mR{padding:18px 22px;background:var(--sub)}
+@media(max-width:760px){.mbody{grid-template-columns:minmax(0,1fr)}.mL{border-right:0}}
+.lbl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 8px;font-weight:700;font-size:15px}
+.sb{min-height:36px;border-radius:99px;border:1px solid var(--line);background:var(--card);padding:0 12px;font-size:13px;font-weight:600}
+.script{font-size:16px;line-height:1.65;white-space:pre-wrap;background:var(--sub);border-radius:12px;padding:14px 16px}
+.warn{font-size:13.5px;color:var(--amb);margin:10px 0 0;display:grid;gap:4px}
+.steps{display:grid;gap:0;margin-bottom:16px}
+.step{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:center;font-size:14px;padding:4px 0;color:var(--mut)}
+.step i{width:14px;height:14px;border-radius:50%;border:2px solid var(--line);justify-self:center;background:var(--card)}
+.step.on{color:var(--ink);font-weight:600}.step.on i{background:var(--teal);border-color:var(--teal)}
+.step.now i{box-shadow:0 0 0 4px color-mix(in srgb,var(--teal) 30%,transparent)}
+.step.drop i{background:var(--red);border-color:var(--red)}
+.ms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.ms div{background:var(--card);border-radius:12px;padding:10px 12px}
+.ms b{display:block;font-family:Manrope,sans-serif;font-size:21px;font-weight:800;line-height:1.15}.ms span{font-size:12.5px;color:var(--mut)}
+.lk{display:grid;gap:8px;font-size:13px}
+.lk div{background:var(--card);border-radius:10px;padding:8px 10px;display:flex;gap:8px;align-items:center}
+.lk code{flex:1;overflow-wrap:anywhere;font-size:12.5px}
+.lk a{color:var(--redk);font-weight:600}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20}
+.toast.on{opacity:1}
+</style>
+<dialog id="dlg">
+  <div class="mt"><div class="av" id="mAv"></div><div style="min-width:0"><h3 id="mName"></h3><p id="mSub"></p></div><button class="x" id="mX" aria-label="Close">×</button></div>
+  <div class="mbody">
+    <div class="mL">
+      <div class="lbl"><span>Script</span><button class="sb" id="cpS">Copy script</button></div>
+      <div class="script" id="mScript"></div>
+      <div class="warn" id="mWarn"></div>
+    </div>
+    <div class="mR">
+      <div class="lbl"><span>Script status</span><span id="mStatus" style="font-weight:500;font-size:13px;color:var(--mut)"></span></div>
+      <div class="steps" id="mSteps"></div>
+      <div class="lbl"><span>Performance</span></div>
+      <div class="ms" id="mStats"></div>
+      <div class="lbl"><span>Links</span></div>
+      <div class="lk" id="mLinks"></div>
+    </div>
+  </div>
+</dialog>
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="snapSheet">"## Sheet: Review Campaign  — 23 rows × 27 columns (A1:AA23)\nInfluencer Name \tChannel Link \tFollowers\tCost \tCampaign Details \tSeries Reviewed\tBrief \tUTM Link \tVideo Link \tLive Date\tExpected Reach \tReach Recived \tExpected Shares\tShares Recieved \tExpected comments\tComments Recieved \tRepost \tExpected Installs \tInstalls Recieved\t\t\t\t\t\t\t\t8000\nPraveen Mishra\thttps://www.instagram.com/filmyhood__?bqrl=MTNycnQ5dzF5bWRpOQ==\t83.5k\t7000\tSeries Review + Auto DM\tAccidental Wife \tSochiye aap dulhan banke mandal me khadi hi aur dulha ata hi nahi! Upar se uski maa sabke samne aap ke muu par blank cheque phek de. Ha kyuki aisa hi hota hi ishaani ke saath jo ki ek orphan junior architect hai jise paiso ke ghamad se sakt nafrat hi aur samar bansal ki maa use  sabke samne zaleel krti hi ye kehkar ki uski aukaat nahi hi unke ghr ki bahu banne ki. Aur fir gusse me ishaani mandap ke bahar khade ek mamuli security guard se shaadi ka ailaan kr deti hi. Lekin usse andaja bhi nahi hi ki he koi mamuli security guard nahi balki desh ke sab se bade business empire ka waaris, abhimanyu ahuja hai. Lekin isahaani ke liye wo bs ek berozgaar pati hi jo chupke chupke uski life ki har problem solve kr rha hi pr ye raaz kab tak chupega? Aur iske baad bhai story me aise aise twist aate hi jo tumne bilkul bhi imagine nahi kiya hoga kyuki kuch aisa hone wala hi jo ishaani aur abhimanyu ki poori zindagi badal kr rakh deta hi. Ab inke saath aage kya kya hota hi wo sb jaane ke liye abhi dek…\thttps://tuktuki.go.link/video?series_id=3dd678c9-a80b-44db-8c48-bcee6271a67d&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Accidental_Wife&adj_creative=Praveen_Mishra&adj_deep_link_id=431905\thttps://www.instagram.com/reel/Dgu5B9nItrm/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==\t9th Dec\t65k\t14000\t\t36\t\t30\t5\t350\t\t\t\t\t\t\t\t\t\nShahnawaz saifi\thttps://www.instagram.com/saifi_flix/\t288K\t15000\tSeries Review + Auto DM\tDouble Trouble \tBhai, socho… ek company se 40 crore rupaye chori ho jaate hain, aur sabse shocking baat ye hai ki chor koi bahar wala nahi, balki company ke andar hi chhupa hua hai!  Kahani mein entry hoti hai Raju ki, jiska kirdaar Ajaz Khan nibha rahe hain. Jab company ke business transactions mein gadbad saamne aati hai, toh Raju seedha apne boss se sawaal karne pahunch jaata hai. Lekin jaise-jaise woh is 40 crore ki chori ki sachchai jaanne ki koshish karta hai, waise-waise kahani mein saamne aate hain aise raaz, double-role ka twist aur unexpected turns, jo tumhein confuse bhi karenge aur suspense mein bhi rakhenge. Aur yahi wajah hai ki iska naam hai Double Trouble! Agar tumhein short episodes mein suspense, thriller aur unexpected twists dekhna pasand hai, toh is series ko TukTuki App par zaroor check karna. Aur agar tumhe iska direct link chahiye to jaldi se comment section mein “Link” type kardo.\thttps://tuktuki.go.link/video?series_id=3c3fba29-7bab-4173-91b3-9bcc890e9611&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Double_Trouble&adj_creative=Shahnawaz&adj_deep_link_id=431392\thttps://www.instagram.com/reel/DgrKNSPKOFc/?evlk=b2pobW8wdHpyazh3\t8th Dec\t100k\t40000\t\t259\t\t114\t28\t750\t2\t\t\t\t\t\t\t\t\nCinema popcorn\thttps://www.instagram.com/cinema_popcorn1/reels/\t74.4K\t3000\tSeries Review + Auto DM\tAccidental Wife \tYaar, these vertical dramas are honestly mind-blowing! Jis tarah se ye apni stories present karte hain, woh genuinely incredible hai. Recently maine ek show dekha tha, Tuk Tuki, aur mujhe iska concept kaafi interesting laga. Aur ab ek aur show mila hai, Accidental Wife. Story hai Ishaani ki, jo apni shaadi ke din apne fiancé aur uski rich family ke haathon buri tarah insult hoti hai. Gusse aur badle ki aag mein woh ek security guard Abhimanyu se shaadi kar leti hai. Lekin twist ye hai ki jise woh ek normal security guard samajh rahi hai, woh actually desh ke sabse bade business empire ka billionaire heir hai! Ab Abhimanyu apni asli identity chhupakar Ishaani ke saath ek chhote se 1-BHK flat mein rehne lagta hai. Lekin jab secrets, jealousy aur revenge saamne aate hain, toh inki zindagi mein kya hota hai, ye dekhna kaafi interesting hai!       !\tDropped\t\t\t50k\t\tAgreement pending \t\t\t\t\t150\t\t\t\t\t\t\t\t\t\nPriyanshu\thttps://www.instagram.com/cinemaminister?gwpx=aDFveHJlMXYwbzB3\t26.3K\t7000\tSeries Review + Auto DM\tMadanika \tBhai, socho agar tumhari life mein ek aisi ladki aa jaaye jo tumhari har wish poori kar sakti hai, toh kya tum usse apni life mein jagah doge Toh Madanika ki story bhi kuch aisi hi hai! Kahani hai Arjun ki, jiski life mein paisa, respect aur khushiyan sab kuch khatam ho chuka hota hai. Lekin ek din usse milti hai ek mysterious book, jiske through woh Madanika naam ki ek supernatural ladki ko summon karta hai. Aur uske baad Arjun ki life completely change ho jaati hai. Paisa, power aur respect sab kuch milne lagta hai. Lekin twist tab aata hai jab Madanika apni powers ke badle Arjun se kuch aisa maangti hai, jiski usne kabhi imagination bhi nahi ki hoti! Ab kya Arjun apni wishes ki keemat chuka payega Ye jaanne ke liye dekhna Madanika, available on TukTuki app\thttps://tuktuki.go.link/video?series_id=a7b35db0-6418-40d4-8664-d6612865e108&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Madanika&adj_creative=Priyanshu&adj_deep_link_id=431800\thttps://www.instagram.com/reel/Dgu-dtDB6jl/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==\t9th Dec\t50k\t25000\t\t739\t\t94\t24\t350\t\t\t\t\t\t\t\t\t\nMr sameer\thttps://www.instagram.com/mr_sam_reviews?hvrq=MWp1aTBkOW1mNjB4MQ==\t219K\t12000\tSeries Review + Auto DM\tDouble Trouble \tJiske naam se poora underworld kaanpta hai, uska khud ka beta use ek gareeb auto wala samajhta hai. Kahani hai Raju ki, jo asal mein hai Arjun Raizada, shehar ka sabse khatarnak Don. Biwi se kiye vaade ki wajah se wo bete ke liye auto chalata hai aur sabki beizzati chup-chaap sehta hai. Phir ek billionaire businesswoman Reema seedha usi auto wale ko shaadi ka proposal de deti hai. Ghar mein dushman ghus aate hain, aur ek ₹100 crore ka necklace Raju ko chor bana deta hai. Aur yahin se shuru hoti hai asli kahani. Aise-aise twist aate hain ki big budget movies bhi feeki lagengi. Peeth pe goli, black suit, haath mein gulaab… aur phir hoti hai Don ki wapsi. Ajaz Khan ko aapne controversies mein toh bahut dekha hoga, par yahan unki dhaasu acting dekhoge. Ye ek micro drama hai jo ek second ke liye bhi bore nahi hone deta. Show ka naam hai Double Trouble, Show ka naam hai Double Trouble. Dekhna chahte ho? Comment mein \"TukTuki\" likho, aur show ka link aapke DM mein aa jayega!\thttps://tuktuki.go.link/video?series_id=3c3fba29-7bab-4173-91b3-9bcc890e9611&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Double_Trouble&adj_creative=Sameer&adj_deep_link_id=431913\thttps://www.instagram.com/reel/Dgul8Iiye0t/?evlk=MWxnN3B3ZWRsbmU1eQ==\t9th Dec\t90k\t147000\t\t\t\t68\t\t600\t\t\t\t\t\t\t\t\t\nVikas dikshit\thttps://www.instagram.com/watchit.bro?lqvp=MWUzZGh1NHpwZGUxZg==\t150K\t8000\tSeries Review + Auto DM\tAccidental Wife \tAaj kal aise vertical drama bhut tabahi macha rhe hai, ek video dekho pe wo aise moment pe rukegi  ki uska dusra part dekhne ke liye mai kuchh bhi kar sakta hu kuchh bhi  Abhi maine ek aisa hi drama dekha accidental wife  Kahani hai ishani ki jo apne hone wale pati or uski ameer family ke hatho gandi tarah bezzati karwake tanatani me waha khade ek security gaurd se shadi krleti hai ab twist ye hai jise wo ek gareeb security gaurd smjh ri hai wo desh ki sabse bade business empire ka hone wala malik hai  Ab ye security gaurd jiska naam abhimanyu hai ye ishani ke sath uske 1 bhk me rehne lagta hai or chhup chhup ke uski har problem solve krne lagt hai  Mai to paglaya hua hu ye janne ke liye ki jab ishani ko pata chlega ki ye security gaurd kitni badi top hai to kya hi dhamaka machega mai to kehta hu tum bhi dekho ye show link bio me mil jayega\tWill share the video today\t\t11th Dec\t50k\t\t\t\t\t\t\t400\t\t\t\t\t\t\t\t\t\nAnubhav Mishra\thttps://www.instagram.com/chaloreviewkaren?cnvx=azc0bWJ6NWpsbm1q\t179K\t15000\tSeries Review + Auto DM\tMadanika \tBhai es auraat se Bach ke rhna, aisi auraat nai dekhi, kya hai ye      ( THIS IS HOOK LINE). Socho, ek aisi khoobsurat aurat tumhari zindagi badalne aa jaye, tumhe paisa, power aur woh sab kuch de de jiska tumne kabhi sapna dekha tha… Lekin badle mein woh tumse tumhari MOHABBAT hi maang le! 😨 Yes yes Bhai aisa hi khatranak plot twist es series me dekhne ko milega jiska naam Hai madanika. Story hai Arjun ki, jiski life mein kuch bhi sahi nahi chal raha. Na paisa, na respect aur na hi koi apna. Lekin tabhi uski mulaqat ek mysterious old man se hoti hai, jo use ek ancient book deta hai. Aur fir us book se arjun ki life me aati h madanika, jo ki arjun ko wo sab deti Hai jo usse chaiye, paisa , job , ejjat sab kuch. Aur yahin se shuru hota hai asli game, qunki madanika ko chaiye priya joki arjun ki life me hai.  Ab Arjun ke saamne ek taraf hai woh luxurious life jo Madanika ne use di hai, aur doosri taraf woh genuine love jo Priya ke saath hai. Toh kya Arjun Madanika ke obsession se bach p…\thttps://tuktuki.go.link/video?series_id=a7b35db0-6418-40d4-8664-d6612865e108&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Madanika&adj_creative=Anubhav_Mishra&adj_deep_link_id=431900\thttps://www.instagram.com/reel/DgzDVooxEK7/?knvt=eXdnbGFtYzFkZDh0\t11th Dec\t100k\t\t\t\t\t\t\t750\t\t\t\t\t\t\t\t\t\nSiddhanth bharadwaj\thttps://www.instagram.com/newverse01?cnvx=enB3NmlvNms1Y3Rs\t211K\t15000\tSeries Review\tDouble Trouble \tImagine a driver… jo khud ek multi-billionaire hai, aur jise poori duniya mara hua samajhti hai. Aakhir aisa kya hua hoga uski life mein… ki woh hazaaron crore ka saamraajya chhodkar, apni asli pehchaan chhupaye ek driver ki zindagi jee raha hai? Is series ka plot by God itna crazy hai ki Taarak Mehta ki jagah pichhle teen din se khaana khaate time main ye series dekh raha hoon. Ye ek addiction jaisi hai, boss! Iska plot suno, phir khud decide karna dekhna hai ki nahi. Kahani hai Raju ki, jo Mira naam ki ek ameer businesswoman ka driver hai. Log iski roz beizzati karte hain, ise iski aukaat yaad dilaate hain. Magar ye sab chupchaap sehta rehta hai. Magar kahani tab paagalon jaisi crazy ho jaati hai, jab ek din Mira khud apne hi driver se shaadi kar leti hai… Haan, Raju se! Aur doosri taraf Raju ka beta ek facial recognition technology par kaam kar raha hai. Jiske banne ke baad use pata lagta hai ki iske baap ka chehra ek mare hue multi-billionaire ki shakal se 96% match hota hai. Magar…\tWill share the video today\t\t11th Dec\t80k \t\t\t\t\t\t\t750\t\t\t\t\t\t\t\t\t\nVipin kumar\thttps://www.instagram.com/thefilmyman0007?hvrq=OHBhejI2bjY2YXIz\t178K\t8000\tSeries Review + Auto DM\tAccidental Wife \tSocho, ek ladki jisne badle ki aag mein ek security guard se shaadi kar li, lekin use kya pata tha ki jise woh gareeb samajh rahi hai, woh asal mein ek billionaire hai! Story hai Ishaani ki, jise shaadi ke din uska fiancé Samar mandap mein akela chhodkar bhaag jaata hai. Gusse aur majboori mein Ishaani ek security guard Abhimanyu se shaadi kar leti hai. Lekin Ishaani ko bilkul idea nahi hota ki Abhimanyu koi normal security guard nahi, balki ek bahut bade business empire ka waaris hai. Woh apni billionaire identity chhupakar Ishaani ke saath ek chhote se flat mein rehta hai aur secretly uski har problem solve karta hai. Lekin kahani mein twist tab aata hai jab Samar dobara unki life mein entry leta hai aur Abhimanyu ko barbaad karne ki planning karta hai. Ab jab Ishaani ke saamne Abhimanyu ki asli identity aayegi, toh kya unka rishta bach paayega? Watch Accidental Wife to find out!\tVideo Pending\t\t\t50k\t\tAgreement pending \t\t\t\t\t400\t\t\t\t\t\t\t\t\t\nThe cinema circus (Ankit Raghav)\thttps://www.instagram.com/thecinemacircus?knvt=eGRoejlsd3ZobW0x\t106K\t10000\tSeries Review + Auto DM\tDouble Trouble \tkon kehta hai india mai acche shows nahi bante ek baar aap is show ko to dekho&#x20; Kahani hai Raju ki, jo ek normal auto-rickshaw driver bankar apne bete Shiv ke saath zindagi guzaar raha hai. Lekin uski asli pehchaan kuch or hi hai vo ek aisa Don jiske naam se bade-bade log darte hain. Darasal, apni wife se kiye ek waade ki wajah se usne apni poori criminal duniya se doori bana li hai, taaki uske bete ko kabhi uske past ki wajah se koi takleef na ho. Lekin twist tab aata hai jab Raju ki life mein entry hoti hai Reema ki, jo khud ek billionaire businesswoman hai. Aur fir kuch esa hota jai  jiske baad dono ki shaadi bhi ho jaati hai. Ab ek taraf hai billionaire wife, doosri taraf hai bete ki problems, aur teesri taraf Raju ka woh khatarnak past jo kabhi bhi uske saamne aa sakta hai. Lekin asli maza tab aata hai jab kuch log Raju ko ek normal auto driver samajhkar uske parivaar ko nuksaan pahunchane ki koshish karte hain. or fir jo aage hota hai vo aapne socha bhi nahi hoga agar aap is…\tokay\thttps://www.instagram.com/reel/Dgw_LPdRdsc/?fqnt=c2JkcGw3ZDRvMDc2\t10th Dec\t50k\t9000\tAgreement pending \t\t\t16\t\t500\t\t\t\t\t\t\t\t\t\nFilmy varun\thttps://www.instagram.com/filmyvarun5?gwpx=ZnJ6ZWFsbmE4dDhu\t16.7K\t7000\tSeries Review + Auto DM\tMadanika \thttps://docs.google.com/document/d/1pQzT-SlX1NC1GfM14wi5XsLYiB_G8dW2IrhTGI0finw/edit?usp=drivesdk\thttps://tuktuki.go.link/video?series_id=a7b35db0-6418-40d4-8664-d6612865e108&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Madanika&adj_creative=Varun&adj_deep_link_id=431393\thttps://www.instagram.com/reel/Dgr6SuyRR2x/?gwpx=YnBveDE5aG54MXh4\t8th Dec\t20k\t1800\t\t\t\t\t\t350\t\t\t\t\t\t\t\t\t\nZakir Akram \thttps://www.instagram.com/zakstudioz?dmpr=aDc0eXRyM3BhazBq\t269k\t15000\tSeries Review + Auto DM\tAccidental Wife \tBhai, imagine karo… ek shaadi ka mandap saja hua hai, dulhan apni nayi zindagi shuru karne wali hai, lekin use zara bhi andaaza nahi ki uski jaan khatre mein hai! Aur tabhi entry hoti hai ek aise security guard ki, jo dikhne mein toh aam guard lagta hai, lekin uska asli maksad aur pehchaan kisi ko bhi hila sakti hai! Kahani mein entry hoti hai Sharad Malhotra ki, jo ek security guard ka disguise lekar shaadi mein pahunchte hain. Lekin bhai, woh yahan sirf dulhan ki security karne nahi, balki use ek bade khatre se bachane aaye hain. Ab jaise-jaise shaadi aage badhti hai, waise-waise saamne aate hain chhupe hue raaz, secret identities, laakhon ke offers aur family ke aise shocking twists, jahan apna hi apna dushman ban sakta hai! Lekin sabse interesting baat ye hai ki jis security guard ko sab ek aam insaan samajh rahe hain, aakhir woh hai kaun? Aur dulhan ko bachane ke peeche uska asli raaz kya hai? Bhai, agar tumhein romance, suspense, family drama aur har episode mein naye twists wali…\thttps://tuktuki.go.link/video?series_id=3dd678c9-a80b-44db-8c48-bcee6271a67d&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Accidental_wife&adj_creative=Zak&adj_deep_link_id=431796\thttps://www.instagram.com/reel/Dgt3wI3Tohg/?bqrl=MXYxZmVxcTQzcmkx\t9th Dec\t100k\t35300\t\t10\t\t59\t9\t750\t\t\t\t\t\t\t\t\t\nHarshit\thttps://www.instagram.com/mrcinefyre?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==\t24.4K\t8000\t\t\t\t\t\t\t\t\t\t\t\t\t\t400\t\t\t\t\t\t\t\t\t\nSameer\thttps://www.instagram.com/im_megablow?utm_source=ig_web_button_share_sheet&avpt=ZDNlZDc0MzIxNw==\t33.2K\t6000\t\tMadanika \tWill share the script today \t\t\t\t\t\t\t\t\t\t\t300\t\t\t\t\t\t\t\t\t\nAifilmverss\thttps://www.instagram.com/aifilmverss?utm_source=ig_web_button_share_sheet&hvrq=ZDNlZDc0MzIxNw==\t3658\t3000\t\t\t\t\t\t\t\t\t\t\t\t\t\t150\t\t\t\t\t\t\t\t\t\nDilip jhadav\thttps://www.instagram.com/cinedarshak?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==\t247K\t15000\t\tDouble Trouble \tभाई, विचार करा तुम्ही ज्या साध्या रिक्षावाल्याला भिकारी म्हणून हिणवताय तोच माणूस तुमच्या कंपनीचा खरा मालक निघाला तर? सिरीयसली ही स्टोरी ऐकून तुमचं डोकं चक्रावून जाईल. राजू बाहेरून एकदम सिम्पल रिक्षावाला बनून राहतो पण ॲक्च्युअली तो अर्जुन रायजादा आहे एक असा खतरनाक अंडरवर्ल्ड डॉन ज्याचे स्वतःचे मोठमोठे बिझनेस एम्पायर आहेत.  बायकोला दिलेल्या एका प्रॉमिसमुळे तो आपली ही पॉवर आणि पैसा स्वतःच्या मुलापासून सुद्धा लपवून जगतोय. पण भाई गेम तेव्हा पलटतो जेव्हा राजू एका बिलियनेअर बिझनेसवुमनला रीमाला किडनॅपर्सपासून वाचवतो आणि ती थेट या रिक्षावाल्याला प्रपोज करून लग्न करते.  लग्नानंतर खरी मजा सुरू होते. रीमाचा भाऊ आणि आजूबाजूचे श्रीमंत लोक राजूला गरीब रिक्षावाला समजून त्याचा प्रचंड इन्सल्ट करतात. इतकंच नाही तर त्याने रीमाला गिफ्ट केलेल्या १०० कोटींच्या डायमंड नेकलेसवरून त्याच्यावर चोरीचा आळ लावतात आणि थेट रीमाच्या जीवावर उठतात. आणि मग भाई तो शांत बसलेला रिक्षावाला संपतो आणि ब्लॅक सूटमध्ये खरा डॉन अर्जुन रायजादा एन्ट्री मारतो.  भाई त्यानंतर जो काही रिव्हेंज आणि राडा होतो ना बघून अंगावर काटा येईल. एकदा…\thttps://tuktuki.go.link/video?series_id=3c3fba29-7bab-4173-91b3-9bcc890e9611&adj_t=1yo40dkz&adj_campaign=Review_Campaign&adj_adgroup=Double_Trouble&adj_creative=Dilip_Jhadav&adj_deep_link_id=431542\t\t8th Dec\t\t\tAgreement details shared\t\t\t\t\t750\t\t\t\t\t\t\t\t\t\nJaspal\thttps://www.instagram.com/shredsandcuts?utm_source=ig_web_button_share_sheet&jplx=ZDNlZDc0MzIxNw==\t28.1K\t4500\t\tMadanika \t\t\t\t\t\t19000\t\t\t\t42\t9\t225\t\t\t\t\t\t\t\t\t\nVijay pal\thttps://www.instagram.com/vijay.talkies?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==\t24.7K\t5000\t\t\t\t\t\t\t\t\t\t\t\t\t\t250\t\t\t\t\t\t\t\t\t\nDharmdev\thttps://www.instagram.com/feku_reviwe?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw==\t13.8K\t800\t\t\t\t\t\t\t\t\t\t\t\t\t\t40\t\t\t\t\t\t\t\t\t\nAnkit jaswal\thttps://www.instagram.com/movies_with_ankit?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==\t4496\t2500\t\tAccidental Wife \t\t\t\t\t\t\t\t\t\t\t\t125\t\t\t\t\t\t\t\t\t\nSandeshkanoj\thttps://www.instagram.com/sandesh_review?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==\t26.8K\t1500\t\t\t\t\t\t\t\t\t\t\t\t\t\t75\t\t\t\t\t\t\t\t\t\nAakansha\thttps://www.instagram.com/cinetalezz?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==\t70.8K\t10000\t\t\t\t\t\t\t\t\t\t\t\t\t\t500\t\t\t\t\t\t\t\t\t\nFormulas:\nAA1: =120000/15\nR2: =D2/20\nR3: =D3/20\nR4: =D4/20\nR5: =D5/20\nR6: =D6/20\nR7: =D7/20\nR8: =D8/20\nR9: =D9/20\nR10: =D10/20\nR11: =D11/20\nR12: =D12/20\nR13: =D13/20\nR14: =D14/20\nR15: =D15/20\nR16: =D16/20\nR17: =D17/20\nR18: =D18/20\nR19: =D19/20\nR20: =D20/20\nR21: =D21/20\nR22: =D22/20\nR23: =D23/20"</script>
+<script type="application/json" id="snapAdj">"campaign,adgroup,creative,installs,clicks\nReview_Campaign,Madanika,Priyanshu,11,1509\nReview_Campaign,Double_Trouble,Shahnawaz,2,96\nReview_Campaign,Accidental_Wife,Praveen_Mishra,1,23\nReview_Campaign,Accidental_wife,Zak,1,20\nReview_Campaign,Double_Trouble,Dilip_Jhadav,1,30\nReview_Campaign,Double_Trouble,Ankit_Raghav,0,1\nReview_Campaign,Double_Trouble,Sameer,0,9\nReview_Campaign,Madanika,Anubhav_Mishra,0,6\nReview_Campaign,Madanika,Varun,0,17\n"</script>
+<script>
+{
+const URI = "file:///b!kfFGft6xhECpoLt9ElaBjUDT33dNEEtMiGNys47OxxUBGmkEXLThQaEFjPO04qjZ/01YBBHDBG55Q6HRRIJ55AIZHPDI57IBHFM";
+const SHEET_URL = "https://nxblocktradespvtltd-my.sharepoint.com/:x:/g/personal/divya_pandey_tuktuki_com/IQDd7Dx4xQnvQIyd40d-gJysAZPRDMhhveBO9Pzhq4bibmo?e=H785uM";
+const START = "2026-12-01";
+const SNAP_AT = new Date("2026-12-11T15:58:00+05:30").getTime();
+const STEPS = ["Onboarding","Script pending","Script ready","Agreement pending","Video pending","Live"];
+const SCOL = {"Onboarding":["#ece6e2","#6e6460"],"Script pending":["#fff0d6","#9a5b00"],"Script ready":["#ffe6cc","#9a4a00"],"Agreement pending":["#efe3fb","#6b3a99"],"Video pending":["#ddeafb","#245d9c"],"Live":["#d7f3ec","#086b5d"],"Dropped":["#fde0e4","#b0122c"]};
+const SERC = ["#e5213f","#0b8a78","#d07a00","#4b5bd1","#8a5a44"];
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https:\/\//i.test(u||"") ? u : "";
+const fmt = n => n == null || !isFinite(n) ? "—" : Math.round(n).toLocaleString("en-IN");
+const k = n => n == null || !isFinite(n) ? "—" : n >= 1e5 ? (n/1e5).toFixed(2).replace(/\.?0+$/,"") + "L" : n >= 1000 ? (n/1000).toFixed(1).replace(/\.0$/,"") + "k" : String(Math.round(n));
+const rs = (n, d) => n == null || !isFinite(n) ? "—" : "₹" + (n < 10 && d ? n.toFixed(2) : fmt(n));
+const toast = t => { const el = $("toast"); el.textContent = t; el.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(()=>el.classList.remove("on"), 1700); };
+const copy = (t, m) => navigator.clipboard.writeText(t).then(()=>toast(m), ()=>toast("Copy blocked: select the text and copy"));
+const num = s => { s = String(s||"").trim().toLowerCase().replace(/,/g,""); const m = s.match(/^([\d.]+)\s*(k|m|l|lakh)?$/); if (!m) return null; return Math.round(parseFloat(m[1]) * ({k:1e3,m:1e6,l:1e5,lakh:1e5}[m[2]] || 1)); };
+const today = () => { const d = new Date(); return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0"); };
+
+let sheetRows = null, adjCsv = JSON.parse($("snapAdj").textContent);
+let sheetAt = SNAP_AT, adjAt = SNAP_AT, sheetLive = false, adjLive = false;
+let rows = [], tab = "All", view = "cards";
+
+const rowsFromText = t => {
+  const i = String(t||"").search(/## Sheet: Review Campaign/i); if (i < 0) return null;
+  let body = t.slice(i).split("\n").slice(1); const fi = body.findIndex(l => /^Formulas:/.test(l)); if (fi >= 0) body = body.slice(0, fi);
+  const nx = body.findIndex((l, j) => j > 0 && /^## Sheet:/.test(l)); if (nx > 0) body = body.slice(0, nx);
+  return body.map(l => l.split("\t"));
+};
+const parseSheet = R => {
+  if (!Array.isArray(R) || !R.length) return null;
+  const H = R[0].map(h => String(h??"").trim().toLowerCase());
+  const col = (inc, exc) => H.findIndex(h => inc.every(w => h.includes(w)) && !(exc||[]).some(w => h.includes(w)));
+  const C = {n:col(["influencer"]), h:col(["channel"]), f:col(["follower"]), cost:H.findIndex(h=>h==="cost"||h.startsWith("cost")), det:col(["campaign"]), ser:col(["series"]), brief:col(["brief"]), utm:col(["utm"]), vid:col(["video link"]), live:col(["live"]), er:col(["expected reach"]), reach:col(["reach rec"]), views:col(["view"],["expected","video","series","review"]), es:col(["expected shares"]), ec:col(["expected comments"]), sh:col(["shares rec"]), cm:col(["comments rec"]), sv:col(["save"],["expected"]), rp:col(["repost"]), ei:col(["expected install"]), ir:col(["installs rec"]), st:col(["status"])};
+  const out = [];
+  for (const c of R.slice(1)) {
+    const g = key => C[key] >= 0 ? String(c[C[key]] ?? "").trim() : "";
+    const n = g("n"); if (!n) continue;
+    const notes = [];
+    const val = key => { const s = g(key); const v = num(s); if (v == null && s && !/^\d{9,}$/.test(s) && !/^okay$/i.test(s) && !/^https?:/i.test(s)) notes.push(s); return v; };
+    const utmRaw = g("utm"), vidRaw = g("vid");
+    if (utmRaw && !/^https?:/i.test(utmRaw) && !/^(okay|dropped)$/i.test(utmRaw)) notes.push(utmRaw);
+    if (vidRaw && !/^https?:/i.test(vidRaw)) notes.push(vidRaw);
+    let brief = g("brief"); if (/script/i.test(brief) && brief.length < 60) { notes.push(brief); brief = ""; }
+    const r = {n, h:g("h").split("?")[0], f:g("f"), cost:num(g("cost")) || 0, det:g("det"), ser:g("ser"), brief, utm:/^https:/i.test(utmRaw) ? utmRaw : "", vid:/^https:/i.test(vidRaw) ? vidRaw.split("?")[0] : "", live:g("live"), er:val("er"), v:(C.views >= 0 ? val("views") : null) ?? val("reach"), sh:val("sh"), cm:val("cm"), sv:val("sv"), rp:val("rp"), ei:num(g("ei")) ?? Math.round((num(g("cost"))||0)/20), irSheet:val("ir"), _es:val("es"), _ec:val("ec"), stSheet:g("st"), notes:[...new Set(notes)]};
+    const m = r.utm.match(/adj_creative=([^&]+)/); r.cr = m ? decodeURIComponent(m[1]) : null;
+    r.dropped = /drop/i.test(utmRaw) || /drop/i.test(r.stSheet);
+    out.push(r);
+  }
+  return out;
+};
+sheetRows = rowsFromText(JSON.parse($("snapSheet").textContent));
+const parseAdj = csv => { const L = String(csv||"").trim().split("\n"); const H = L.shift()?.split(",") || []; return L.map(l => { const c = l.split(","), o = {}; H.forEach((h,i)=>o[h]=c[i]); return o; }).filter(o => o.creative); };
+const statusOf = r => {
+  if (r.stSheet && STEPS.concat("Dropped").some(s => s.toLowerCase() === r.stSheet.toLowerCase())) return STEPS.concat("Dropped").find(s => s.toLowerCase() === r.stSheet.toLowerCase());
+  if (r.dropped) return "Dropped";
+  if (r.vid || r.v || r.clk) return "Live";
+  const t = r.notes.join(" ").toLowerCase();
+  if (/agreement/.test(t)) return "Agreement pending";
+  if (/video/.test(t)) return "Video pending";
+  if (r.brief.length > 60 || /^https:/.test(r.brief)) return "Script ready";
+  if (r.ser) return "Script pending";
+  return "Onboarding";
+};
+const build = () => {
+  const base = parseSheet(sheetRows) || [];
+  const adj = parseAdj(adjCsv), used = new Set();
+  for (const r of base) { const a = r.cr && adj.find(x => x.creative.toLowerCase() === r.cr.toLowerCase()); if (a) { r.a = a; used.add(a); } }
+  for (const a of adj.filter(x => !used.has(x))) { const key = a.creative.replace(/_/g," ").toLowerCase(); const r = base.find(r => !r.a && r.n.toLowerCase().includes(key)); if (r) { r.a = a; used.add(a); } }
+  for (const r of base) {
+    r.clk = r.a ? +r.a.clicks : null; r.ins = r.a ? +r.a.installs : r.irSheet;
+    r.st = statusOf(r); r.eng = (r.sh||0) + (r.cm||0) + (r.sv||0);
+    r.cpv = r.v ? r.cost / r.v : null; r.cpi = r.ins ? r.cost / r.ins : null;
+  }
+  const sers = [...new Set(base.map(r=>r.ser).filter(Boolean))];
+  base.forEach(r => r.sc = r.ser ? SERC[sers.indexOf(r.ser) % SERC.length] : "#8a807b");
+  rows = base;
+};
+
+const render = () => {
+  build();
+  const live = rows.filter(r => r.st === "Live"), sum = (a, f) => a.reduce((s,r)=>s+(r[f]||0),0);
+  const spend = sum(live,"cost"), views = sum(live,"v"), eng = sum(live,"eng"), clk = sum(rows,"clk"), ins = sum(rows,"ins");
+  const vSpend = live.filter(r=>r.v).reduce((s,r)=>s+r.cost,0);
+  const top = [...rows].sort((a,b)=>(b.ins||0)-(a.ins||0))[0];
+  $("finding").textContent = top && top.ins && ins ? `${top.n.split(" (")[0]} drives ${top.ins} of ${ins} installs; ${live.length} creators are live` : `${live.length} creators live on the Review Campaign`;
+  $("lede").textContent = `₹${k(spend)} spent on live reels so far, ${k(views)} views at ${rs(vSpend/views,1)} a view, ${ins ? rs(spend/ins) + " per install" : "no installs yet"}. ${rows.filter(r=>!["Live","Dropped"].includes(r.st)).length} more creators are in the pipeline.`;
+  const sh = sum(live,"sh"), cm = sum(live,"cm"), sv = sum(live,"sv"), rp = sum(live,"rp");
+  const F = [["₹"+k(spend),"Spent on live creators",""],[k(views),"Views",views?rs(vSpend/views,1)+" per view":""],[fmt(clk),"People clicked the link",views?(clk/views*100).toFixed(2)+"% of views":""],[fmt(ins),"Installed the app",clk?(ins/clk*100).toFixed(1)+"% of clicks":""],[rs(ins?spend/ins:null),"Cost per install",""]];
+  $("funnel").innerHTML = F.map(([b,s,c],i)=>`<div class="fs"><div class="bar" style="height:${[96,80,52,28,18][i]}px;opacity:${1-i*.14}"></div><b class="num">${esc(b)}</b><span>${esc(s)}</span>${c?`<em class="num">${esc(c)}</em>`:""}</div>`).join("");
+  const committed = rows.filter(r=>r.st!=="Dropped").reduce((s,r)=>s+r.cost,0);
+  $("kline").innerHTML = [[fmt(sh),"Shares"],[fmt(cm),"Comments"],[sv?fmt(sv):"—",sv?"Saves":"Saves (not in sheet yet)"],[fmt(rp),"Reposts"],["₹"+k(committed),"Committed, all active creators"],[rows.length+"",`Creators · ${live.length} live`]].map(([b,s])=>`<div><b class="num">${esc(b)}</b>${esc(s)}</div>`).join("");
+  renderClicks();
+  const tabs = ["All","Live","Video pending","Agreement pending","Script ready","Script pending","Onboarding","Dropped"].map(t=>[t, t==="All"?rows.length:rows.filter(r=>r.st===t).length]).filter(x=>x[1]||x[0]==="All");
+  $("tabs").innerHTML = tabs.map(([t,n])=>`<button class="tab" data-tab="${esc(t)}" aria-pressed="${tab===t}">${esc(t)} <span>${n}</span></button>`).join("");
+  renderList(); renderSeries();
+};
+const list = () => {
+  const q = $("q").value.toLowerCase(), s = $("sort").value;
+  const asc = s === "cpv" || s === "cpi";
+  return rows.filter(r => (tab==="All"||r.st===tab) && (!q || (r.n+" "+r.ser).toLowerCase().includes(q)))
+    .sort((a,b)=>{ const x=a[s], y=b[s]; if (x==null&&y==null) return (b.v||0)-(a.v||0)||(b.cost-a.cost); if (x==null) return 1; if (y==null) return -1; return asc ? x-y : y-x; });
+};
+const ini = n => n.replace(/\(.*\)/,"").trim().split(/\s+/).slice(0,2).map(w=>w[0]).join("").toUpperCase();
+const pill = st => `<span class="st" style="background:${SCOL[st][0]};color:${SCOL[st][1]}">${esc(st)}</span>`;
+const handle = h => { const m = (h||"").match(/instagram\.com\/([^/?]+)/); return m ? "@" + m[1] : ""; };
+const renderList = () => {
+  const L = list(), best = Math.min(...rows.filter(r=>r.cpi).map(r=>r.cpi));
+  $("cards").hidden = view !== "cards"; $("tableWrap").hidden = view !== "table";
+  if (view === "cards") {
+    $("cards").innerHTML = L.length ? L.map(r => {
+      const pct = r.er && r.v ? Math.min(100, r.v/r.er*100) : 0;
+      return `<article class="cc" data-n="${esc(r.n)}" tabindex="0">
+        <div class="ch"><div class="av" style="background:${r.sc}">${esc(ini(r.n))}</div><div class="cn"><h3>${esc(r.n)}</h3><div>${esc(handle(r.h))} · ${esc(r.f)} followers</div></div>${pill(r.st)}</div>
+        <div class="tags">${r.ser?`<span class="s" style="background:${r.sc}">${esc(r.ser)}</span>`:`<span>Series not set</span>`}${r.live?`<span>Live ${esc(r.live)}</span>`:""}<span>₹${fmt(r.cost)}</span></div>
+        <div class="m4"><div><b class="num">${k(r.v)}</b><span>Views</span></div><div><b class="num">${r.clk==null?"—":fmt(r.clk)}</b><span>Link clicks</span></div><div><b class="num">${r.ins==null?"—":r.ins}</b><span>Installs</span></div><div class="${r.cpi===best?"good":""}"><b class="num">${rs(r.cpi)}</b><span>₹ / install</span></div></div>
+        <div class="eng"><span><b>${rs(r.cpv,1)}</b> per view</span><span><b>${r.clk&&r.v?(r.clk/r.v*100).toFixed(2)+"%":"—"}</b> of viewers clicked</span></div>
+        <div class="eng"><span><b>${fmt(r.sh)}</b> shares</span><span><b>${fmt(r.cm)}</b> comments</span><span><b>${fmt(r.sv)}</b> saves</span><span><b>${fmt(r.rp)}</b> reposts</span></div>
+        ${r.er?`<div class="pg">${r.v?`${Math.round(r.v/r.er*100)}% of ${k(r.er)} expected views`:`Expected ${k(r.er)} views`}<div class="t"><i style="width:${pct}%"></i></div></div>`:""}
+        <div class="acts"><button class="ab p" data-open="${esc(r.n)}">Script</button>${safeUrl(r.vid)?`<a class="ab" style="display:grid;place-items:center;text-decoration:none" href="${esc(r.vid)}" target="_blank" rel="noopener">Reel</a>`:""}${r.utm?`<button class="ab" data-copy="${esc(r.n)}">Copy link</button>`:""}</div>
+      </article>`; }).join("") : `<div class="empty">No creators match this filter.</div>`;
+  } else {
+    const S = f => L.reduce((s,r)=>s+(r[f]||0),0);
+    $("tableWrap").innerHTML = `<div class="tw"><table><thead><tr><th>Creator</th><th>Status</th><th>Cost</th><th>Views</th><th>Shares</th><th>Comments</th><th>Saves</th><th>Reposts</th><th>Link clicks</th><th>Installs</th><th>₹ / view</th><th>₹ / install</th></tr></thead><tbody>${L.map(r=>`<tr data-n="${esc(r.n)}"><td><b>${esc(r.n)}</b><br><span style="color:var(--mut);font-size:12.5px">${esc(r.ser||"—")}</span></td><td>${pill(r.st)}</td><td>${fmt(r.cost)}</td><td>${fmt(r.v)}</td><td>${fmt(r.sh)}</td><td>${fmt(r.cm)}</td><td>${fmt(r.sv)}</td><td>${fmt(r.rp)}</td><td>${fmt(r.clk)}</td><td>${r.ins??"—"}</td><td>${rs(r.cpv,1)}</td><td>${rs(r.cpi)}</td></tr>`).join("")}</tbody><tfoot><tr><td>${L.length} creators</td><td></td><td>${fmt(L.filter(r=>r.st!=="Dropped").reduce((s,r)=>s+r.cost,0))}</td><td>${fmt(S("v"))}</td><td>${fmt(S("sh"))}</td><td>${fmt(S("cm"))}</td><td>${fmt(S("sv"))}</td><td>${fmt(S("rp"))}</td><td>${fmt(S("clk"))}</td><td>${fmt(S("ins"))}</td><td></td><td></td></tr></tfoot></table></div>`;
+  }
+};
+const renderClicks = () => {
+  const R = rows.filter(r => r.clk != null || r.st === "Live").sort((a,b)=>(b.clk||0)-(a.clk||0)||(b.ins||0)-(a.ins||0));
+  const tc = R.reduce((s,r)=>s+(r.clk||0),0), ti = R.reduce((s,r)=>s+(r.ins||0),0), mx = Math.max(...R.map(r=>r.clk||0), 1);
+  const top = R[0];
+  $("clkH").textContent = top && top.clk ? `${fmt(tc)} people clicked a creator's link; ${top.n.split(" (")[0]} alone sent ${fmt(top.clk)}` : "Who sent people to the app";
+  $("clkTot").innerHTML = `<div><b class="num">${fmt(tc)}</b><span>Total link clicks</span></div><div><b class="num">${fmt(ti)}</b><span>Installs</span></div><div><b class="num">${tc?(ti/tc*100).toFixed(1)+"%":"—"}</b><span>Click to install</span></div>`;
+  $("clkList").innerHTML = `<div class="cr h"><span>Creator</span><span></span><span class="v m">Clicks</span><span class="v m">Installs</span><span class="v m">Click→install</span></div>` + R.map(r=>`<button class="cr" data-n="${esc(r.n)}"><span class="n">${esc(r.n.split(" (")[0])}<small>${esc(r.ser||"")}${r.clk==null?" · no tracking link":""}</small></span><span class="t"><i style="width:${(r.clk||0)/mx*100}%"></i><u style="width:${(r.ins||0)/mx*100}%;min-width:${r.ins?3:0}px"></u></span><span class="v num">${r.clk==null?"—":fmt(r.clk)}</span><span class="v num">${r.ins??"—"}</span><span class="v num m">${r.clk?(r.ins/r.clk*100).toFixed(1)+"%":"—"}</span></button>`).join("");
+};
+const renderSeries = () => {
+  const sers = [...new Set(rows.map(r=>r.ser).filter(Boolean))];
+  const D = sers.map(s => { const R = rows.filter(r=>r.ser===s), L = R.filter(r=>r.st==="Live"); const c = L.reduce((a,r)=>a+r.cost,0), v = L.reduce((a,r)=>a+(r.v||0),0), i = R.reduce((a,r)=>a+(r.ins||0),0), cl = R.reduce((a,r)=>a+(r.clk||0),0); return {s, col:R[0].sc, n:R.length, live:L.length, c, v, i, cl, cpi: i ? c/i : null, cpv: v ? L.filter(r=>r.v).reduce((a,r)=>a+r.cost,0)/v : null}; }).sort((a,b)=>b.i-a.i);
+  $("serH").textContent = D[0] && D[0].i ? `By series: ${D[0].s} leads with ${D[0].i} installs` : "By series";
+  $("series").innerHTML = D.map(d=>`<div class="sc" style="border-top-color:${d.col}"><h3>${esc(d.s)}</h3><dl><dt>Creators</dt><dd>${d.live} live of ${d.n}</dd><dt>Spent on live</dt><dd>₹${fmt(d.c)}</dd><dt>Views</dt><dd>${fmt(d.v)}</dd><dt>₹ / view</dt><dd>${rs(d.cpv,1)}</dd><dt>Link clicks</dt><dd>${fmt(d.cl)}</dd><dt>Installs</dt><dd>${d.i}</dd><dt>₹ / install</dt><dd>${rs(d.cpi)}</dd></dl></div>`).join("");
+  $("foot").innerHTML = `Creators, costs, views (Reach Recieved), shares, comments, reposts and scripts come from the <a href="${SHEET_URL}" target="_blank" rel="noopener">Review Campaign sheet</a>; add a "Saves Received" or "Status" column there and this page picks it up. Link clicks and installs are Adjust, campaign Review_Campaign, matched on the creative name in each UTM, ${START} to today, IST.`;
+};
+
+const openM = n => {
+  const r = rows.find(x => x.n === n); if (!r) return; openM.r = r;
+  $("mAv").textContent = ini(r.n); $("mAv").style.background = r.sc;
+  $("mName").textContent = r.n;
+  $("mSub").innerHTML = `${esc(r.ser||"Series not set")} · ${esc(r.det||"Deliverables not set")} · ${esc(r.f)} followers${safeUrl(r.h)?` · <a href="${esc(r.h)}" target="_blank" rel="noopener">${esc(handle(r.h)||"Instagram")}</a>`:""}`;
+  const isUrl = /^https:/.test(r.brief);
+  $("mScript").innerHTML = r.brief ? (isUrl ? `Script is in a Google Doc: <a href="${esc(r.brief)}" target="_blank" rel="noopener" style="color:var(--redk)">open it</a>` : esc(r.brief)) : `<span style="color:var(--mut)">No script shared yet.</span>`;
+  const w = [...r.notes];
+  if (r.brief.endsWith("…")) w.push("The script is cut short here; the full text is in the sheet.");
+  if (r.st === "Live" && !r.utm) w.push(r.clk != null ? "Tracking link is missing in the sheet, but Adjust is receiving its clicks." : "No tracking link in the sheet, so installs can't be counted.");
+  if (r.st === "Live" && !r.vid) w.push("Reel link is missing in the sheet.");
+  $("mWarn").innerHTML = w.map(x=>`<span>${esc(x)}</span>`).join("");
+  const si = STEPS.indexOf(r.st);
+  $("mStatus").textContent = r.st;
+  $("mSteps").innerHTML = r.st === "Dropped" ? `<div class="step on drop"><i></i>Dropped</div>` : STEPS.map((s,i)=>`<div class="step ${i<=si?"on":""} ${i===si?"now":""}"><i></i>${esc(s)}${s==="Live"&&r.live?" · "+esc(r.live):""}</div>`).join("");
+  const M = [["₹"+fmt(r.cost),"Cost of this creator"],[rs(r.cpv,1),"Cost per view"],[rs(r.cpi),"Cost per install"],[fmt(r.v),r.er?`Views of ${k(r.er)} expected`:"Views"],[fmt(r.sh),"Shares"],[fmt(r.cm),"Comments"],[fmt(r.sv),"Saves"],[fmt(r.rp),"Reposts"],[r.clk==null?"—":fmt(r.clk),"Link clicks"],[(r.ins??"—")+" / "+fmt(r.ei),"Installs / planned"],[r.v?(r.eng/r.v*100).toFixed(2)+"%":"—","Engagement rate"],[r.clk&&r.v?(r.clk/r.v*100).toFixed(2)+"%":"—","Viewers who clicked"],[r.clk?(r.ins/r.clk*100).toFixed(1)+"%":"—","Click to install"]];
+  $("mStats").innerHTML = M.map(([b,s])=>`<div><b class="num">${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+  $("mLinks").innerHTML = `<div><code>${esc(r.utm||"No tracking link yet")}</code>${r.utm?`<button class="sb" data-copy="${esc(r.n)}">Copy</button>`:""}</div>${safeUrl(r.vid)?`<div><a href="${esc(r.vid)}" target="_blank" rel="noopener">Open the reel</a></div>`:""}`;
+  $("dlg").showModal();
+};
+
+const setChip = pub => {
+  if (pub === true) setChip.pub = true;
+  const t = Math.min(sheetAt, adjAt), tm = new Date(t).toLocaleString("en-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+  const ok = sheetLive && adjLive;
+  $("chip").className = "chip " + (ok ? "ok" : sheetLive || adjLive ? "" : "bad");
+  $("chipT").textContent = setChip.pub ? `Sheet + Adjust as of ${tm} · updates hourly` : ok ? `Live from sheet + Adjust · ${tm}` : sheetLive ? `Sheet live · Adjust from ${tm}` : adjLive ? `Adjust live · sheet from ${tm}` : `Snapshot from ${tm}`;
+};
+const showErr = (msg, allow) => { $("err").classList.toggle("on", !!msg); $("errT").textContent = msg || ""; $("errB").hidden = !allow; };
+const textOf = res => typeof res?.payload === "string" ? res.payload : (res?.content||[]).filter(b=>b.type==="text").map(b=>b.text).join("\n") || (typeof res?.payload === "object" ? JSON.stringify(res.payload) : "");
+const adjInput = () => ({metrics:["installs","clicks"], dimensions:["campaign","adgroup","creative"], date_period:`${START}:${today()}`, additional_filters:{campaign__contains:"Review", utc_offset:"+05:30"}});
+const sheetInput = {uri:URI, startPage:2, endPage:2};
+const takeSheet = res => { const R = rowsFromText(textOf(res)); if (parseSheet(R)?.length) { sheetRows = R; sheetLive = true; sheetAt = res.cache?.storedAt || Date.now(); render(); setChip(); return true; } return false; };
+const takeAdj = res => { let p = res.payload; if (typeof p === "string") { try { p = JSON.parse(p); } catch(e) {} } const d = p?.data; if (typeof d === "string" && /^campaign,/.test(d)) { adjCsv = d; adjLive = true; adjAt = res.cache?.storedAt || Date.now(); render(); setChip(); return true; } return false; };
+const errMsg = (e, who) => ({needs_reauth:`${who} needs reconnecting: claude.ai Settings → Connectors.`, server_not_connected:`${who} isn't connected for you: check claude.ai Settings → Connectors.`, approval_required:`Allow this page to read ${who} to see live numbers.`, not_in_manifest:`${who} is turned off for this page.`, blocked_by_policy:`${who} isn't available to this page.`, tool_error:`${who} returned an error: ${e.message||""}`})[e.code] || `${who} couldn't be reached just now; showing the last numbers.`;
+let mcp = null;
+const errs = {};
+const onErr = (who, e) => { errs[who] = e; const list = Object.entries(errs).filter(([,v])=>v); showErr(list.map(([w,v])=>errMsg(v,w)).join(" "), list.some(([,v])=>v.code==="approval_required")); };
+const start = async () => {
+  try { mcp = await window.claude?.use?.("mcp"); } catch(e) { mcp = null; }
+  if (!mcp) { await loadJson(); return; }
+  mcp.watchTool("Microsoft 365","read_resource",sheetInput, ev => { if (ev.type==="data") { errs["the sheet"] = null; if (!takeSheet(ev.result)) onErr("the sheet",{code:"tool_error",message:"Review Campaign tab not found"}); else onErr("the sheet", null); } else onErr("the sheet", ev.error); }, {refetchInterval: 10*60e3});
+  mcp.watchTool("Adjust","reporting_tool",adjInput(), ev => { if (ev.type==="data") { if (!takeAdj(ev.result)) onErr("Adjust",{code:"tool_error",message:"unexpected report"}); else onErr("Adjust", null); } else onErr("Adjust", ev.error); }, {refetchInterval: 15*60e3});
+};
+const loadJson = async () => {
+  try {
+    const r = await fetch("data.json?t=" + Date.now(), {cache:"no-store"}); if (!r.ok) throw 0;
+    const d = await r.json();
+    if (parseSheet(d.rows)?.length) { sheetRows = d.rows; sheetAt = Date.parse(d.sheetAt) || sheetAt; sheetLive = true; }
+    if (typeof d.adj === "string" && /^campaign,/.test(d.adj)) { adjCsv = d.adj; adjAt = Date.parse(d.adjAt) || adjAt; adjLive = true; }
+    render();
+    setChip(sheetLive || adjLive);
+  } catch(e) { setChip(); }
+};
+const refresh = async () => {
+  if (!mcp) { $("chipT").textContent = "Refreshing…"; await loadJson(); toast("Loaded the latest published numbers"); return; }
+  $("chipT").textContent = "Refreshing…";
+  const [a, b] = await Promise.allSettled([mcp.callTool("Microsoft 365","read_resource",sheetInput,{cache:{refresh:true}}), mcp.callTool("Adjust","reporting_tool",adjInput(),{cache:{refresh:true}})]);
+  if (a.status==="fulfilled") { takeSheet(a.value); onErr("the sheet", null); } else onErr("the sheet", a.reason);
+  if (b.status==="fulfilled") { takeAdj(b.value); onErr("Adjust", null); } else onErr("Adjust", b.reason);
+  setChip(); toast("Refreshed");
+};
+
+$("refresh").onclick = refresh; $("errB").onclick = refresh;
+$("sort").onchange = renderList; $("q").oninput = renderList;
+$("vCards").onclick = () => { view = "cards"; $("vCards").setAttribute("aria-pressed","true"); $("vTable").setAttribute("aria-pressed","false"); renderList(); };
+$("vTable").onclick = () => { view = "table"; $("vTable").setAttribute("aria-pressed","true"); $("vCards").setAttribute("aria-pressed","false"); renderList(); };
+$("mX").onclick = () => $("dlg").close();
+$("dlg").addEventListener("click", e => { if (e.target === $("dlg")) $("dlg").close(); });
+$("cpS").onclick = () => openM.r?.brief ? copy(openM.r.brief, "Script copied") : toast("No script to copy");
+document.addEventListener("click", e => {
+  const c = e.target.closest("[data-copy]"); if (c) { const r = rows.find(x=>x.n===c.dataset.copy); if (r?.utm) copy(r.utm, "Tracking link copied"); return; }
+  const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; render(); return; }
+  if (e.target.closest("a")) return;
+  const o = e.target.closest("[data-open],[data-n]"); if (o && !$("dlg").contains(o)) openM(o.dataset.open || o.dataset.n);
+});
+document.addEventListener("keydown", e => { if (e.key==="Enter" && e.target.matches?.(".cc")) openM(e.target.dataset.n); });
+render(); setChip(); start();
+}
+</script>
+</body>
+</html>
