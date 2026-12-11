@@ -337,19 +337,19 @@
 },
 {
 "dim": "country",
-"value": "United States",
-"users": 192,
-"new_users": 96,
-"sessions": 170,
-"minutes_per_user": 3
-},
-{
-"dim": "country",
 "value": "United Arab Emirates",
 "users": 192,
 "new_users": 86,
 "sessions": 230,
 "minutes_per_user": 11.2
+},
+{
+"dim": "country",
+"value": "United States",
+"users": 192,
+"new_users": 96,
+"sessions": 170,
+"minutes_per_user": 3
 },
 {
 "dim": "country",
