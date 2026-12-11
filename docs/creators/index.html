@@ -42,7 +42,7 @@ a{color:var(--blue);text-decoration:none}
 .lnk:hover{background:var(--sub)}
 .pill{border:0;background:var(--blue);color:#fff;font-weight:600;font-size:14px;padding:0 16px;border-radius:8px;min-height:34px}
 @media(max-width:560px){.lnk.hide{display:none}}
-.hero{padding:22px 0 8px}
+.hero{padding-top:22px;padding-bottom:8px}
 .hero h2{font-size:clamp(22px,3.4vw,30px);font-weight:700;letter-spacing:-.02em;line-height:1.15;text-wrap:balance}
 .hero p{margin:8px 0 0;color:var(--sec);font-size:15px;max-width:70ch}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
@@ -84,7 +84,7 @@ details.sec[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .ic{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;padding:8px 0 16px;border-bottom:1px solid var(--line);margin-bottom:6px}
 .ic div{display:grid;justify-items:center;gap:6px}
 .ic svg{width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
-.ic b{font-size:20px;font-weight:700}.ic span{font-size:12.5px;color:var(--sec)}
+.ic b{font-size:20px;font-weight:700}.ic span{font-size:12.5px;color:var(--sec);text-align:center}.ic span .tag{display:block;width:fit-content;margin:3px auto 0;font-size:10.5px}
 @media(max-width:480px){.ic b{font-size:16px}.ic svg{width:22px;height:22px}}
 .hb{display:grid;grid-template-columns:minmax(7em,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;padding:7px 0;font-size:14px;width:100%;border:0;background:none;text-align:left}
 button.hb:hover{background:var(--sub)}
@@ -93,6 +93,30 @@ button.hb:hover{background:var(--sub)}
 .hb .t i{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--blue)}
 .hb .t u{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--ok)}
 .hb b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.mt{display:grid;gap:0}
+.srt{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0 6px;font-size:13px;color:var(--sec)}
+.srt button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:0 11px;min-height:34px;font-size:13px;font-weight:600;color:var(--ink);display:inline-flex;gap:5px;align-items:center}
+.srt button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mr.h span[data-cs]{cursor:pointer;user-select:none}
+.mr.h span[data-cs]:hover{color:var(--ink)}
+.mr{display:grid;grid-template-columns:minmax(8em,1.2fr) repeat(4,minmax(0,1fr));gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);width:100%;border-left:0;border-right:0;border-top:0;background:none;text-align:left;font-size:14px}
+button.mr:hover{background:var(--sub)}
+.mr.h{font-size:12.5px;color:var(--sec);font-weight:600;padding:6px 0}
+.mr.f{font-weight:700;border-bottom:0;border-top:2px solid var(--ink)}
+.mr .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mr .nm small{display:block;font-weight:400;color:var(--sec);font-size:12px}
+.mc{display:grid;gap:5px}
+.mc b{font-weight:600;font-variant-numeric:tabular-nums;font-size:14px}
+.mc b small{font-weight:400;color:var(--sec);font-size:11.5px;margin-left:4px}
+.mc .tr{height:6px;border-radius:6px;background:var(--sub);overflow:hidden}
+.mc .tr i{display:block;height:100%;border-radius:6px}
+.mc .lb{display:none;font-size:11.5px;color:var(--sec)}
+.k1{--c:#4f7cff}.k2{--c:#e39b00}.k3{--c:#d6336c}.k4{--c:#1f9d6b}
+.mc .tr i{background:var(--c)}
+.mr.h .k1,.mr.h .k2,.mr.h .k3,.mr.h .k4{display:flex;align-items:center;gap:6px}
+.mr.h span[class^=k]::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c)}
+@media(max-width:640px){.mr{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;padding:12px 0}.mr .nm{grid-column:1/-1;font-size:15px}.mr.h{display:none}.mc .lb{display:block}.srt button{flex:1 1 auto;min-height:38px}.srt>span{flex-basis:100%}}
+@media(max-width:560px){.hero h2{font-size:22px}.big b{font-size:28px}details.sec>summary .sm{display:none}.ctl select{flex:1 1 100%}.seg{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.seg button{flex:none}.hb{grid-template-columns:minmax(6em,9em) minmax(0,1fr) 3.6em}.top .col{gap:8px}.top p{display:none}}
 .sub2{font-size:13px;color:var(--sec);margin:14px 0 4px;font-weight:600}
 .seg{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
 .seg button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;min-height:34px}
@@ -110,10 +134,11 @@ button.hb:hover{background:var(--sub)}
   <div id="intBars"></div>
 </div></details>
 
-<details class="sec" open data-k="clk"><summary><h3>Link clicks and installs</h3><span class="sm" id="clS"></span></summary><div class="sb">
+<details class="sec" open data-k="clk"><summary><h3>Views, shares, clicks and installs</h3><span class="sm" id="clS"></span></summary><div class="sb">
   <div class="big"><b id="clBig">—</b><span id="clBigL">people clicked a creator's link</span></div>
-  <div id="clBars"></div>
-  <p style="font-size:12.5px;color:var(--sec);margin:8px 0 0"><span style="color:var(--blue)">■</span> link clicks &nbsp; <span style="color:var(--ok)">■</span> installs, same scale · Adjust, Review_Campaign</p>
+  <div class="srt" id="clSort"></div>
+  <div class="mt" id="clBars"></div>
+  <p style="font-size:12.5px;color:var(--sec);margin:10px 0 0">Each bar is scaled to the highest creator in its own column. Views and shares from the reels on Instagram; link clicks and installs from Adjust.</p>
 </div></details>
 
 <style>
@@ -141,7 +166,7 @@ button.hb:hover{background:var(--sub)}
 </style>
 <details class="sec" open data-k="content"><summary><h3>Reels</h3><span class="sm" id="ctS"></span></summary><div class="sb">
   <div class="seg" id="tabs"></div>
-  <div class="ctl"><select id="sort" aria-label="Sort reels"><option value="ins">Most installs</option><option value="clk">Most link clicks</option><option value="v">Most views</option><option value="lk">Most likes</option><option value="cm">Most comments</option><option value="sh">Most shares</option><option value="sv">Most saves</option><option value="cpi">Lowest cost per install</option><option value="cpv">Lowest cost per view</option></select><input id="q" type="search" placeholder="Search creator or series" aria-label="Search"></div>
+  <div class="ctl"><select id="sort" aria-label="Sort reels"><option value="ins">Most installs</option><option value="clk">Most link clicks</option><option value="nA">Name A–Z</option><option value="nZ">Name Z–A</option><option value="v">Most views</option><option value="lk">Most likes</option><option value="cm">Most comments</option><option value="sh">Most shares</option><option value="sv">Most saves</option><option value="cpi">Lowest cost per install</option><option value="cpv">Lowest cost per view</option></select><input id="q" type="search" placeholder="Search creator or series" aria-label="Search"></div>
   <div class="grid" id="grid"></div>
 </div></details>
 
@@ -236,7 +261,7 @@ const rowsFromText = t => {
   return b.map(l => l.split("\t"));
 };
 let sheetRows = null, adjCsv = "", ig = {}, at = {sheet:Date.parse("2026-12-11T16:10:00+05:30"), adj:Date.parse("2026-12-11T15:58:00+05:30"), ig:null}, mode = "snapshot";
-let rows = [], tab = "All", intBy = "lk";
+let rows = [], tab = "All", intBy = "lk", cs = {k:"clk", d:-1};
 
 const parseSheet = R => {
   if (!Array.isArray(R) || R.length < 2) return null;
@@ -317,8 +342,14 @@ const render = () => {
   $("intBars").innerHTML = (IR.length ? IR.map(r=>`<button class="hb" data-open="${esc(r.n)}"><span class="n">${esc(short(r.n))}</span><span class="t"><i style="width:${r[intBy]/imx*100}%"></i></span><b>${fmt(r[intBy])}</b></button>`).join("") : `<p style="color:var(--sec)">No ${({lk:"likes",cm:"comments",sh:"shares",sv:"saves"})[intBy]} read for live reels yet.</p>`);
   $("clBig").textContent = fmt(clk);
   $("clS").textContent = `${fmt(ins)} installs · ${pc(ins,clk)}`;
-  const CR = rows.filter(r=>r.clk!=null||r.st==="Live").sort((a,b)=>(b.clk||0)-(a.clk||0)), cmx = Math.max(...CR.map(r=>r.clk||0),1);
-  $("clBars").innerHTML = `<div class="hb" style="color:var(--sec);font-size:12.5px"><span>Creator</span><span>clicks · installs</span><b style="font-weight:500">clicks</b></div>` + CR.map(r=>`<button class="hb" data-open="${esc(r.n)}"><span class="n">${esc(short(r.n))} <span style="color:var(--sec)">· ${r.ins??"—"} inst.</span></span><span class="t"><i style="width:${(r.clk||0)/cmx*100}%"></i><u style="width:${(r.ins||0)/cmx*100}%;min-width:${r.ins?4:0}px"></u></span><b>${r.clk==null?"—":fmt(r.clk)}</b></button>`).join("") + `<div class="hb" style="font-weight:700;border-top:1px solid var(--line);margin-top:4px"><span>Total</span><span>${fmt(ins)} installs · ${pc(ins,clk)} of clicks</span><b>${fmt(clk)}</b></div>`;
+  const cmp = (a,b) => { if (cs.k==="n") return cs.d*short(a.n).localeCompare(short(b.n),"en",{sensitivity:"base"}); const x=a[cs.k], y=b[cs.k]; if (x==null&&y==null) return 0; if (x==null) return 1; if (y==null) return -1; return cs.d*(x-y); };
+  const CR = rows.filter(r=>r.clk!=null||r.st==="Live").sort(cmp);
+  const arw = k => cs.k===k ? (cs.d>0?" ↑":" ↓") : "";
+  $("clSort").innerHTML = `<span>Sort</span>` + [["n","Name"],["v","Views"],["sh","Shares"],["clk","Link clicks"],["ins","Installs"]].map(([k,l])=>`<button data-cs="${k}" aria-pressed="${cs.k===k}" aria-label="Sort by ${l}${cs.k===k?(cs.d>0?", ascending":", descending"):""}">${l}${arw(k)}</button>`).join("");
+  const MX = f => Math.max(...CR.map(r=>r[f]||0),1), mv = MX("v"), ms = MX("sh"), mc = MX("clk"), mi = MX("ins");
+  const cellM = (k, lab, v, mx, sub) => `<span class="mc ${k}"><span class="lb">${lab}</span><b>${v==null?"—":fmt(v)}${sub?`<small>${esc(sub)}</small>`:""}</b><span class="tr"><i style="width:${v?Math.max(3,v/mx*100):0}%"></i></span></span>`;
+  const tv = CR.reduce((a,r)=>a+(r.v||0),0), ts = CR.reduce((a,r)=>a+(r.sh||0),0);
+  $("clBars").innerHTML = `<div class="mr h"><span data-cs="n">Creator${arw("n")}</span><span class="k1" data-cs="v">Views${arw("v")}</span><span class="k2" data-cs="sh">Shares${arw("sh")}</span><span class="k3" data-cs="clk">Link clicks${arw("clk")}</span><span class="k4" data-cs="ins">Installs${arw("ins")}</span></div>` + CR.map(r=>`<button class="mr" data-open="${esc(r.n)}"><span class="nm">${esc(short(r.n))}<small>${esc(r.ser||"")}${r.clk==null?" · no tracking link":""}</small></span>${cellM("k1","Views",r.v,mv,"")}${cellM("k2","Shares",r.sh,ms,"")}${cellM("k3","Link clicks",r.clk,mc,r.clk&&r.v?pc(r.clk,r.v,2)+" of views":"")}${cellM("k4","Installs",r.ins,mi,r.ins&&r.clk?pc(r.ins,r.clk)+" of clicks":"")}</button>`).join("") + `<div class="mr f"><span class="nm">Total</span><span class="mc k1"><span class="lb">Views</span><b>${fmt(tv)}</b></span><span class="mc k2"><span class="lb">Shares</span><b>${fmt(ts)}</b></span><span class="mc k3"><span class="lb">Link clicks</span><b>${fmt(clk)}<small>${pc(clk,tv,2)} of views</small></b></span><span class="mc k4"><span class="lb">Installs</span><b>${fmt(ins)}<small>${pc(ins,clk)} of clicks</small></b></span></div>`;
   renderTabs(); renderGrid(); renderTable(); renderSeries(); renderPipe(); renderSrc(); setSync();
 };
 const renderTabs = () => {
@@ -329,15 +360,17 @@ const renderTabs = () => {
 const renderGrid = () => {
   const q = $("q").value.toLowerCase(), s = $("sort").value, asc = s==="cpv"||s==="cpi";
   const L = rows.filter(r => (tab==="All"||r.st===tab) && (!q || (r.n+" "+r.ser).toLowerCase().includes(q)))
-    .sort((a,b)=>{ const x=a[s], y=b[s]; if (x==null&&y==null) return STEPS.indexOf(b.st)-STEPS.indexOf(a.st)||b.cost-a.cost; if (x==null) return 1; if (y==null) return -1; return asc?x-y:y-x; });
+    .sort((a,b)=>{ if (s==="nA"||s==="nZ") return (s==="nA"?1:-1)*short(a.n).localeCompare(short(b.n),"en",{sensitivity:"base"}); const x=a[s], y=b[s]; if (x==null&&y==null) return STEPS.indexOf(b.st)-STEPS.indexOf(a.st)||b.cost-a.cost; if (x==null) return 1; if (y==null) return -1; return asc?x-y:y-x; });
   $("grid").innerHTML = L.length ? L.map(r=>`<button class="tile ${r.st==="Live"?"":"dim"}" data-open="${esc(r.n)}" aria-label="${esc(r.n)} reel insights"><span class="bgd" style="background:linear-gradient(150deg,${r.col[0]},${r.col[1]})"></span>
     <span class="tt"><span class="ser">${esc(r.ser||"No series")}</span>${r.st!=="Live"?`<span class="stt">${esc(r.st)}</span>`:""}</span>
     <span class="mid"><b>${esc(short(r.n))}</b><span>@${esc(handle(r.h))}</span></span>
     <span class="bt"><span>${IC.play}${k(r.v)}</span><span>${r.clk!=null?fmt(r.clk)+" clicks":"₹"+fmt(r.cost)}</span></span></button>`).join("") : `<div class="empty">No reels match.</div>`;
 };
 const renderTable = () => {
-  const L = [...rows].sort((a,b)=>(b.clk||0)-(a.clk||0)||(b.v||0)-(a.v||0)), S = f => L.reduce((s,r)=>s+(r[f]||0),0);
-  $("tbl").innerHTML = `<table><thead><tr><th>Creator</th><th>Status</th><th>Cost</th><th>Views</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Saves</th><th>Link clicks</th><th>Installs</th><th>₹/view</th><th>₹/install</th></tr></thead><tbody>${L.map(r=>`<tr data-open="${esc(r.n)}"><td>${esc(short(r.n))}</td><td style="color:${SCOL[r.st]}">${esc(r.st)}</td><td>${fmt(r.cost)}</td><td>${fmt(r.v)}</td><td>${fmt(r.lk)}</td><td>${fmt(r.cm)}</td><td>${fmt(r.sh)}</td><td>${fmt(r.sv)}</td><td>${r.clk==null?"—":fmt(r.clk)}</td><td>${r.ins??"—"}</td><td>${rs(r.cpv,1)}</td><td>${rs(r.cpi)}</td></tr>`).join("")}</tbody><tfoot><tr><td>Total</td><td></td><td>${fmt(L.filter(r=>r.st!=="Dropped").reduce((s,r)=>s+r.cost,0))}</td><td>${fmt(S("v"))}</td><td>${fmt(S("lk"))}</td><td>${fmt(S("cm"))}</td><td>${fmt(S("sh"))}</td><td>${fmt(S("sv"))}</td><td>${fmt(S("clk"))}</td><td>${fmt(S("ins"))}</td><td></td><td></td></tr></tfoot></table>`;
+  const ts = renderTable.s || {k:"clk", d:-1};
+  const L = [...rows].sort((a,b)=>{ if (ts.k==="n") return ts.d*short(a.n).localeCompare(short(b.n),"en",{sensitivity:"base"}); const x=a[ts.k], y=b[ts.k]; if (x==null&&y==null) return 0; if (x==null) return 1; if (y==null) return -1; return ts.d*(x-y); }), S = f => L.reduce((s,r)=>s+(r[f]||0),0);
+  const th = (k,l) => `<th data-ts="${k}" style="cursor:pointer">${l}${ts.k===k?(ts.d>0?" ↑":" ↓"):""}</th>`;
+  $("tbl").innerHTML = `<table><thead><tr>${th("n","Creator")}<th>Status</th>${th("cost","Cost")}${th("v","Views")}${th("lk","Likes")}${th("cm","Comments")}${th("sh","Shares")}${th("sv","Saves")}${th("clk","Link clicks")}${th("ins","Installs")}${th("cpv","₹/view")}${th("cpi","₹/install")}</tr></thead><tbody>${L.map(r=>`<tr data-open="${esc(r.n)}"><td>${esc(short(r.n))}</td><td style="color:${SCOL[r.st]}">${esc(r.st)}</td><td>${fmt(r.cost)}</td><td>${fmt(r.v)}</td><td>${fmt(r.lk)}</td><td>${fmt(r.cm)}</td><td>${fmt(r.sh)}</td><td>${fmt(r.sv)}</td><td>${r.clk==null?"—":fmt(r.clk)}</td><td>${r.ins??"—"}</td><td>${rs(r.cpv,1)}</td><td>${rs(r.cpi)}</td></tr>`).join("")}</tbody><tfoot><tr><td>Total</td><td></td><td>${fmt(L.filter(r=>r.st!=="Dropped").reduce((s,r)=>s+r.cost,0))}</td><td>${fmt(S("v"))}</td><td>${fmt(S("lk"))}</td><td>${fmt(S("cm"))}</td><td>${fmt(S("sh"))}</td><td>${fmt(S("sv"))}</td><td>${fmt(S("clk"))}</td><td>${fmt(S("ins"))}</td><td></td><td></td></tr></tfoot></table>`;
 };
 const renderSeries = () => {
   const D = [...new Set(rows.map(r=>r.ser).filter(Boolean))].map(s => { const R = rows.filter(r=>r.ser===s), L = R.filter(r=>r.st==="Live"), c = L.reduce((a,r)=>a+r.cost,0); return {s,n:R.length,l:L.length,c,v:L.reduce((a,r)=>a+(r.v||0),0),i:R.reduce((a,r)=>a+(r.ins||0),0),cl:R.reduce((a,r)=>a+(r.clk||0),0),col:R[0].col}; }).sort((a,b)=>b.cl-a.cl);
@@ -429,6 +462,8 @@ $("cpS").onclick = () => openM.r?.brief ? copy(openM.r.brief, "Script copied") :
 document.addEventListener("click", e => {
   const c = e.target.closest("[data-copy]"); if (c) { const r = rows.find(x=>x.n===c.dataset.copy); if (r?.utm) copy(r.utm, "Tracking link copied"); return; }
   const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; renderTabs(); renderGrid(); return; }
+  const so = e.target.closest("[data-cs]"); if (so) { const k = so.dataset.cs; cs = cs.k===k ? {k, d:-cs.d} : {k, d: k==="n" ? 1 : -1}; render(); return; }
+  const tsb = e.target.closest("[data-ts]"); if (tsb) { const k = tsb.dataset.ts, o = renderTable.s || {k:"clk", d:-1}; renderTable.s = o.k===k ? {k, d:-o.d} : {k, d: k==="n"||k==="cpv"||k==="cpi" ? 1 : -1}; renderTable(); return; }
   const i = e.target.closest("[data-int]"); if (i) { intBy = i.dataset.int; render(); return; }
   const o = e.target.closest("[data-open]"); if (o) openM(o.dataset.open);
 });
