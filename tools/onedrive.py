@@ -43,7 +43,7 @@ def save_rt(tok):
 
 
 def connect():
-    d = post(f"{AUTH}/devicecode", {"client_id": CLIENT, "scope": SCOPE})
+    d = post(f"{AUTH}/devicecode", {"client_id": CLIENT, "scope": SCOPE + " Files.Read.All"})  # .All: files shared with Kshitij (creators page)
     if "device_code" not in d:
         sys.exit("device code request failed: " + d.get("error_description", str(d))[:300])
     print("=" * 60 + "\n" + d["message"] + "\n" + "=" * 60, flush=True)

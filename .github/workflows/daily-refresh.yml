@@ -61,6 +61,12 @@ jobs:
         run: |
           if [ -z "$ADJUST_API_TOKEN" ]; then echo "ADJUST_API_TOKEN not set" | tee "$L/adjust.txt"; exit 0; fi
           python3 tools/adjust_fetch.py 2>&1 | tee "$L/adjust.txt"; exit ${PIPESTATUS[0]}
+      - name: Review Campaign creators page data
+        id: creators
+        continue-on-error: true
+        env:
+          ADJUST_API_TOKEN: ${{ secrets.ADJUST_API_TOKEN }}
+        run: python3 tools/creators_fetch.py 2>&1 | tee "$L/creators.txt"; exit ${PIPESTATUS[0]}
       - name: Google Analytics data
         id: ga
         continue-on-error: true
@@ -87,13 +93,14 @@ jobs:
         run: |
           python3 tools/sources.py "$S" | tee "$L/sources.txt"
           python3 build.py build
+          mkdir -p docs/creators && cp source/creators/index.html data/creators/data.json docs/creators/
       - name: Status file
         if: always()
         run: |
           {
             echo "Run $(TZ=Asia/Kolkata date '+%F %H:%M') IST  (${{ github.event_name }})"
-            echo "onedrive=${{ steps.onedrive.outcome }} ads_rebuild=${{ steps.ads.outcome }} ig_rebuild=${{ steps.ig.outcome }} adjust=${{ steps.adjust.outcome }} ga=${{ steps.ga.outcome }} export=${{ steps.export.outcome }} social=${{ steps.social.outcome }}"
-            for f in onedrive ads ig adjust ga export social sources; do [ -f "$L/$f.txt" ] && { echo; echo "== $f"; tail -25 "$L/$f.txt"; }; done
+            echo "onedrive=${{ steps.onedrive.outcome }} ads_rebuild=${{ steps.ads.outcome }} ig_rebuild=${{ steps.ig.outcome }} adjust=${{ steps.adjust.outcome }} ga=${{ steps.ga.outcome }} export=${{ steps.export.outcome }} social=${{ steps.social.outcome }} creators=${{ steps.creators.outcome }}"
+            for f in onedrive ads ig adjust creators ga export social sources; do [ -f "$L/$f.txt" ] && { echo; echo "== $f"; tail -25 "$L/$f.txt"; }; done
           } > data/_refresh_status.txt
       - name: Commit and push
         if: always()
@@ -105,5 +112,5 @@ jobs:
           if git diff --cached --quiet -- . ':!data/_refresh_status.txt'; then echo "No new data"; exit 0; fi
           git commit -m "Tracker refresh $(TZ=Asia/Kolkata date '+%F %H:%M') IST (GitHub Actions)"
           git pull --rebase -X theirs origin main || true
-          python3 build.py build && git add -A docs && git commit -q --amend --no-edit || true
+          python3 build.py build && mkdir -p docs/creators && cp source/creators/index.html data/creators/data.json docs/creators/ && git add -A docs && git commit -q --amend --no-edit || true
           git push
