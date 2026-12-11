@@ -93,6 +93,24 @@ button.hb:hover{background:var(--sub)}
 .hb .t i{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--blue)}
 .hb .t u{position:absolute;inset:0 auto 0 0;border-radius:9px;background:var(--ok)}
 .hb b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.mt{display:grid;gap:0}
+.mr{display:grid;grid-template-columns:minmax(8em,1.2fr) repeat(4,minmax(0,1fr));gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);width:100%;border-left:0;border-right:0;border-top:0;background:none;text-align:left;font-size:14px}
+button.mr:hover{background:var(--sub)}
+.mr.h{font-size:12.5px;color:var(--sec);font-weight:600;padding:6px 0}
+.mr.f{font-weight:700;border-bottom:0;border-top:2px solid var(--ink)}
+.mr .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mr .nm small{display:block;font-weight:400;color:var(--sec);font-size:12px}
+.mc{display:grid;gap:5px}
+.mc b{font-weight:600;font-variant-numeric:tabular-nums;font-size:14px}
+.mc b small{font-weight:400;color:var(--sec);font-size:11.5px;margin-left:4px}
+.mc .tr{height:6px;border-radius:6px;background:var(--sub);overflow:hidden}
+.mc .tr i{display:block;height:100%;border-radius:6px}
+.mc .lb{display:none;font-size:11.5px;color:var(--sec)}
+.k1{--c:#4f7cff}.k2{--c:#e39b00}.k3{--c:#d6336c}.k4{--c:#1f9d6b}
+.mc .tr i{background:var(--c)}
+.mr.h .k1,.mr.h .k2,.mr.h .k3,.mr.h .k4{display:flex;align-items:center;gap:6px}
+.mr.h span[class^=k]::before{content:"";width:9px;height:9px;border-radius:2px;background:var(--c)}
+@media(max-width:640px){.mr{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px}.mr .nm{grid-column:1/-1}.mr.h{display:none}.mc .lb{display:block}}
 .sub2{font-size:13px;color:var(--sec);margin:14px 0 4px;font-weight:600}
 .seg{display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 10px}
 .seg button{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:6px 12px;font-size:13px;font-weight:600;min-height:34px}
@@ -110,10 +128,10 @@ button.hb:hover{background:var(--sub)}
   <div id="intBars"></div>
 </div></details>
 
-<details class="sec" open data-k="clk"><summary><h3>Link clicks and installs</h3><span class="sm" id="clS"></span></summary><div class="sb">
+<details class="sec" open data-k="clk"><summary><h3>Views, shares, clicks and installs</h3><span class="sm" id="clS"></span></summary><div class="sb">
   <div class="big"><b id="clBig">—</b><span id="clBigL">people clicked a creator's link</span></div>
-  <div id="clBars"></div>
-  <p style="font-size:12.5px;color:var(--sec);margin:8px 0 0"><span style="color:var(--blue)">■</span> link clicks &nbsp; <span style="color:var(--ok)">■</span> installs, same scale · Adjust, Review_Campaign</p>
+  <div class="mt" id="clBars"></div>
+  <p style="font-size:12.5px;color:var(--sec);margin:10px 0 0">Each bar is scaled to the highest creator in its own column. Views and shares from the reels on Instagram; link clicks and installs from Adjust.</p>
 </div></details>
 
 <style>
@@ -317,8 +335,11 @@ const render = () => {
   $("intBars").innerHTML = (IR.length ? IR.map(r=>`<button class="hb" data-open="${esc(r.n)}"><span class="n">${esc(short(r.n))}</span><span class="t"><i style="width:${r[intBy]/imx*100}%"></i></span><b>${fmt(r[intBy])}</b></button>`).join("") : `<p style="color:var(--sec)">No ${({lk:"likes",cm:"comments",sh:"shares",sv:"saves"})[intBy]} read for live reels yet.</p>`);
   $("clBig").textContent = fmt(clk);
   $("clS").textContent = `${fmt(ins)} installs · ${pc(ins,clk)}`;
-  const CR = rows.filter(r=>r.clk!=null||r.st==="Live").sort((a,b)=>(b.clk||0)-(a.clk||0)), cmx = Math.max(...CR.map(r=>r.clk||0),1);
-  $("clBars").innerHTML = `<div class="hb" style="color:var(--sec);font-size:12.5px"><span>Creator</span><span>clicks · installs</span><b style="font-weight:500">clicks</b></div>` + CR.map(r=>`<button class="hb" data-open="${esc(r.n)}"><span class="n">${esc(short(r.n))} <span style="color:var(--sec)">· ${r.ins??"—"} inst.</span></span><span class="t"><i style="width:${(r.clk||0)/cmx*100}%"></i><u style="width:${(r.ins||0)/cmx*100}%;min-width:${r.ins?4:0}px"></u></span><b>${r.clk==null?"—":fmt(r.clk)}</b></button>`).join("") + `<div class="hb" style="font-weight:700;border-top:1px solid var(--line);margin-top:4px"><span>Total</span><span>${fmt(ins)} installs · ${pc(ins,clk)} of clicks</span><b>${fmt(clk)}</b></div>`;
+  const CR = rows.filter(r=>r.clk!=null||r.st==="Live").sort((a,b)=>(b.clk||0)-(a.clk||0)||(b.v||0)-(a.v||0));
+  const MX = f => Math.max(...CR.map(r=>r[f]||0),1), mv = MX("v"), ms = MX("sh"), mc = MX("clk"), mi = MX("ins");
+  const cellM = (k, lab, v, mx, sub) => `<span class="mc ${k}"><span class="lb">${lab}</span><b>${v==null?"—":fmt(v)}${sub?`<small>${esc(sub)}</small>`:""}</b><span class="tr"><i style="width:${v?Math.max(3,v/mx*100):0}%"></i></span></span>`;
+  const tv = CR.reduce((a,r)=>a+(r.v||0),0), ts = CR.reduce((a,r)=>a+(r.sh||0),0);
+  $("clBars").innerHTML = `<div class="mr h"><span>Creator</span><span class="k1">Views</span><span class="k2">Shares</span><span class="k3">Link clicks</span><span class="k4">Installs</span></div>` + CR.map(r=>`<button class="mr" data-open="${esc(r.n)}"><span class="nm">${esc(short(r.n))}<small>${esc(r.ser||"")}${r.clk==null?" · no tracking link":""}</small></span>${cellM("k1","Views",r.v,mv,"")}${cellM("k2","Shares",r.sh,ms,"")}${cellM("k3","Link clicks",r.clk,mc,r.clk&&r.v?pc(r.clk,r.v,2)+" of views":"")}${cellM("k4","Installs",r.ins,mi,r.ins&&r.clk?pc(r.ins,r.clk)+" of clicks":"")}</button>`).join("") + `<div class="mr f"><span class="nm">Total</span><span class="mc k1"><span class="lb">Views</span><b>${fmt(tv)}</b></span><span class="mc k2"><span class="lb">Shares</span><b>${fmt(ts)}</b></span><span class="mc k3"><span class="lb">Link clicks</span><b>${fmt(clk)}<small>${pc(clk,tv,2)} of views</small></b></span><span class="mc k4"><span class="lb">Installs</span><b>${fmt(ins)}<small>${pc(ins,clk)} of clicks</small></b></span></div>`;
   renderTabs(); renderGrid(); renderTable(); renderSeries(); renderPipe(); renderSrc(); setSync();
 };
 const renderTabs = () => {
