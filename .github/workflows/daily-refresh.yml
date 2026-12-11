@@ -12,7 +12,7 @@ on:
     - cron: "33 23,0-17 * * *"
   push:
     branches: [main]
-    paths: ["data/behaviour/admin/**", "data/behaviour/ga/**", "source/**", "build.py", "tools/**", ".github/workflows/daily-refresh.yml"]
+    paths: ["data/behaviour/admin/**", "data/creators/**", "data/behaviour/ga/**", "source/**", "build.py", "tools/**", ".github/workflows/daily-refresh.yml"]
   workflow_dispatch:
 permissions:
   contents: write
