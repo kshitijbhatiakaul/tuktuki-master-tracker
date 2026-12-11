@@ -1,4 +1,4 @@
-Run 2026-12-11 17:10 IST  (push)
+Run 2026-12-11 17:18 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
@@ -45,7 +45,6 @@ oem/oem_daily.csv: 113 rows, 2026-12-01 to 2026-12-10
 sheet skipped: Files.Read.All not granted yet - run 'Connect OneDrive' once (invalid_grant)
 adjust: 9 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
-data/creators/data.json updated
 
 == ga
 ga_daily.csv: 23 days
