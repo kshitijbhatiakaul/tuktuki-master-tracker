@@ -1,10 +1,10 @@
-Run 2026-12-12 00:27 IST  (schedule)
+Run 2026-12-12 06:06 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 3,573,360 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,616,958 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 655,385 bytes
-Tuktuki Business Performance Tracker.xlsx: 36,485 bytes
+Tuktuki Business Performance Tracker.xlsx: 36,481 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,622 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -12,7 +12,7 @@ engine/ads_hist.json: 2,079,059 bytes
 == ads
 files from Tuktuki Meta Daily Report/_engine (do not edit): 64
 Daily Ads data up to 2026-12-09 (last run Thu Dec 10, 9:17 am )
-pm extract: 0 new comment lines from prev.xlsx (run 2026-12-11); total 62
+pm extract: 0 new comment lines from prev.xlsx (run 2026-12-12); total 62
 trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
 cpi_trend: rows 109
 creative rows 447 | why 43 | playbook events 6
