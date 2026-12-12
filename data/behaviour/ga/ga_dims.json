@@ -289,19 +289,19 @@
 },
 {
 "dim": "city",
-"value": "Chennai",
-"users": 3334,
-"new_users": 1856,
-"sessions": 4016,
-"minutes_per_user": 4.8
-},
-{
-"dim": "city",
 "value": "Bhopal",
 "users": 3334,
 "new_users": 1352,
 "sessions": 4110,
 "minutes_per_user": 14
+},
+{
+"dim": "city",
+"value": "Chennai",
+"users": 3334,
+"new_users": 1856,
+"sessions": 4016,
+"minutes_per_user": 4.8
 },
 {
 "dim": "city",
@@ -585,19 +585,19 @@
 },
 {
 "dim": "language",
-"value": "hi-",
-"users": 68,
-"new_users": 55,
-"sessions": 82,
-"minutes_per_user": 12
-},
-{
-"dim": "language",
 "value": "ta-in",
 "users": 68,
 "new_users": 39,
 "sessions": 75,
 "minutes_per_user": 0.4
+},
+{
+"dim": "language",
+"value": "hi-",
+"users": 68,
+"new_users": 55,
+"sessions": 82,
+"minutes_per_user": 12
 },
 {
 "dim": "language",
