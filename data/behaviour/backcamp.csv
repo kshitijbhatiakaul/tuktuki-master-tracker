@@ -97,11 +97,11 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-06,برنامج مسلسل الهندي,Google Organic Search,6,0,0
 2026-07,Arvindji_Podcast,Influencer,0,1,0
 2026-07,Dushyant_Viral_Zindagi,Influencer,10,20,3
-2026-07,Expired Attributions,Facebook,123,84,34
+2026-07,Expired Attributions,Facebook,123,85,34
 2026-07,Facebook,tuktuki,8,35,2
 2026-07,Gautam_Naman_Podcast,Influencer,0,1,0
 2026-07,Instagram,Social Media,0,1,0
-2026-07,Install_Campaign_Experiment,Facebook,45,101,37
+2026-07,Install_Campaign_Experiment,Facebook,45,100,37
 2026-07,LS - Andriod App Subscription - India - In Market_07April26,Google Ads,1,0,0
 2026-07,LS - Andriod App installation - India - In Market,Google Ads,20,1,0
 2026-07,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,10,0,0
@@ -303,7 +303,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,Facebook,tuktuki,4,210,2
 2026-12,Google/10VV/3011,Google Ads,6,6,4
 2026-12,Google/3VV_0712,Google Ads,1,2,1
-2026-12,Google/5VV_7VV/1611,Google Ads,131,159,101
+2026-12,Google/5VV_7VV/1611,Google Ads,132,160,102
 2026-12,Google/7VV_0712,Google Ads,16,24,16
 2026-12,Google/FVV_0712,Google Ads,2,2,2
 2026-12,Google/FVV_3VV_Sub/2809,Google Ads,90,245,47
@@ -331,7 +331,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT_Meta_3VV_Sep,Facebook,56,198,7
 2026-12,TT_Meta_5VV_Oct,Facebook,6,13,2
 2026-12,TT_Meta_7VV_Nov,Facebook,5,33,2
-2026-12,TT_Meta_FVV_Sep,Facebook,77,192,15
+2026-12,TT_Meta_FVV_Sep,Facebook,77,193,15
 2026-12,TT_Meta_Purchase_Sep,Facebook,8,40,4
 2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,13,57,8
 2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,33,185,23
