@@ -1,4 +1,4 @@
-Run 2026-12-12 10:15 IST  (push)
+Run 2026-12-12 10:28 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
@@ -34,7 +34,7 @@ behaviour/paycohort.csv: 119 rows, 2026-08-15 to 2026-12-11
 behaviour/channels.csv: 203 rows, 2025-10-01 to 2026-12-11
 behaviour/paychan.csv: 55 rows, 2026-09-01 to 2026-12-11
 behaviour/backcamp.csv: 350 rows, 2026-03-01 to 2026-12-11
-!! behaviour/mau.csv: <urlopen error [Errno 111] Connection refused> - kept the old file
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-11
 behaviour/chanday.csv: 1104 rows, 2026-08-01 to 2026-12-11
 behaviour/funnel.csv: 17 rows, 2026-11-25 to 2026-12-11
 behaviour/funnelchan.csv: 247 rows, 2026-11-25 to 2026-12-11
@@ -43,9 +43,8 @@ oem/oem_daily.csv: 127 rows, 2026-12-01 to 2026-12-11
 
 == creators
 sheet skipped: Files.Read.All not granted yet - run 'Connect OneDrive' once (invalid_grant)
-adjust: 9 creatives
+adjust failed: <urlopen error [Errno 111] Connection refused>
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
-data/creators/data.json updated
 
 == ga
 ga_daily.csv: 24 days
