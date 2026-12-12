@@ -1,10 +1,10 @@
-Run 2026-12-12 09:40 IST  (schedule)
+Run 2026-12-12 10:15 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,616,958 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 655,385 bytes
-Tuktuki Business Performance Tracker.xlsx: 36,481 bytes
+Tuktuki Business Performance Tracker.xlsx: 36,487 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,622 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -34,7 +34,7 @@ behaviour/paycohort.csv: 119 rows, 2026-08-15 to 2026-12-11
 behaviour/channels.csv: 203 rows, 2025-10-01 to 2026-12-11
 behaviour/paychan.csv: 55 rows, 2026-09-01 to 2026-12-11
 behaviour/backcamp.csv: 350 rows, 2026-03-01 to 2026-12-11
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-11
+!! behaviour/mau.csv: <urlopen error [Errno 111] Connection refused> - kept the old file
 behaviour/chanday.csv: 1104 rows, 2026-08-01 to 2026-12-11
 behaviour/funnel.csv: 17 rows, 2026-11-25 to 2026-12-11
 behaviour/funnelchan.csv: 247 rows, 2026-11-25 to 2026-12-11
