@@ -4,7 +4,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-11-25,Google Ads,65,0,0,0,0
 2026-11-25,Google Organic Search,1,0,0,0,0
 2026-11-25,Influencer,394,0,0,0,2
-2026-11-25,Organic,246,12,0,0,0
+2026-11-25,Organic,247,12,0,0,0
 2026-11-25,ShareChat,56,0,0,0,0
 2026-11-25,Social Media,40,0,0,0,1
 2026-11-25,Vivo 国际 | Vivo Global,122,0,0,0,1
@@ -47,7 +47,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-11-28,tuktuki,65,17,1,1,0
 2026-11-28,tuktuki_trailer,1,0,0,0,0
 2026-11-29,AI Markit,5,7,1,1,0
-2026-11-29,Facebook,2082,456,64,64,34
+2026-11-29,Facebook,2083,456,64,64,34
 2026-11-29,Google Ads,82,27,1,1,0
 2026-11-29,Google Organic Search,3,0,0,0,0
 2026-11-29,Influencer,18,10,0,0,0
@@ -76,7 +76,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-01,Influencer,11,7,1,1,1
 2026-12-01,OPPO国际 | OPPO Global,0,2,2,2,0
 2026-12-01,Oppo India OEM,9,0,0,0,0
-2026-12-01,Organic,236,22,6,6,0
+2026-12-01,Organic,237,22,6,6,0
 2026-12-01,ShareChat,126,50,4,4,2
 2026-12-01,Social Media,40,8,1,1,1
 2026-12-01,Transsion Holdings,0,4,2,2,0
@@ -128,10 +128,10 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-05,AI Markit,4,3,0,0,0
 2026-12-05,Affiliate_Efra,2,1,0,0,0
 2026-12-05,Agami Media,52,8,0,0,0
-2026-12-05,Facebook,31,51,5,5,0
+2026-12-05,Facebook,32,51,5,5,0
 2026-12-05,Google Ads,92,33,0,0,0
 2026-12-05,Google Organic Search,2,0,0,0,0
-2026-12-05,Influencer,6,2,1,1,0
+2026-12-05,Influencer,7,2,1,1,0
 2026-12-05,Oppo India OEM,7,0,0,0,0
 2026-12-05,Organic,184,3,0,0,0
 2026-12-05,ShareChat,86,18,0,0,0
@@ -147,7 +147,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-06,Facebook,29,42,6,6,0
 2026-12-06,Google Ads,110,28,4,4,0
 2026-12-06,Google Organic Search,1,0,0,0,0
-2026-12-06,Influencer,5,3,0,0,0
+2026-12-06,Influencer,6,3,0,0,0
 2026-12-06,Oppo India OEM,5,0,0,0,0
 2026-12-06,Organic,191,8,3,2,1
 2026-12-06,ShareChat,84,24,2,2,0
@@ -184,12 +184,12 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-08,OPPO国际 | OPPO Global,0,1,0,0,0
 2026-12-08,Oppo India OEM,144,26,3,3,1
 2026-12-08,Organic,164,20,4,4,3
-2026-12-08,ShareChat,65,17,1,1,0
+2026-12-08,ShareChat,66,17,1,1,0
 2026-12-08,Snapchat,13,6,0,0,0
 2026-12-08,Social Media,7,3,1,1,1
 2026-12-08,Transsion Holdings,19,0,0,0,0
 2026-12-08,Vivo 国际 | Vivo Global,21,3,0,0,0
-2026-12-08,Xiaomi Global,141,13,0,0,0
+2026-12-08,Xiaomi Global,142,13,0,0,0
 2026-12-08,YouTube,2,2,2,2,0
 2026-12-08,tuktuki,29,11,2,2,0
 2026-12-09,AI Markit,1,1,0,0,0
@@ -201,7 +201,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-09,Influencer,172,33,4,4,2
 2026-12-09,OPPO国际 | OPPO Global,1,0,0,0,0
 2026-12-09,Oppo India OEM,528,116,18,18,11
-2026-12-09,Organic,219,38,5,5,1
+2026-12-09,Organic,220,38,5,5,1
 2026-12-09,ShareChat,87,24,0,0,0
 2026-12-09,Snapchat,7,1,0,0,0
 2026-12-09,Social Media,52,16,2,2,1
@@ -218,7 +218,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-10,Google Organic Search,6,1,0,0,0
 2026-12-10,Influencer,160,27,3,3,1
 2026-12-10,Oppo India OEM,648,136,12,12,7
-2026-12-10,Organic,196,30,5,5,1
+2026-12-10,Organic,197,30,5,5,1
 2026-12-10,ShareChat,65,24,1,1,0
 2026-12-10,Snapchat,9,0,0,0,0
 2026-12-10,Social Media,43,16,4,4,4
@@ -232,13 +232,13 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-11,Advishwa,0,7,7,7,0
 2026-12-11,Agami Media,285,38,0,0,0
 2026-12-11,App Monetize,0,1,1,1,0
-2026-12-11,Facebook,2268,433,47,47,30
+2026-12-11,Facebook,2270,433,47,47,30
 2026-12-11,Google Ads,186,47,3,3,0
 2026-12-11,Google Organic Search,6,6,0,0,0
 2026-12-11,Influencer,98,16,0,0,0
 2026-12-11,Oppo India OEM,385,64,4,4,3
-2026-12-11,Organic,188,27,5,5,1
-2026-12-11,ShareChat,55,21,0,0,0
+2026-12-11,Organic,189,27,5,5,1
+2026-12-11,ShareChat,56,21,0,0,0
 2026-12-11,Snapchat,23,3,1,1,0
 2026-12-11,Social Media,42,49,3,3,2
 2026-12-11,Transsion Holdings,19,1,0,0,0
@@ -246,3 +246,18 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-11,Xiaomi Global,642,110,8,8,3
 2026-12-11,YouTube,3,6,4,4,0
 2026-12-11,tuktuki,160,65,7,7,4
+2026-12-12,AI Markit,0,2,0,0,0
+2026-12-12,Agami Media,309,48,2,2,1
+2026-12-12,Facebook,2565,552,70,70,37
+2026-12-12,Google Ads,169,38,1,1,0
+2026-12-12,Google Organic Search,2,1,0,0,0
+2026-12-12,Influencer,85,20,4,4,1
+2026-12-12,Oppo India OEM,450,89,16,16,1
+2026-12-12,Organic,211,21,3,3,2
+2026-12-12,ShareChat,82,15,2,2,0
+2026-12-12,Snapchat,8,6,0,0,0
+2026-12-12,Social Media,61,38,3,3,4
+2026-12-12,Transsion Holdings,23,0,0,0,0
+2026-12-12,Vivo 国际 | Vivo Global,8,7,1,1,1
+2026-12-12,Xiaomi Global,616,123,8,8,4
+2026-12-12,tuktuki,179,79,6,6,5
