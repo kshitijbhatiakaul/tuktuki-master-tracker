@@ -1,10 +1,10 @@
-Run 2026-12-14 01:56 IST  (schedule)
+Run 2026-12-14 16:35 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 3,648,702 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,693,791 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 655,385 bytes
-Tuktuki Business Performance Tracker.xlsx: 36,502 bytes
+Tuktuki Business Performance Tracker.xlsx: 36,513 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,622 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -12,7 +12,7 @@ engine/ads_hist.json: 2,079,059 bytes
 == ads
 files from Tuktuki Meta Daily Report/_engine (do not edit): 64
 Daily Ads data up to 2026-12-09 (last run Thu Dec 10, 9:17 am )
-pm extract: 0 new comment lines from prev.xlsx (run 2026-12-13); total 62
+pm extract: 0 new comment lines from prev.xlsx (run 2026-12-14); total 62
 trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
 cpi_trend: rows 109
 creative rows 447 | why 43 | playbook events 6
@@ -51,7 +51,7 @@ data/creators/data.json updated
 ga_daily.csv: 25 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 953 rows
+ga_breakdowns.json: 954 rows
 
 == export
 ig_04 YT Video Log 821 rows 1 tables 0 charts
@@ -82,7 +82,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 831 videos refreshed, 28 new
+YouTube: 839 videos refreshed, 36 new
 
 == sources
 sources: {'adjust': '2026-12-13', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-14', 'ga': '2026-12-11', 'ig': '2026-12-10', 'oem': '2026-12-13', 'yt': '2026-12-13'}
