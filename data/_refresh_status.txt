@@ -1,18 +1,18 @@
-Run 2026-12-14 16:35 IST  (schedule)
+Run 2026-12-15 14:32 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 3,693,791 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,733,275 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 655,385 bytes
-Tuktuki Business Performance Tracker.xlsx: 36,513 bytes
-TukTuki_Influencer_Dashboard.xlsx: 147,622 bytes
+Tuktuki Business Performance Tracker.xlsx: 36,520 bytes
+TukTuki_Influencer_Dashboard.xlsx: 147,631 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
 
 == ads
 files from Tuktuki Meta Daily Report/_engine (do not edit): 64
 Daily Ads data up to 2026-12-09 (last run Thu Dec 10, 9:17 am )
-pm extract: 0 new comment lines from prev.xlsx (run 2026-12-14); total 62
+pm extract: 0 new comment lines from prev.xlsx (run 2026-12-15); total 62
 trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
 cpi_trend: rows 109
 creative rows 447 | why 43 | playbook events 6
@@ -26,29 +26,29 @@ Instagram data saved on 2026-12-11 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
-behaviour/daily.csv: 434 rows, 2025-10-06 to 2026-12-13
-behaviour/events.csv: 434 rows, 2025-10-06 to 2026-12-13
-behaviour/cohorts.csv: 434 rows, 2025-10-06 to 2026-12-13
-behaviour/purchases.csv: 135 rows, 2026-08-01 to 2026-12-13
-behaviour/paycohort.csv: 121 rows, 2026-08-15 to 2026-12-13
-behaviour/channels.csv: 204 rows, 2025-10-01 to 2026-12-13
-behaviour/paychan.csv: 55 rows, 2026-09-01 to 2026-12-13
-behaviour/backcamp.csv: 357 rows, 2026-03-01 to 2026-12-13
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-13
-behaviour/chanday.csv: 1134 rows, 2026-08-01 to 2026-12-13
-behaviour/funnel.csv: 19 rows, 2026-11-25 to 2026-12-13
-behaviour/funnelchan.csv: 277 rows, 2026-11-25 to 2026-12-13
+behaviour/daily.csv: 435 rows, 2025-10-06 to 2026-12-14
+behaviour/events.csv: 435 rows, 2025-10-06 to 2026-12-14
+behaviour/cohorts.csv: 435 rows, 2025-10-06 to 2026-12-14
+behaviour/purchases.csv: 136 rows, 2026-08-01 to 2026-12-14
+behaviour/paycohort.csv: 122 rows, 2026-08-15 to 2026-12-14
+behaviour/channels.csv: 204 rows, 2025-10-01 to 2026-12-14
+behaviour/paychan.csv: 56 rows, 2026-09-01 to 2026-12-14
+behaviour/backcamp.csv: 357 rows, 2026-03-01 to 2026-12-14
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-14
+behaviour/chanday.csv: 1152 rows, 2026-08-01 to 2026-12-14
+behaviour/funnel.csv: 20 rows, 2026-11-25 to 2026-12-14
+behaviour/funnelchan.csv: 296 rows, 2026-11-25 to 2026-12-14
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 153 rows, 2026-12-01 to 2026-12-13
+oem/oem_daily.csv: 166 rows, 2026-12-01 to 2026-12-14
 
 == creators
 sheet skipped: Files.Read.All not granted yet - run 'Connect OneDrive' once (invalid_grant)
-adjust: 12 creatives
+adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
 data/creators/data.json updated
 
 == ga
-ga_daily.csv: 25 days
+ga_daily.csv: 26 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
 ga_breakdowns.json: 954 rows
@@ -82,7 +82,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 839 videos refreshed, 36 new
+YouTube: 850 videos refreshed, 47 new
 
 == sources
-sources: {'adjust': '2026-12-13', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-14', 'ga': '2026-12-11', 'ig': '2026-12-10', 'oem': '2026-12-13', 'yt': '2026-12-13'}
+sources: {'adjust': '2026-12-14', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-15', 'ga': '2026-12-12', 'ig': '2026-12-10', 'oem': '2026-12-14', 'yt': '2026-12-14'}
