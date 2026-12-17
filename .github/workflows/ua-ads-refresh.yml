@@ -1,55 +1,64 @@
 # UA & Ads page (docs/ua-ads/): Adjust data every 15 minutes, no Claude, no computer.
-# Public repo, so Actions minutes are free; a run takes about a minute. GitHub can start scheduled runs late or skip
-# some when it is busy. A run commits only when the numbers changed.
-# Snapchat spend comes from the Snapchat Marketing API once the SNAP_* secrets are set (see REFRESH.md).
-# ShareChat spend comes from the Daily Ads report's engine file, saved by the hourly run (data/uaads/sharechat.json).
-# Razorpay per day (for the Razorpay-adjusted amount) comes from data/uaads/rzp.json, written by the hourly
-# "Daily workbook refresh" from the revenue emails.
+# GitHub's own 15-minute timer is unreliable (it can start late or skip runs), so one run stays up and refreshes
+# every 15 minutes itself for ~5h40m, then starts the next run. The timer below only restarts the chain if it ever stops.
+# Public repo, so Actions minutes are free. A refresh commits only when the numbers changed.
+# Snapchat spend: data/uaads/snap.csv, pushed by the Claude task "Snapchat spend → UA & Ads page" (or the SNAP_* secrets).
+# ShareChat spend: data/uaads/sharechat.json, saved by the hourly run from the Daily Ads report's engine file.
+# Razorpay per day: data/uaads/rzp.json, saved by the hourly run from the revenue emails.
 name: UA & Ads refresh (15 min)
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7 * * * *"
   push:
     branches: [main]
     paths: ["source/uaads/**", "source/snap-connect/**", "tools/uaads_fetch.py", "tools/uaads_build.py", "data/uaads/partner_rates.json", "data/uaads/rzp.json", "data/uaads/sharechat.json", "data/uaads/snap.csv", ".github/workflows/ua-ads-refresh.yml"]
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
-  group: uaads
+  group: uaads-${{ github.event_name == 'push' && 'push' || 'loop' }}
   cancel-in-progress: false
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
+    env:
+      ADJUST_API_TOKEN: ${{ secrets.ADJUST_API_TOKEN }}
+      SNAP_CLIENT_ID: ${{ secrets.SNAP_CLIENT_ID }}
+      SNAP_CLIENT_SECRET: ${{ secrets.SNAP_CLIENT_SECRET }}
+      SNAP_REFRESH_TOKEN: ${{ secrets.SNAP_REFRESH_TOKEN }}
+      SNAP_RT_OUT: ${{ github.workspace }}/../snap_rt
+      GH_TOKEN: ${{ secrets.GH_PAT }}
     steps:
       - uses: actions/checkout@v4
-      - name: Adjust and Snapchat data
-        env:
-          ADJUST_API_TOKEN: ${{ secrets.ADJUST_API_TOKEN }}
-          SNAP_CLIENT_ID: ${{ secrets.SNAP_CLIENT_ID }}
-          SNAP_CLIENT_SECRET: ${{ secrets.SNAP_CLIENT_SECRET }}
-          SNAP_REFRESH_TOKEN: ${{ secrets.SNAP_REFRESH_TOKEN }}
-          SNAP_RT_OUT: ${{ runner.temp }}/snap_rt
-        run: python3 tools/uaads_fetch.py
-      - name: Keep the Snapchat sign-in fresh
-        if: always()
-        env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
-        run: |
-          if [ -s "$RUNNER_TEMP/snap_rt" ]; then gh secret set SNAP_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/snap_rt"; fi
-          rm -f "$RUNNER_TEMP/snap_rt"
-      - name: Build the page
-        run: python3 tools/uaads_build.py
-      - name: Commit and push
+      - name: Refresh (once on a push, every 15 minutes for ~5h40m otherwise)
         run: |
           git config user.name "tracker-refresh[bot]"
           git config user.email "tracker-refresh@users.noreply.github.com"
-          git add -A data/uaads docs/ua-ads docs/snap-connect
-          if git diff --cached --quiet -- data/uaads ':!data/uaads/updated.txt' && git ls-files --error-unmatch docs/ua-ads/index.html >/dev/null 2>&1 && git diff --cached --quiet -- docs/ua-ads/index.html; then echo "No new numbers"; exit 0; fi
-          git commit -q -m "UA & Ads refresh $(TZ=Asia/Kolkata date '+%F %H:%M') IST (GitHub Actions)"
-          for i in 1 2 3 4 5; do
-            git pull -q --rebase -X theirs origin main && python3 tools/uaads_build.py && git add -A docs/ua-ads && { git diff --cached --quiet || git commit -q --amend --no-edit; } && git push -q && exit 0
-            sleep $((i * 5))
+          once() {
+            git pull -q --rebase -X theirs origin main || true
+            python3 tools/uaads_fetch.py || return 0
+            if [ -s "$SNAP_RT_OUT" ]; then gh secret set SNAP_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$SNAP_RT_OUT" || true; rm -f "$SNAP_RT_OUT"; fi
+            python3 tools/uaads_build.py
+            git add -A data/uaads docs/ua-ads docs/snap-connect
+            if git diff --cached --quiet -- data/uaads ':!data/uaads/updated.txt' && git ls-files --error-unmatch docs/ua-ads/index.html >/dev/null 2>&1 && git diff --cached --quiet -- docs/ua-ads/index.html; then echo "No new numbers"; git reset -q; git checkout -q -- . 2>/dev/null || true; return 0; fi
+            git commit -q -m "UA & Ads refresh $(TZ=Asia/Kolkata date '+%F %H:%M') IST (GitHub Actions)"
+            for i in 1 2 3 4 5; do
+              git pull -q --rebase -X theirs origin main && python3 tools/uaads_build.py && git add -A docs/ua-ads && { git diff --cached --quiet || git commit -q --amend --no-edit; } && git push -q && { echo "pushed $(TZ=Asia/Kolkata date '+%H:%M') IST"; return 0; }
+              sleep $((i * 5))
+            done
+          }
+          if [ "${{ github.event_name }}" = "push" ]; then once; exit 0; fi
+          end=$(( $(date +%s) + 340*60 ))
+          while :; do
+            once
+            next=$(( ( $(date +%s) / 900 + 1 ) * 900 ))
+            [ "$next" -ge "$end" ] && break
+            sleep $(( next - $(date +%s) ))
           done
-          exit 1
+      - name: Start the next run
+        if: github.event_name != 'push' && success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ua-ads-refresh.yml/dispatches" -f ref=main
