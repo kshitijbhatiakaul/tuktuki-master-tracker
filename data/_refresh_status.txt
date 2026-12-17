@@ -1,4 +1,4 @@
-Run 2026-12-17 14:07 IST  (push)
+Run 2026-12-17 14:24 IST  (workflow_dispatch)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -27,7 +27,9 @@ Instagram data saved on 2026-12-17 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == rzp
-Mail sign-in not ready (run 'Connect OneDrive' once to add Mail.Read): b'{"error":"invalid_grant","error_description":"AADSTS65001: The user or administrator has not consented to use the application with ID \'90ea05bc-7d0a-42c0-a921-041294dd144a\' named \'Tuktuki Tracker Sync\'. Send an interactive authorization request for this user and resource. Trace ID: df6e51a0-e242-413'
+/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  since = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
+rzp.json: 22 days, latest 2026-12-16 = 2010.0
 
 == adjust
 behaviour/daily.csv: 437 rows, 2025-10-06 to 2026-12-16
@@ -46,7 +48,7 @@ oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
 oem/oem_daily.csv: 225 rows, 2026-12-01 to 2026-12-16
 
 == creators
-sheet skipped: Files.Read.All not granted yet - run 'Connect OneDrive' once (invalid_grant)
+sheet: 21 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
 data/creators/data.json updated

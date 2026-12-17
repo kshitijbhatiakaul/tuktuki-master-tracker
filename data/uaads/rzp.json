@@ -1,0 +1,112 @@
+[
+{
+"data_date": "2026-12-16",
+"razorpay": 2010.0,
+"received": "2026-12-17T04:15:47Z"
+},
+{
+"data_date": "2026-12-15",
+"razorpay": 3649.0,
+"received": "2026-12-16T04:15:49Z"
+},
+{
+"data_date": "2026-12-14",
+"razorpay": 2130.0,
+"received": "2026-12-15T04:16:14Z"
+},
+{
+"data_date": "2026-12-13",
+"razorpay": 3143.0,
+"received": "2026-12-14T04:16:26Z"
+},
+{
+"data_date": "2026-12-12",
+"razorpay": 3583.0,
+"received": "2026-12-13T04:15:43Z"
+},
+{
+"data_date": "2026-12-11",
+"razorpay": 3505.0,
+"received": "2026-12-12T04:15:48Z"
+},
+{
+"data_date": "2026-12-10",
+"razorpay": 2958.0,
+"received": "2026-12-11T04:30:45Z"
+},
+{
+"data_date": "2026-12-09",
+"razorpay": 4003.0,
+"received": "2026-12-10T04:15:49Z"
+},
+{
+"data_date": "2026-12-08",
+"razorpay": 744.0,
+"received": "2026-12-09T04:15:42Z"
+},
+{
+"data_date": "2026-12-07",
+"razorpay": 1641.0,
+"received": "2026-12-08T04:15:44Z"
+},
+{
+"data_date": "2026-12-06",
+"razorpay": 519.0,
+"received": "2026-12-07T04:19:39Z"
+},
+{
+"data_date": "2026-12-05",
+"razorpay": 304.0,
+"received": "2026-12-06T04:15:38Z"
+},
+{
+"data_date": "2026-12-04",
+"razorpay": 1354.0,
+"received": "2026-12-05T04:15:57Z"
+},
+{
+"data_date": "2026-12-03",
+"razorpay": 1038.0,
+"received": "2026-12-04T04:16:02Z"
+},
+{
+"data_date": "2026-12-02",
+"razorpay": 2072.0,
+"received": "2026-12-03T05:46:17Z"
+},
+{
+"data_date": "2026-12-01",
+"razorpay": 1966.0,
+"received": "2026-12-02T04:15:44Z"
+},
+{
+"data_date": "2026-11-30",
+"razorpay": 122682.0,
+"received": "2026-12-01T04:16:40Z"
+},
+{
+"data_date": "2026-11-29",
+"razorpay": 3219.0,
+"received": "2026-11-30T04:15:45Z"
+},
+{
+"data_date": "2026-11-28",
+"razorpay": 1481.0,
+"received": "2026-11-29T04:15:37Z"
+},
+{
+"data_date": "2026-11-27",
+"razorpay": 1729.0,
+"received": "2026-11-28T14:16:43Z"
+},
+{
+"data_date": "2026-11-26",
+"razorpay": 3097.0,
+"received": "2026-11-27T04:16:00Z"
+},
+{
+"data_date": "2026-11-25",
+"razorpay": 1780.0,
+"received": "2026-11-26T04:15:48Z"
+}
+]
