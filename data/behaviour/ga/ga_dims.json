@@ -441,19 +441,19 @@
 },
 {
 "dim": "country",
-"value": "Romania",
-"users": 36,
-"new_users": 19,
-"sessions": 34,
-"minutes_per_user": 2.1
-},
-{
-"dim": "country",
 "value": "France",
 "users": 36,
 "new_users": 5,
 "sessions": 49,
 "minutes_per_user": 2.8
+},
+{
+"dim": "country",
+"value": "Romania",
+"users": 36,
+"new_users": 19,
+"sessions": 34,
+"minutes_per_user": 2.1
 },
 {
 "dim": "country",
