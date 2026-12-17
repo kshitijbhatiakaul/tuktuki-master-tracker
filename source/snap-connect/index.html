@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Connect Snapchat – Tuktuki UA &amp; Ads</title>
+<style>body{font:15px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:560px;margin:40px auto;padding:0 16px;color:#1f1e1c}
+input,button{font:inherit;padding:8px 12px;border-radius:8px;border:1px solid #ccc}button{background:#1f1e1c;color:#fff;border:0;cursor:pointer}
+code{display:block;word-break:break-all;background:#f3f2ee;padding:12px;border-radius:8px;margin:8px 0}.muted{color:#6b6a65;font-size:13px}</style></head>
+<body>
+<h1>Connect Snapchat</h1>
+<div id="start">
+  <p>Step 1: paste your Snapchat app's <b>Client ID</b> (not the secret) and sign in.</p>
+  <p><input id="cid" placeholder="Client ID" size="40"> <button id="go">Sign in to Snapchat</button></p>
+  <p class="muted">The app's redirect URI must be exactly <b id="ru"></b></p>
+</div>
+<div id="done" hidden>
+  <p>Step 2: copy this code. Then on GitHub open <b>Actions → Connect Snapchat → Run workflow</b>, paste it and run.</p>
+  <code id="code"></code>
+  <p class="muted">The code works once and only for a few minutes. Nothing is saved on this page.</p>
+</div>
+<script>
+const RU = location.origin + location.pathname;
+document.getElementById('ru').textContent = RU;
+const q = new URLSearchParams(location.search);
+if (q.get('code')) {
+  document.getElementById('start').hidden = true; document.getElementById('done').hidden = false;
+  document.getElementById('code').textContent = q.get('code');
+  history.replaceState(null, '', location.pathname);
+}
+document.getElementById('go').onclick = () => {
+  const id = document.getElementById('cid').value.trim(); if (!id) return;
+  location.href = 'https://accounts.snapchat.com/login/oauth2/authorize?' + new URLSearchParams({ client_id: id, redirect_uri: RU, response_type: 'code', scope: 'snapchat-marketing-api' });
+};
+</script>
+</body></html>

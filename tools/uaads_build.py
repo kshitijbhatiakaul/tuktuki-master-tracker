@@ -36,7 +36,9 @@ def main():
     data = {"updated": open(os.path.join(D, "updated.txt")).read().strip(),
             "day_network": table("day_network.csv"), "ads": table("ads.csv"),
             "rates": json.load(open(os.path.join(D, "partner_rates.json"))),
-            "rzp": json.load(open(os.path.join(D, "rzp.json"))) if os.path.exists(os.path.join(D, "rzp.json")) else None}
+            "rzp": json.load(open(os.path.join(D, "rzp.json"))) if os.path.exists(os.path.join(D, "rzp.json")) else None,
+            "sc": json.load(open(os.path.join(D, "sharechat.json"))) if os.path.exists(os.path.join(D, "sharechat.json")) else None,
+            "snap": table("snap.csv")["rows"] if os.path.exists(os.path.join(D, "snap.csv")) else None}
     os.makedirs(OUTD, exist_ok=True)
     with open(os.path.join(OUTD, "data.json"), "w") as f:
         json.dump(data, f, separators=(",", ":"), ensure_ascii=False)
@@ -58,6 +60,8 @@ def main():
 </body></html>"""
     with open(os.path.join(OUTD, "index.html"), "w", encoding="utf-8") as f:
         f.write(html)
+    os.makedirs(os.path.join(ROOT, "docs", "snap-connect"), exist_ok=True)
+    open(os.path.join(ROOT, "docs", "snap-connect", "index.html"), "w").write(open(os.path.join(ROOT, "source", "snap-connect", "index.html")).read())
     print(f"built docs/ua-ads/ (data.json {os.path.getsize(os.path.join(OUTD, 'data.json')) // 1024} KB, data as of {data['updated']})")
 
 

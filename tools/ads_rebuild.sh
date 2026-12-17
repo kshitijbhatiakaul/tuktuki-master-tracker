@@ -25,4 +25,13 @@ python3 build.py
 test -s out.xlsx
 cp out.xlsx "$S/Updated Tuktuki Meta Daily Report.xlsx"
 cp data/adset_meta.json data/ads_hist.json "$S/engine/" 2>/dev/null || true
+# ShareChat spend per day and campaign for the UA & Ads page (the report saves it each run)
+python3 - "$REPO/data/uaads/sharechat.json" <<'PY' || echo "!! ShareChat spend not saved"
+import json, sys
+rows = [{"day": r["frm"], "campaign": r["camp"], "spend": r.get("spend") or 0}
+        for r in json.load(open("/tmp/eng/data/sc_camp.json")) if r.get("frm") and r["frm"] == r.get("to")]
+rows.sort(key=lambda r: (r["day"], r["campaign"]))
+json.dump(rows, open(sys.argv[1], "w"), separators=(",", ":"))
+print("ShareChat spend days:", len({r["day"] for r in rows}), "latest", max(r["day"] for r in rows))
+PY
 echo "Daily Ads workbook rebuilt from the engine files"

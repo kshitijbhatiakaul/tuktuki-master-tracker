@@ -52,5 +52,11 @@ Public page: https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/creators
 Public page: https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/ua-ads/ — the same page as the Claude dashboard "Tuktuki UA & Ads Command Center" (`source/uaads/page.html`), served by a small stand-in runtime (`source/uaads/shim.js`) that filters the data by the page's date pickers.
 - **Every 15 minutes** the Action "UA & Ads refresh (15 min)" (`.github/workflows/ua-ads-refresh.yml`) pulls Adjust (`tools/uaads_fetch.py`: day × network since 1 Jul 2026, day × network × campaign for the last 120 days; only the last 10 days are asked for again each run), rebuilds `docs/ua-ads/` and pushes when the numbers changed. Uses `ADJUST_API_TOKEN`.
 - **Razorpay per day** (for the Razorpay-adjusted amount) comes from the daily "TukTuki Revenue Report" emails, read by the hourly Action (`tools/rzp_fetch.py`, Mail.Read). It needs the OneDrive sign-in to include Mail.Read: run **Connect OneDrive** once. Until then that column shows —.
-- **Snapchat spend** has no key here, so it shows — on this copy (the Claude dashboard has it). ShareChat spend has no live source anywhere.
+- Snapchat and ShareChat spend: see below.
 - Partner rates: `data/uaads/partner_rates.json`. When the page changes in Claude, copy its `files/index.html` text to `source/uaads/page.html`.
+- **ShareChat spend**: the hourly run copies the Daily Ads report's ShareChat file (`_engine/data/sc_camp.json`, one-day rows) to `data/uaads/sharechat.json`, so it is as fresh as the last Daily Ads report run.
+- **Snapchat spend** (once connected): `tools/uaads_fetch.py` reads the Snapchat Marketing API every 15 minutes (ad account a12d4603…, time zone +05:00). Connect once:
+  1. In Snapchat Business Manager → Business Details → OAuth Apps, create (or reuse) an app and add the redirect URI `https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/snap-connect/`.
+  2. Add repository secrets `SNAP_CLIENT_ID` and `SNAP_CLIENT_SECRET` (Settings → Secrets and variables → Actions).
+  3. Open the snap-connect page, paste the Client ID, sign in and approve; copy the code it shows.
+  4. Actions → **Connect Snapchat** → Run workflow → paste the code. It saves `SNAP_REFRESH_TOKEN`; each run keeps it fresh with `GH_PAT`.

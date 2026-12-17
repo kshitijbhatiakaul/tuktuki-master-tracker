@@ -34,7 +34,10 @@ window.dash = (function () {
       return Object.entries(g).map(([day, amount]) => ({ day, amount }));
     },
     rzp_mail: () => { if (!DATA.rzp || !DATA.rzp.length) throw new Error('Razorpay emails not connected yet'); return DATA.rzp; },
-    partner_rates: () => DATA.rates
+    partner_rates: () => DATA.rates,
+    sc_spend: () => { if (!DATA.sc || !DATA.sc.length) throw new Error('ShareChat spend not saved yet'); return DATA.sc; },
+    snap_ua: () => { if (!DATA.snap) throw new Error('Snapchat not connected'); return DATA.snap.filter((r) => inRange(r[0], params.ua_from, params.ua_to)).map((r) => ({ day: r[0], spend: r[1] })); },
+    snap_ads: () => { if (!DATA.snap) throw new Error('Snapchat not connected'); return DATA.snap.filter((r) => inRange(r[0], params.ad_from, params.ad_to)).map((r) => ({ day: r[0], spend: r[1] })); }
   };
   const api = {
     colors: ['#2f6fd1', '#d9822b', '#1f9d8a', '#b8478f', '#7a5cc4', '#6b8e23'],

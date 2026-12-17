@@ -1,0 +1,38 @@
+# One-time: connect Snapchat for the UA & Ads page.
+# 1. Open https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/snap-connect/ , sign in to Snapchat and approve.
+# 2. Copy the code that page shows, then run this workflow (Actions tab -> Connect Snapchat -> Run workflow) and paste it.
+name: Connect Snapchat
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "The code shown on the snap-connect page"
+        required: true
+permissions: {}
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Exchange the code and save the sign-in as a repository secret
+        env:
+          CODE: ${{ inputs.code }}
+          SNAP_CLIENT_ID: ${{ secrets.SNAP_CLIENT_ID }}
+          SNAP_CLIENT_SECRET: ${{ secrets.SNAP_CLIENT_SECRET }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          REDIRECT: https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/snap-connect/
+        run: |
+          echo "::add-mask::$CODE"
+          python3 - <<'PY' > "$RUNNER_TEMP/rt"
+          import json, os, urllib.parse, urllib.request, urllib.error, sys
+          data = urllib.parse.urlencode({"grant_type": "authorization_code", "code": os.environ["CODE"].strip(),
+              "client_id": os.environ["SNAP_CLIENT_ID"], "client_secret": os.environ["SNAP_CLIENT_SECRET"],
+              "redirect_uri": os.environ["REDIRECT"]}).encode()
+          try:
+              t = json.load(urllib.request.urlopen(urllib.request.Request("https://accounts.snapchat.com/login/oauth2/access_token", data)))
+          except urllib.error.HTTPError as e:
+              print("Snapchat refused the code:", e.code, e.read()[:300], file=sys.stderr); sys.exit(1)
+          sys.stdout.write(t["refresh_token"])
+          PY
+          gh secret set SNAP_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/rt" && rm -f "$RUNNER_TEMP/rt"
+          echo "Snapchat connected. The next UA & Ads run (within 15 minutes) fills in Snapchat spend."
