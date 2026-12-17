@@ -57,7 +57,10 @@ window.dash = (function () {
       return Object.entries(g).map(([day, amount]) => ({ day, amount }));
     },
     rzp_mail: () => { if (!DATA.rzp || !DATA.rzp.length) throw new Error('Razorpay emails not connected yet'); return DATA.rzp; },
-    partner_rates: () => DATA.rates
+    partner_rates: () => DATA.rates,
+    sc_spend: () => { if (!DATA.sc || !DATA.sc.length) throw new Error('ShareChat spend not saved yet'); return DATA.sc; },
+    snap_ua: () => { if (!DATA.snap) throw new Error('Snapchat not connected'); return DATA.snap.filter((r) => inRange(r[0], params.ua_from, params.ua_to)).map((r) => ({ day: r[0], spend: r[1] })); },
+    snap_ads: () => { if (!DATA.snap) throw new Error('Snapchat not connected'); return DATA.snap.filter((r) => inRange(r[0], params.ad_from, params.ad_to)).map((r) => ({ day: r[0], spend: r[1] })); }
   };
   const api = {
     colors: ['#2f6fd1', '#d9822b', '#1f9d8a', '#b8478f', '#7a5cc4', '#6b8e23'],
@@ -298,7 +301,7 @@ window.dash = (function () {
       </div>
       <div class="tt-kpis">
         <div class="tt-kpi big" style="--tt-k:var(--color-fg)" id="p-k-inst"><p class="k">Installs</p><div class="v dash-skeleton" data-draw="pk_installs" data-source="range_kpi" data-field="installs" data-row="0">—</div></div>
-        <div class="tt-kpi big" id="p-k-spend"><p class="k">Amount spent</p><div class="v dash-skeleton" data-draw="pk_spend" data-source="range_kpi" data-field="spend" data-row="0">—</div><p class="n">ShareChat spend not included (no live source)</p></div>
+        <div class="tt-kpi big" id="p-k-spend"><p class="k">Amount spent</p><div class="v dash-skeleton" data-draw="pk_spend" data-source="range_kpi" data-field="spend" data-row="0">—</div><p class="n" data-draw="scNote">—</p></div>
         <div class="tt-kpi" id="p-k-cpi"><p class="k">Blended CPI</p><div class="v dash-skeleton" data-draw="pk_cpi" data-source="range_kpi" data-field="cpi" data-row="0">—</div></div>
         <div class="tt-kpi" id="p-k-d1"><p class="k">D1 retention</p><div class="v dash-skeleton" data-draw="pk_d1" data-source="range_kpi" data-field="d1" data-row="0">—</div></div>
         <div class="tt-kpi" id="p-k-d7"><p class="k">D7 retention</p><div class="v dash-skeleton" data-draw="pk_d7" data-source="range_kpi" data-field="d7" data-row="0">—</div></div>
@@ -331,7 +334,7 @@ window.dash = (function () {
       </div></div>
       <div class="tt-mob m-list" id="range-mob" data-draw="rangeMob" data-source="range_rows"></div>
       <details class="tt-note"><summary>How spend is worked out</summary>
-        <p>Meta and Google: ad spend Adjust receives from each platform. Snapchat: spend from the Snapchat ad account (last 31 days of the range at most). OEM and Affiliate Installs: installs × the partner's CPI; Affiliate Subscribers: purchases × the partner's cost per purchase; Influencer: installs × ₹16.5 (rates in "Partner rates"). ShareChat spend has no live source, so its CPI shows —. CPI = spend ÷ installs, cost per purchase = spend ÷ purchases.</p>
+        <p>Meta and Google: ad spend Adjust receives from each platform. Snapchat: spend from the Snapchat ad account (last 31 days of the range at most). OEM and Affiliate Installs: installs × the partner's CPI; Affiliate Subscribers: purchases × the partner's cost per purchase; Influencer: installs × ₹16.5 (rates in "Partner rates"). ShareChat: daily campaign spend saved by the Daily Ads report each time it runs (so it lags until the next report). CPI = spend ÷ installs, cost per purchase = spend ÷ purchases.</p>
       </details>
     </div>
   </section>
@@ -422,7 +425,7 @@ window.dash = (function () {
         </table>
       </div></div>
       <div class="tt-mob m-list" id="ads-camp-mob" data-draw="adsCampMob" data-source="ads_campaigns"></div>
-      <p class="tt-note">OEM, affiliate and influencer spend is installs (or, for affiliate subscribers, purchases) × the partner's rate. D1 counts installs at least a day old and D7 installs at least 8 days old, so young cohorts don't pull retention down. Meta and Google spend come through Adjust, Snapchat spend from its ad account; ShareChat spend has no live source, so its CPI is left out.</p>
+      <p class="tt-note">OEM, affiliate and influencer spend is installs (or, for affiliate subscribers, purchases) × the partner's rate. D1 counts installs at least a day old and D7 installs at least 8 days old, so young cohorts don't pull retention down. Meta and Google spend come through Adjust, Snapchat spend from its ad account; ShareChat spend comes from the Daily Ads report, so it is only as fresh as the last report run.</p>
     </div>
   </section>
 </div>
@@ -477,7 +480,13 @@ window.dash = (function () {
   const span = (f, t, pre) => { const next = addDays(t, 1); const cap = addDays(f, 31); const o = {}; o[pre + 'from'] = f; o[pre + 'to'] = t; o[pre + 'to_next'] = next; o[pre + 'snap_end'] = cap < next ? cap : next; return o; };
   const uaSet = (f, t) => span(f, t, 'ua_');
   const adSet = (f, t) => span(f, t, 'ad_');
-  window.TT = { ROSTER, uaSet, adSet, todayIST, addDays, classify, CAT_ORDER, PLAT_ORDER, VV, fmtInt, fmtRs, fmtRs1, fmtPct, fmtShortRs, fmtShort, monthName, retCpi, norm };
+  const scInfo = () => {
+    const d = dash.data('sc_spend');
+    if (d.status !== 'ok' || !d.data.length) return null;
+    const last = d.data.reduce((m, r) => (r.day > m ? r.day : m), '');
+    return { rows: d.data, last };
+  };
+  window.TT = { scInfo, ROSTER, uaSet, adSet, todayIST, addDays, classify, CAT_ORDER, PLAT_ORDER, VV, fmtInt, fmtRs, fmtRs1, fmtPct, fmtShortRs, fmtShort, monthName, retCpi, norm };
 })();
 </script>
 
@@ -548,6 +557,16 @@ const snapLoader = (pre) => async ({ answer, args, call }) => {
 dash.loader('snap_ua', { description: 'Snapchat daily spend in rupees (from micro-currency) for the whole picked range, fetched 31 days at a time.', fn: snapLoader('ua_') });
 dash.loader('snap_ads', { description: 'Snapchat daily spend in rupees (from micro-currency) for the whole picked range, fetched 31 days at a time.', fn: snapLoader('ad_') });
 
+dash.loader('sc_spend', {
+  description: 'Reads the Daily Ads report\'s ShareChat campaign file and keeps the one-day rows: spend per day and campaign.',
+  fn: ({ answer }) => {
+    const t = typeof answer === 'string' ? answer : (answer && (answer.content || answer.text)) || JSON.stringify(answer);
+    const a = t.indexOf('['), b = t.lastIndexOf(']');
+    if (a < 0 || b < a) throw new Error('ShareChat file could not be read');
+    const rows = JSON.parse(t.slice(a, b + 1)).filter((r) => r.frm && r.frm === r.to).map((r) => ({ day: r.frm, campaign: r.camp, spend: Number(r.spend) || 0 }));
+    return { columns: ['day', 'campaign', 'spend'], rows };
+  }
+});
 dash.loader('rzp_mail', {
   description: 'Opens each "TukTuki Revenue Report" email and reads its data date and the Razorpay revenue line; keeps the latest email per date.',
   fn: async ({ items, answer, call }) => {
@@ -623,8 +642,8 @@ dash.calc('today_rows', {
 
 dash.calc('range_rows', {
   title: 'Period by category and platform',
-  description: 'Adjust networks for the chosen dates grouped into categories (total or by month). Retention is install-weighted. Spend: Adjust cost for Meta/Google, Snapchat ad account, partner rates for OEM, affiliates and influencers.',
-  inputs: ['ua_range', 'snap_ua', 'partner_rates'],
+  description: 'Adjust networks for the chosen dates grouped into categories (total or by month). Retention is install-weighted. Spend: Adjust cost for Meta/Google, Snapchat ad account, ShareChat from the Daily Ads report, partner rates for OEM, affiliates and influencers.',
+  inputs: ['ua_range', 'snap_ua', 'partner_rates', 'sc_spend'],
   fn: (networks, snapDays, rates) => {
     const byMonth = (dash.params().ua_view || 'total') === 'month';
     const M = ['installs', 'purchases', 'amount', ...TT.VV];
@@ -643,11 +662,14 @@ dash.calc('range_rows', {
     const monthsSeen = [...new Set(Object.values(groups).map((g) => g.month))];
     if (!monthsSeen.length) monthsSeen.push(byMonth ? String(dash.params().ua_to || '').slice(0, 7) : 'All');
     for (const m of monthsSeen) for (const [cat, list] of Object.entries(TT.ROSTER)) for (const p of list) { const k = m + '|' + cat + '|' + p; if (!groups[k]) groups[k] = { month: m, category: cat, platform: p, installs: 0, purchases: 0, amount: 0, cost: 0, d1w: 0, d7w: 0, ...Object.fromEntries(TT.VV.map((x) => [x, 0])) }; }
+    const sc = TT.scInfo();
+    const scByMonth = {};
+    if (sc) { const p = dash.params(); for (const r of sc.rows) if (r.day >= p.ua_from && r.day <= p.ua_to) { const m = byMonth ? r.day.slice(0, 7) : 'All'; scByMonth[m] = (scByMonth[m] || 0) + (Number(r.spend) || 0); } }
     const snapByMonth = {};
     for (const s of snapDays) { const m = byMonth ? s.day.slice(0, 7) : 'All'; snapByMonth[m] = (snapByMonth[m] || 0) + (Number(s.spend) || 0); }
     for (const g of Object.values(groups)) {
       if (g.category === 'Performance') {
-        g.spend = g.platform === 'ShareChat' ? null : g.platform === 'Snapchat' ? (dash.data('snap_ua').status === 'ok' ? (snapByMonth[g.month] || 0) : null) : g.cost;
+        g.spend = g.platform === 'ShareChat' ? (sc ? (scByMonth[g.month] || 0) : null) : g.platform === 'Snapchat' ? (dash.data('snap_ua').status === 'ok' ? (snapByMonth[g.month] || 0) : null) : g.cost;
       } else if (['OEM', 'Affiliate Installs', 'Affiliate Subscribers', 'Influencer'].includes(g.category)) {
         const rt = rateOf(g.platform);
         g.spend = rt ? (rt.basis === 'per purchase' ? g.purchases * rt.rate : g.installs * rt.rate) : 0;
@@ -704,20 +726,24 @@ window.TT_rateRow = (rates, platform) => rates.find((r) => TT.norm(platform).inc
 dash.calc('ads_all', {
   title: 'Paid rows (campaign × day), all paid channels',
   description: 'Adjust campaign rows for every paid channel (performance, OEM, affiliates, influencers). Spend: Meta and Google from Adjust, Snapchat from its ad account, OEM / affiliate / influencer = installs (or purchases for affiliate subscribers) × the partner rate.',
-  inputs: ['ads_daily', 'snap_ads', 'partner_rates'],
+  inputs: ['ads_daily', 'snap_ads', 'partner_rates', 'sc_spend'],
   fn: (rows, snapDays, rates) => {
     const today = TT.todayIST();
     const snapOk = dash.data('snap_ads').status === 'ok';
+    const sc = TT.scInfo(); const scMap = {};
+    if (sc) { const p = dash.params(); for (const x of sc.rows) if (x.day >= p.ad_from && x.day <= p.ad_to) { const k = x.day + '|' + x.campaign; scMap[k] = (scMap[k] || 0) + (Number(x.spend) || 0); } }
     const out = [];
     for (const r of rows) {
       const c = TT.classify(r.network);
       if (!TT_PAID.includes(c.category)) continue;
       const inst = Number(r.installs) || 0, pur = Number(r.purchases) || 0;
       let spend;
-      if (c.category === 'Performance') spend = c.platform === 'ShareChat' ? null : c.platform === 'Snapchat' ? (snapOk ? 0 : null) : (Number(r.cost) || 0);
+      if (c.category === 'Performance' && c.platform === 'ShareChat') { const k = r.day + '|' + (r.campaign || ''); spend = !sc ? null : k in scMap ? scMap[k] : (r.day <= sc.last ? 0 : null); delete scMap[k]; }
+      else if (c.category === 'Performance') spend = c.platform === 'ShareChat' ? null : c.platform === 'Snapchat' ? (snapOk ? 0 : null) : (Number(r.cost) || 0);
       else { const rt = TT_rateRow(rates, c.platform); spend = rt ? (rt.basis === 'per purchase' ? pur * rt.rate : inst * rt.rate) : 0; }
       out.push({ day: r.day, category: c.category, platform: c.platform, campaign: r.campaign || '(none)', installs: inst, spend, purchases: pur, amount: Number(r.amount) || 0, d1: Number(r.d1) || 0, d7: Number(r.d7) || 0, v1: Number(r.v1) || 0, v3: Number(r.v3) || 0, v5: Number(r.v5) || 0, v7: Number(r.v7) || 0, v10: Number(r.v10) || 0, d1ok: r.day < today, d7ok: r.day <= TT.addDays(today, -8) });
     }
+    for (const [k, v] of Object.entries(scMap)) { if (!v) continue; const [day, campaign] = [k.slice(0, 10), k.slice(11)]; out.push({ day, category: 'Performance', platform: 'ShareChat', campaign, installs: 0, spend: v, purchases: 0, amount: 0, d1: 0, d7: 0, v1: 0, v3: 0, v5: 0, v7: 0, v10: 0, d1ok: false, d7ok: false }); }
     if (snapOk) for (const s of snapDays) out.push({ day: s.day, category: 'Performance', platform: 'Snapchat', campaign: 'Snapchat spend (account)', installs: 0, spend: Number(s.spend) || 0, purchases: 0, amount: 0, d1: 0, d7: 0, v1: 0, v3: 0, v5: 0, v7: 0, v10: 0, d1ok: false, d7ok: false });
     return out;
   }
@@ -784,7 +810,7 @@ dash.calc('ads_platform', {
       const names = [...new Set(cl.map((r) => r.platform).concat((TT.ROSTER[c] || []).filter((p) => !off.has(p))))];
       if (!names.length) continue;
       out.push(Object.assign({ key: c, level: 'cat', category: c, platform: 'All' }, TT_rollup(cl, ratio)));
-      const nos = (p) => p === 'ShareChat' || (p === 'Snapchat' && dash.data('snap_ads').status !== 'ok');
+      const nos = (p) => (p === 'ShareChat' && !TT.scInfo()) || (p === 'Snapchat' && dash.data('snap_ads').status !== 'ok');
       const ps = names.map((p) => Object.assign({ key: c + '|' + p, level: 'plat', parent: c, category: c, platform: p }, TT_rollup(cl.filter((r) => r.platform === p), ratio))).map((o) => { if (nos(o.platform) && !o.spend) { o.spend = null; o.cpi = null; o.cpp = null; o.ret_cpi = null; o.cfvv = null; o.roas = null; } return o; });
       ps.sort((a, b) => (b.spend || 0) - (a.spend || 0) || b.installs - a.installs).forEach((p) => out.push(p));
     }
@@ -1139,6 +1165,7 @@ dash.calc('ads_campaigns', {
     rows: (rows) => [...rows].reverse(), head: adHead, grid: adGrid.slice(0, 6),
     itemName: (r) => r.period.length === 7 ? TT.monthName(r.period) : new Date(r.period + 'T00:00:00Z').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
   }));
+  dash.draw('scNote', (el) => { const sc = TT.scInfo(); el.textContent = sc ? 'ShareChat spend up to ' + new Date(sc.last + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'UTC' }) + ' (Daily Ads report)' : 'ShareChat spend not loaded'; });
   dash.draw('platSummary', (el) => {
     const d = dash.data('ads_platform_list'); const off = Array.isArray(dash.params().ad_off) ? dash.params().ad_off.length : 0;
     el.textContent = d.status !== 'ok' ? '—' : off ? `${d.data.length - off} of ${d.data.length} on` : `all ${d.data.length} on`;
