@@ -1,10 +1,10 @@
-Run 2026-12-17 13:36 IST  (push)
+Run 2026-12-17 13:47 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,871,700 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 683,884 bytes
-Tuktuki Business Performance Tracker.xlsx: 42,676 bytes
+Tuktuki Business Performance Tracker.xlsx: 42,720 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,631 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -26,7 +26,7 @@ Instagram data saved on 2026-12-17 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == rzp
-Mail sign-in not ready (run 'Connect OneDrive' once to add Mail.Read): b'{"error":"invalid_grant","error_description":"AADSTS65001: The user or administrator has not consented to use the application with ID \'90ea05bc-7d0a-42c0-a921-041294dd144a\' named \'Tuktuki Tracker Sync\'. Send an interactive authorization request for this user and resource. Trace ID: cc572cba-d6de-4e6'
+Mail sign-in not ready (run 'Connect OneDrive' once to add Mail.Read): b'{"error":"invalid_grant","error_description":"AADSTS65001: The user or administrator has not consented to use the application with ID \'90ea05bc-7d0a-42c0-a921-041294dd144a\' named \'Tuktuki Tracker Sync\'. Send an interactive authorization request for this user and resource. Trace ID: 624abd08-dc90-46a'
 
 == adjust
 behaviour/daily.csv: 437 rows, 2025-10-06 to 2026-12-16
@@ -61,7 +61,7 @@ ig_05 YT What Works 223 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
 biz_00 Business Performance 341 rows 12 tables 0 charts
 biz_02 Syndication people 27 rows 1 tables 0 charts
-biz_03 Brand Deals Personal 7 rows 1 tables 0 charts
+biz_03 Brand Deals Personal 8 rows 1 tables 0 charts
 biz_04 Brand Partnerships 6 rows 2 tables 0 charts
 infl_00 Dashboard 76 rows 3 tables 0 charts
 infl_01 Reachout Counts 20 rows 1 tables 0 charts

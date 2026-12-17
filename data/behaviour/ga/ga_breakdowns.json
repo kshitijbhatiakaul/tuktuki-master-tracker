@@ -9032,11 +9032,11 @@
 "dimension": "City",
 "name": "Bhopal",
 "month": "2026-12",
-"active_users": 1785,
+"active_users": 1786,
 "new_users": 913,
-"engaged_sessions": 2366,
-"engagement_rate": 0.6598,
-"avg_engagement_sec": 1093,
+"engaged_sessions": 2367,
+"engagement_rate": 0.6601,
+"avg_engagement_sec": 1092,
 "revenue_usd": 2.35
 },
 {
@@ -9549,7 +9549,7 @@
 "dimension": "Language",
 "name": "Hindi",
 "month": "2026-12",
-"active_users": 6004,
+"active_users": 6005,
 "new_users": 3679,
 "engaged_sessions": 7674,
 "engagement_rate": 0.6245,
@@ -9574,7 +9574,7 @@
 "active_users": 376,
 "new_users": 219,
 "engaged_sessions": 477,
-"engagement_rate": 0.6008,
+"engagement_rate": 0.6,
 "avg_engagement_sec": 860,
 "revenue_usd": 0.0
 },
