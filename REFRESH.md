@@ -60,3 +60,4 @@ Public page: https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/ua-ads/ 
   2. Add repository secrets `SNAP_CLIENT_ID` and `SNAP_CLIENT_SECRET` (Settings → Secrets and variables → Actions).
   3. Open the snap-connect page, paste the Client ID, sign in and approve; copy the code it shows.
   4. Actions → **Connect Snapchat** → Run workflow → paste the code. It saves `SNAP_REFRESH_TOKEN`; each run keeps it fresh with `GH_PAT`.
+- **Snapchat spend (current setup)**: a Claude scheduled task "Snapchat spend → UA & Ads page" reads the Snapchat ad account through the Snapchat connector every 3 hours (~6:47 AM – 9:47 PM IST, no Mac) and pushes `data/uaads/snap.csv`; the push reruns the 15-minute Action. The `SNAP_*` secrets route above stays available if a Snapchat API key is added later.
