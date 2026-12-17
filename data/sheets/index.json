@@ -202,6 +202,14 @@
  {
   "id": "biz_03",
   "book": "biz",
+  "title": "Brand Deals Personal",
+  "rows": 7,
+  "tables": 1,
+  "charts": 0
+ },
+ {
+  "id": "biz_04",
+  "book": "biz",
   "title": "Brand Partnerships",
   "rows": 6,
   "tables": 2,
