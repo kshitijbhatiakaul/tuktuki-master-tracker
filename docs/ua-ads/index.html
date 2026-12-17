@@ -181,8 +181,57 @@ window.dash = (function () {
 .tt-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:var(--cds-gap-lg)}
 .tt-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:10px 0 0}
 .tt-err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
-@media (max-width:560px){.tt-kpi.big{grid-column:span 1}}
-@media print{.tt-tabs,.tt-controls{display:none}.tt-sec[hidden]{display:flex!important;break-before:page}}
+
+.tt [hidden]{display:none!important}
+.tt-select{font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:var(--color-bg);border:1px solid var(--color-border-line);border-radius:999px;padding:6px 30px 6px 12px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px;background-repeat:no-repeat;cursor:pointer}
+.tt-custom{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tt-platbox{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:8px 12px;margin-bottom:var(--cds-gap-md);background:var(--color-bg)}
+.tt-platbox>summary{cursor:pointer;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);list-style-position:inside}
+.tt-platbox[open]>summary{margin-bottom:8px}
+.tt-platrow .tt-chip.zero{opacity:.6}
+.tt-mob{display:none}
+.m-list{display:flex;flex-direction:column;gap:8px}
+.m-cat{border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-bg);overflow:hidden}
+.m-cat>summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.m-cat>summary::-webkit-details-marker{display:none}
+.m-cat>summary .m-name{display:flex;justify-content:space-between;align-items:center;font-weight:var(--cds-font-weight-medium)}
+.m-cat>summary .m-name::after{content:"";width:7px;height:7px;border-right:2px solid var(--color-fg-muted);border-bottom:2px solid var(--color-fg-muted);transform:rotate(45deg);margin-right:4px;transition:transform .15s}
+.m-cat[open]>summary .m-name::after{transform:rotate(225deg)}
+.m-head{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.m-head b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.m-item{border-top:1px solid var(--color-border-line);padding:10px 14px}
+.m-item .m-iname{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);margin-bottom:6px;display:flex;justify-content:space-between;gap:8px}
+.m-item .m-iname span{color:var(--color-fg-muted);font-weight:400}
+.m-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 10px;font-variant-numeric:tabular-nums}
+.m-grid div{display:flex;flex-direction:column}
+.m-grid small{font-size:11px;color:var(--color-fg-muted)}
+.m-grid strong{font-size:13px;font-weight:var(--cds-font-weight-medium)}
+.m-total{border:1px solid var(--color-fg);border-radius:var(--cds-radius);padding:12px 14px}
+.m-total .m-iname{font-weight:var(--cds-font-weight-medium);margin-bottom:8px}
+.m-empty{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+@media (max-width:700px){
+  .tt-desk{display:none!important}
+  .tt-mob{display:block}
+  .tt-hero{position:sticky;top:0;z-index:4;background:var(--color-bg);margin:0 0 var(--cds-gap-md);padding:8px 0;gap:8px}
+  .tt-hero .tt-eyebrow,.tt-hero .tt-lede{display:none}
+  .tt-title{font-size:22px}
+  .tt-tabs{display:flex;width:100%}
+  .tt-tab{flex:1;padding:10px 8px}
+  .tt-card{padding:14px;border-radius:var(--cds-radius)}
+  .tt-card-head{flex-direction:column;align-items:stretch}
+  .tt-controls{gap:8px}
+  .tt-controls .tt-select{flex:1 1 auto}
+  .tt-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tt-kpi{min-height:0;padding:10px 12px}
+  .tt-kpi .v{font-size:20px}
+  .tt-kpi.big{grid-column:span 2}
+  .tt-kpi.big .v{font-size:26px}
+  .tt-kpi .n{font-size:11px}
+  .tt-grid2{gap:var(--cds-gap-md)}
+  .tt-chart{min-height:0}
+}
+@media (min-width:701px){.tt-custom[hidden]{display:inline-flex!important}}
+@media print{.tt-tabs,.tt-controls,.tt-platbox{display:none}.tt-sec[hidden]{display:flex!important;break-before:page}}
 </style>
 
 <div class="tt">
@@ -216,7 +265,7 @@ window.dash = (function () {
         <div class="tt-kpi" id="t-k-v1"><p class="k">1st video views</p><div class="v dash-skeleton" data-draw="tk_v1" data-source="today_rows" data-field="v1" data-where="key=TOTAL">—</div></div>
         <div class="tt-kpi" id="t-k-v10"><p class="k">10th video views</p><div class="v dash-skeleton" data-draw="tk_v10" data-source="today_rows" data-field="v10" data-where="key=TOTAL">—</div></div>
       </div>
-      <div class="tt-tablebar"><button class="tt-link" data-expand="today-table" data-open="1">Expand all</button><button class="tt-link" data-expand="today-table" data-open="0">Collapse all</button></div>
+      <div class="tt-desk"><div class="tt-tablebar"><button class="tt-link" data-expand="today-table" data-open="1">Expand all</button><button class="tt-link" data-expand="today-table" data-open="0">Collapse all</button></div>
       <div class="tt-tablewrap">
         <table class="tt-table" id="today-table" data-source="today_rows" data-row-key="key">
           <thead><tr>
@@ -226,7 +275,8 @@ window.dash = (function () {
           </tr></thead>
           <tbody data-draw="todayTable"></tbody>
         </table>
-      </div>
+      </div></div>
+      <div class="tt-mob m-list" id="today-mob" data-draw="todayMob" data-source="today_rows"></div>
       <p class="tt-note">Video views are Adjust events: 2nd and 9th views aren't tracked; 4th, 6th and 8th show once the app sends them.</p>
     </div>
 
@@ -237,13 +287,11 @@ window.dash = (function () {
           <p class="tt-sub"><span data-draw="uaRangeLabel">—</span></p>
         </div>
         <div class="tt-controls" id="ua-controls">
-          <button class="tt-chip" data-ua-preset="mtd" aria-pressed="true">This month</button>
-          <button class="tt-chip" data-ua-preset="lm" aria-pressed="false">Last month</button>
-          <button class="tt-chip" data-ua-preset="7" aria-pressed="false">Last 7 days</button>
-          <button class="tt-chip" data-ua-preset="30" aria-pressed="false">Last 30 days</button>
-          <button class="tt-chip" data-ua-preset="90" aria-pressed="false">Last 90 days</button>
-          <label class="tt-date">From <input type="date" id="ua-from" min="2025-01-01" max="2030-12-31"></label>
-          <label class="tt-date">To <input type="date" id="ua-to" min="2025-01-01" max="2030-12-31"></label>
+          <select class="tt-select" id="ua-pick" aria-label="Period">
+            <option value="mtd">This month</option><option value="lm">Last month</option><option value="today">Today</option><option value="y">Yesterday</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="custom">Custom dates…</option>
+          </select>
+          <span class="tt-custom" id="ua-custom" hidden><label class="tt-date">From <input type="date" id="ua-from" min="2025-01-01" max="2030-12-31"></label>
+          <label class="tt-date">To <input type="date" id="ua-to" min="2025-01-01" max="2030-12-31"></label></span>
           <span class="tt-divider"></span>
           <span class="tt-seg" role="group" aria-label="View"><button data-ua-view="total" aria-pressed="true">Total</button><button data-ua-view="month" aria-pressed="false">Month-wise</button></span>
         </div>
@@ -270,7 +318,7 @@ window.dash = (function () {
         </div>
       </div>
 
-      <div class="tt-tablebar"><button class="tt-link" data-expand="range-table" data-open="1">Expand all</button><button class="tt-link" data-expand="range-table" data-open="0">Collapse all</button></div>
+      <div class="tt-desk"><div class="tt-tablebar"><button class="tt-link" data-expand="range-table" data-open="1">Expand all</button><button class="tt-link" data-expand="range-table" data-open="0">Collapse all</button></div>
       <div class="tt-tablewrap">
         <table class="tt-table" id="range-table" data-source="range_rows" data-row-key="key">
           <thead><tr>
@@ -280,7 +328,8 @@ window.dash = (function () {
           </tr></thead>
           <tbody data-draw="rangeTable"></tbody>
         </table>
-      </div>
+      </div></div>
+      <div class="tt-mob m-list" id="range-mob" data-draw="rangeMob" data-source="range_rows"></div>
       <details class="tt-note"><summary>How spend is worked out</summary>
         <p>Meta and Google: ad spend Adjust receives from each platform. Snapchat: spend from the Snapchat ad account (last 31 days of the range at most). OEM and Affiliate Installs: installs × the partner's CPI; Affiliate Subscribers: purchases × the partner's cost per purchase; Influencer: installs × ₹16.5 (rates in "Partner rates"). ShareChat spend has no live source, so its CPI shows —. CPI = spend ÷ installs, cost per purchase = spend ÷ purchases.</p>
       </details>
@@ -296,24 +345,22 @@ window.dash = (function () {
           <p class="tt-sub"><span data-draw="adRangeLabel">—</span></p>
         </div>
         <div class="tt-controls" id="ad-controls">
-          <button class="tt-chip" data-ad-preset="today" aria-pressed="false">Today</button>
-          <button class="tt-chip" data-ad-preset="y" aria-pressed="false">Yesterday</button>
-          <button class="tt-chip" data-ad-preset="7" aria-pressed="true">Last 7 days</button>
-          <button class="tt-chip" data-ad-preset="mtd" aria-pressed="false">This month</button>
-          <button class="tt-chip" data-ad-preset="lm" aria-pressed="false">Last month</button>
-          <button class="tt-chip" data-ad-preset="90" aria-pressed="false">Last 90 days</button>
-          <label class="tt-date">From <input type="date" id="ad-from" min="2025-01-01" max="2030-12-31"></label>
-          <label class="tt-date">To <input type="date" id="ad-to" min="2025-01-01" max="2030-12-31"></label>
+          <select class="tt-select" id="ad-pick" aria-label="Period">
+            <option value="today">Today</option><option value="y">Yesterday</option><option value="7">Last 7 days</option><option value="mtd">This month</option><option value="lm">Last month</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="custom">Custom dates…</option>
+          </select>
+          <span class="tt-custom" id="ad-custom" hidden><label class="tt-date">From <input type="date" id="ad-from" min="2025-01-01" max="2030-12-31"></label>
+          <label class="tt-date">To <input type="date" id="ad-to" min="2025-01-01" max="2030-12-31"></label></span>
+          <span class="tt-seg" role="group" aria-label="Group by"><button data-ad-group="day" aria-pressed="true">Day-wise</button><button data-ad-group="month" aria-pressed="false">Month-wise</button></span>
         </div>
       </div>
-      <div class="tt-controls" style="margin-bottom:var(--cds-gap-sm)">
-        <span class="tt-sub" style="margin:0">Platforms</span>
-        <button class="tt-chip" id="plat-all">All platforms</button>
-        <button class="tt-chip" id="plat-paid">Performance only</button>
-        <span class="tt-divider"></span>
-        <span class="tt-seg" role="group" aria-label="Group by"><button data-ad-group="day" aria-pressed="true">Day-wise</button><button data-ad-group="month" aria-pressed="false">Month-wise</button></span>
-      </div>
-      <div class="tt-platgroups" id="plat-chips" data-draw="platChips" data-source="ads_platform_list" style="margin-bottom:var(--cds-gap-md)"></div>
+      <details class="tt-platbox" id="plat-box">
+        <summary>Platforms: <b data-draw="platSummary">—</b> · tap to choose</summary>
+        <div class="tt-controls" style="margin-bottom:8px">
+          <button class="tt-chip" id="plat-all">All platforms</button>
+          <button class="tt-chip" id="plat-paid">Performance only</button>
+        </div>
+        <div class="tt-platgroups" id="plat-chips" data-draw="platChips" data-source="ads_platform_list"></div>
+      </details>
 
       <div class="tt-kpis">
         <div class="tt-kpi big" style="--tt-k:var(--color-fg)" id="a-k-spend"><p class="k">Amount spent</p><div class="v dash-skeleton" data-draw="ak_spend" data-source="ads_kpi" data-field="spend" data-row="0">—</div></div>
@@ -342,7 +389,7 @@ window.dash = (function () {
       </div>
 
       <h2 style="font-size:var(--cds-font-size-body);margin:var(--cds-gap-lg) 0 0" id="ads-plat-head">By category and platform</h2>
-      <div class="tt-tablebar"><button class="tt-link" data-expand="ads-plat-table" data-open="1">Expand all</button><button class="tt-link" data-expand="ads-plat-table" data-open="0">Collapse all</button></div>
+      <div class="tt-desk"><div class="tt-tablebar"><button class="tt-link" data-expand="ads-plat-table" data-open="1">Expand all</button><button class="tt-link" data-expand="ads-plat-table" data-open="0">Collapse all</button></div>
       <div class="tt-tablewrap">
         <table class="tt-table" id="ads-plat-table" data-source="ads_platform" data-row-key="key">
           <thead><tr>
@@ -350,20 +397,22 @@ window.dash = (function () {
           </tr></thead>
           <tbody data-draw="adsPlatTable"></tbody>
         </table>
-      </div>
+      </div></div>
+      <div class="tt-mob m-list" id="ads-plat-mob" data-draw="adsPlatMob" data-source="ads_platform"></div>
 
       <h2 style="font-size:var(--cds-font-size-body);margin:var(--cds-gap-lg) 0 8px" id="ads-period-head">By <span data-draw="adGroupWord">—</span></h2>
-      <div class="tt-tablewrap" style="max-height:420px">
+      <div class="tt-desk"><div class="tt-tablewrap" style="max-height:420px">
         <table class="tt-table" id="ads-period-table" data-source="ads_series" data-row-key="period">
           <thead><tr>
             <th class="l" data-field="period">Period</th><th data-field="spend">Spend</th><th data-field="installs">Installs</th><th data-field="cpi">CPI</th><th data-field="ret_cpi">Ret CPI</th><th data-field="d1">D1</th><th data-field="d7">D7</th><th data-field="purchases">Purchases</th><th data-field="amount">Purchase ₹</th><th data-field="cpp">Cost / purchase</th><th data-field="v1">1st VV</th>
           </tr></thead>
           <tbody data-draw="adsPeriodTable"></tbody>
         </table>
-      </div>
+      </div></div>
+      <div class="tt-mob m-list" id="ads-period-mob" data-draw="adsPeriodMob" data-source="ads_series"></div>
 
       <h2 style="font-size:var(--cds-font-size-body);margin:var(--cds-gap-lg) 0 0" id="ads-camp-head">Campaigns</h2>
-      <div class="tt-tablebar"><button class="tt-link" data-expand="ads-camp-table" data-open="1">Expand all</button><button class="tt-link" data-expand="ads-camp-table" data-open="0">Collapse all</button></div>
+      <div class="tt-desk"><div class="tt-tablebar"><button class="tt-link" data-expand="ads-camp-table" data-open="1">Expand all</button><button class="tt-link" data-expand="ads-camp-table" data-open="0">Collapse all</button></div>
       <div class="tt-tablewrap" style="max-height:640px">
         <table class="tt-table" id="ads-camp-table" data-source="ads_campaigns" data-row-key="key">
           <thead><tr>
@@ -371,7 +420,8 @@ window.dash = (function () {
           </tr></thead>
           <tbody data-draw="adsCampTable"></tbody>
         </table>
-      </div>
+      </div></div>
+      <div class="tt-mob m-list" id="ads-camp-mob" data-draw="adsCampMob" data-source="ads_campaigns"></div>
       <p class="tt-note">OEM, affiliate and influencer spend is installs (or, for affiliate subscribers, purchases) × the partner's rate. D1 counts installs at least a day old and D7 installs at least 8 days old, so young cohorts don't pull retention down. Meta and Google spend come through Adjust, Snapchat spend from its ad account; ShareChat spend has no live source, so its CPI is left out.</p>
     </div>
   </section>
@@ -407,6 +457,12 @@ window.dash = (function () {
     if (n.includes('untrusted')) return { category: 'Other', platform: network };
     return { category: 'Social Media Organic', platform: network };
   }
+  const ROSTER = {
+    'Performance': ['Meta', 'Google', 'ShareChat', 'Snapchat', 'Appnext'],
+    'OEM': ['Xiaomi', 'Vivo', 'Oppo', 'Transsion', 'Samsung'],
+    'Affiliate Installs': ['Agami Media', 'Efra', 'Click2Commission', 'Popbrain', 'Avow', 'Mintegral', 'Liftoff', 'TrafficStars'],
+    'Affiliate Subscribers': ['AdVishwa', 'Admobs', 'Media Infinity', 'Adsflicker', 'Performance Launchpad', 'App Monetize', 'Afflix Traffic']
+  };
   const CAT_ORDER = ['Performance', 'OEM', 'Affiliate Installs', 'Affiliate Subscribers', 'Influencer', 'Social Media Organic', 'Organic', 'Other'];
   const PLAT_ORDER = ['Meta', 'Google', 'ShareChat', 'Snapchat', 'Appnext'];
   const VV = ['v1', 'v3', 'v4', 'v5', 'v6', 'v7', 'v8', 'v10'];
@@ -421,7 +477,7 @@ window.dash = (function () {
   const span = (f, t, pre) => { const next = addDays(t, 1); const cap = addDays(f, 31); const o = {}; o[pre + 'from'] = f; o[pre + 'to'] = t; o[pre + 'to_next'] = next; o[pre + 'snap_end'] = cap < next ? cap : next; return o; };
   const uaSet = (f, t) => span(f, t, 'ua_');
   const adSet = (f, t) => span(f, t, 'ad_');
-  window.TT = { uaSet, adSet, todayIST, addDays, classify, CAT_ORDER, PLAT_ORDER, VV, fmtInt, fmtRs, fmtRs1, fmtPct, fmtShortRs, fmtShort, monthName, retCpi, norm };
+  window.TT = { ROSTER, uaSet, adSet, todayIST, addDays, classify, CAT_ORDER, PLAT_ORDER, VV, fmtInt, fmtRs, fmtRs1, fmtPct, fmtShortRs, fmtShort, monthName, retCpi, norm };
 })();
 </script>
 
@@ -547,9 +603,11 @@ dash.calc('today_rows', {
       const p = plats[key] || (plats[key] = { category: c.category, platform: c.platform, ...blank() });
       for (const k of M) p[k] += Number(r[k]) || 0;
     }
+    for (const [cat, list] of Object.entries(TT.ROSTER)) for (const p of list) if (!plats[cat + '|' + p]) plats[cat + '|' + p] = { category: cat, platform: p, ...blank() };
+    const listed = (p) => (TT.ROSTER[p.category] || []).includes(p.platform);
     const out = []; const tot = { key: 'TOTAL', level: 'total', category: 'Total', platform: '', ...blank() };
     for (const cat of TT.CAT_ORDER) {
-      const ps = Object.values(plats).filter((p) => p.category === cat && (p.installs > 0 || p.purchases > 0));
+      const ps = Object.values(plats).filter((p) => p.category === cat && (p.installs > 0 || p.purchases > 0 || listed(p)));
       if (!ps.length) continue;
       const cr = { key: cat, level: 'cat', category: cat, platform: 'All', ...blank() };
       for (const p of ps) for (const k of M) cr[k] += p[k];
@@ -582,6 +640,9 @@ dash.calc('range_rows', {
       g.d1w += (Number(r.d1) || 0) * (Number(r.installs) || 0);
       g.d7w += (Number(r.d7) || 0) * (Number(r.installs) || 0);
     }
+    const monthsSeen = [...new Set(Object.values(groups).map((g) => g.month))];
+    if (!monthsSeen.length) monthsSeen.push(byMonth ? String(dash.params().ua_to || '').slice(0, 7) : 'All');
+    for (const m of monthsSeen) for (const [cat, list] of Object.entries(TT.ROSTER)) for (const p of list) { const k = m + '|' + cat + '|' + p; if (!groups[k]) groups[k] = { month: m, category: cat, platform: p, installs: 0, purchases: 0, amount: 0, cost: 0, d1w: 0, d7w: 0, ...Object.fromEntries(TT.VV.map((x) => [x, 0])) }; }
     const snapByMonth = {};
     for (const s of snapDays) { const m = byMonth ? s.day.slice(0, 7) : 'All'; snapByMonth[m] = (snapByMonth[m] || 0) + (Number(s.spend) || 0); }
     for (const g of Object.values(groups)) {
@@ -600,7 +661,7 @@ dash.calc('range_rows', {
     for (const m of months) {
       const tot = Object.assign({ key: m + '|TOTAL', level: 'total', month: m, category: 'Total', platform: '' }, zero());
       for (const cat of TT.CAT_ORDER) {
-        const ps = Object.values(groups).filter((g) => g.month === m && g.category === cat && (g.installs > 0 || g.purchases > 0 || g.spend > 0));
+        const ps = Object.values(groups).filter((g) => g.month === m && g.category === cat && (g.installs > 0 || g.purchases > 0 || g.spend > 0 || (TT.ROSTER[cat] || []).includes(g.platform)));
         if (!ps.length) continue;
         const cr = agg(Object.assign({ key: m + '|' + cat, level: 'cat', month: m, category: cat, platform: 'All' }, zero()), ps);
         agg(tot, [cr]);
@@ -663,11 +724,12 @@ dash.calc('ads_all', {
 });
 dash.calc('ads_platform_list', {
   title: 'Paid platforms in these dates',
-  description: 'Each paid category and the platforms that had installs, purchases or spend in the picked dates, for the platform picker.',
+  description: 'Every paid partner (delivering or not) plus any other platform with installs, purchases or spend in the picked dates, for the platform picker.',
   inputs: ['ads_all'],
   fn: (rows) => {
     const seen = {};
     for (const r of rows) if (r.installs || r.purchases || r.spend) (seen[r.category] = seen[r.category] || new Set()).add(r.platform);
+    for (const [c, list] of Object.entries(TT.ROSTER)) for (const p of list) (seen[c] = seen[c] || new Set()).add(p);
     const out = [];
     for (const c of TT_PAID) if (seen[c]) [...seen[c]].sort((a, b) => (c === 'Performance' ? (TT.PLAT_ORDER.indexOf(a) + 99) % 99 - (TT.PLAT_ORDER.indexOf(b) + 99) % 99 : a.localeCompare(b))).forEach((p) => out.push({ category: c, platform: p }));
     return out;
@@ -693,7 +755,7 @@ window.TT_rollup = (list, ratio) => {
     if (x.d7ok) { r.i7 += x.installs; r.d7w += x.d7 * x.installs; }
   }
   const paidInst = r.installs - r.nospend;
-  const o = { spend: r.anySpend ? r.spend : null, installs: r.installs, purchases: r.purchases, amount: r.amount, v1: r.v1, v3: r.v3, v5: r.v5, v7: r.v7, v10: r.v10 };
+  const o = { spend: r.anySpend || !list.length ? r.spend : null, installs: r.installs, purchases: r.purchases, amount: r.amount, v1: r.v1, v3: r.v3, v5: r.v5, v7: r.v7, v10: r.v10 };
   o.d1 = r.i1 ? r.d1w / r.i1 : null; o.d7 = r.i7 ? r.d7w / r.i7 : null;
   o.cpi = paidInst > 0 && r.spend ? r.spend / paidInst : null;
   o.ret_cpi = TT.retCpi(o.cpi, o.d1, o.d7);
@@ -716,10 +778,14 @@ dash.calc('ads_platform', {
   fn: (rows, ratioRows) => {
     const ratio = ratioRows[0] ? ratioRows[0].ratio : null;
     const out = [];
+    const off = new Set(Array.isArray(dash.params().ad_off) ? dash.params().ad_off : []);
     for (const c of TT_PAID) {
-      const cl = rows.filter((r) => r.category === c); if (!cl.length) continue;
+      const cl = rows.filter((r) => r.category === c);
+      const names = [...new Set(cl.map((r) => r.platform).concat((TT.ROSTER[c] || []).filter((p) => !off.has(p))))];
+      if (!names.length) continue;
       out.push(Object.assign({ key: c, level: 'cat', category: c, platform: 'All' }, TT_rollup(cl, ratio)));
-      const ps = [...new Set(cl.map((r) => r.platform))].map((p) => Object.assign({ key: c + '|' + p, level: 'plat', parent: c, category: c, platform: p }, TT_rollup(cl.filter((r) => r.platform === p), ratio)));
+      const nos = (p) => p === 'ShareChat' || (p === 'Snapchat' && dash.data('snap_ads').status !== 'ok');
+      const ps = names.map((p) => Object.assign({ key: c + '|' + p, level: 'plat', parent: c, category: c, platform: p }, TT_rollup(cl.filter((r) => r.platform === p), ratio))).map((o) => { if (nos(o.platform) && !o.spend) { o.spend = null; o.cpi = null; o.cpp = null; o.ret_cpi = null; o.cfvv = null; o.roas = null; } return o; });
       ps.sort((a, b) => (b.spend || 0) - (a.spend || 0) || b.installs - a.installs).forEach((p) => out.push(p));
     }
     return out;
@@ -778,16 +844,22 @@ dash.calc('ads_campaigns', {
     if (p === 'lm') { const f = TT.addDays(t.slice(0, 8) + '01', -1); return [f.slice(0, 8) + '01', f]; }
     const n = Number(p); return [TT.addDays(t, -(n - 1)), t];
   };
-  for (const b of document.querySelectorAll('[data-ua-preset]')) b.addEventListener('click', () => {
-    const [f, t] = presetRange(b.dataset.uaPreset);
-    dash.setParams(TT.uaSet(f, t)); dash.refresh('snap_ua');
-    for (const x of document.querySelectorAll('[data-ua-preset]')) x.setAttribute('aria-pressed', String(x === b));
-  });
-  for (const b of document.querySelectorAll('[data-ad-preset]')) b.addEventListener('click', () => {
-    const [f, t] = presetRange(b.dataset.adPreset);
-    dash.setParams(TT.adSet(f, t)); dash.refresh('snap_ads');
-    for (const x of document.querySelectorAll('[data-ad-preset]')) x.setAttribute('aria-pressed', String(x === b));
-  });
+  window.TT_presetRange = presetRange;
+  window.TT_custom = window.TT_custom || { ua_: false, ad_: false };
+  const periodSel = (id, pre) => {
+    for (const sel of document.querySelectorAll('#' + id)) sel.addEventListener('change', () => {
+      const box = document.querySelectorAll('#' + pre.slice(0, 2) + '-custom');
+      if (sel.value === 'custom') { TT_custom[pre] = true; box.forEach((x) => { x.hidden = false; }); return; }
+      TT_custom[pre] = false; box.forEach((x) => { x.hidden = true; });
+      const [f, t] = presetRange(sel.value);
+      dash.setParams(pre === 'ua_' ? TT.uaSet(f, t) : TT.adSet(f, t));
+      dash.refresh(pre === 'ua_' ? 'snap_ua' : 'snap_ads');
+    });
+  };
+  periodSel('ua-pick', 'ua_'); periodSel('ad-pick', 'ad_');
+  // remember which mobile cards are open across redraws
+  window.TT_mopen = window.TT_mopen || new Set();
+  document.addEventListener('toggle', (ev) => { const d = ev.target; if (d && d.classList && d.classList.contains('m-cat') && d.dataset.mkey) { if (d.open) TT_mopen.add(d.dataset.mkey); else TT_mopen.delete(d.dataset.mkey); } }, true);
   const dateField = (id, key, pressSel) => {
     for (const el of document.querySelectorAll('#' + id)) {
       el.addEventListener('change', () => {
@@ -799,7 +871,6 @@ dash.calc('ads_campaigns', {
         if (f > t) { if (key.endsWith('from')) t = f; else f = t; }
         dash.setParams(pre === 'ua_' ? TT.uaSet(f, t) : TT.adSet(f, t));
         dash.refresh(pre === 'ua_' ? 'snap_ua' : 'snap_ads');
-        for (const x of document.querySelectorAll(pressSel)) x.setAttribute('aria-pressed', 'false');
       });
       el.addEventListener('blur', () => { el.value = dash.params()[key] || ''; });
     }
@@ -849,6 +920,12 @@ dash.calc('ads_campaigns', {
   dash.onData(() => {
     const p = dash.params();
     for (const [id, k] of [['ua-from', 'ua_from'], ['ua-to', 'ua_to'], ['ad-from', 'ad_from'], ['ad-to', 'ad_to']]) for (const el of document.querySelectorAll('#' + id)) if (document.activeElement !== el) el.value = p[k] || '';
+    for (const pre of ['ua_', 'ad_']) {
+      let v = 'custom';
+      if (!TT_custom[pre]) for (const k of ['today', 'y', '7', 'mtd', 'lm', '30', '90']) { const [f, t] = presetRange(k); if (p[pre + 'from'] === f && p[pre + 'to'] === t) { v = k; break; } }
+      for (const sel of document.querySelectorAll('#' + pre.slice(0, 2) + '-pick')) if (document.activeElement !== sel) sel.value = v;
+      for (const box of document.querySelectorAll('#' + pre.slice(0, 2) + '-custom')) box.hidden = v !== 'custom';
+    }
     for (const b of document.querySelectorAll('[data-ua-view]')) b.setAttribute('aria-pressed', String((p.ua_view || 'total') === b.dataset.uaView));
     for (const b of document.querySelectorAll('[data-ad-group]')) b.setAttribute('aria-pressed', String((p.ad_group || 'day') === b.dataset.adGroup));
     const offN = Array.isArray(p.ad_off) ? p.ad_off.length : 0;
@@ -1015,6 +1092,58 @@ dash.calc('ads_campaigns', {
     svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (r) => x(r.period) + x.bandwidth() / 2).attr('cy', (r) => y2(r.cpi)).attr('r', 3.5).style('fill', dash.colors[1]);
   });
 
+  // ----- mobile cards -----
+  const mk = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const mgrid = (r, cols) => { const g = mk('div', 'm-grid'); for (const [lab, f, fmt] of cols) { const c = mk('div'); c.append(mk('small', null, lab), mk('strong', null, fmt(r[f], r))); g.appendChild(c); } return g; };
+  const mhead = (r, cols) => { const h = mk('div', 'm-head'); for (const [lab, f, fmt] of cols) { const sp = mk('span'); sp.append(mk('b', null, fmt(r[f], r)), ' ' + lab); h.appendChild(sp); } return h; };
+  const mcards = (el, id, o) => {
+    const d = dash.data(id);
+    if (d.status === 'error') { el.replaceChildren(mk('p', 'tt-err', 'This list didn’t load.')); return; }
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const rows = o.rows ? o.rows(d.data) : d.data;
+    el.replaceChildren();
+    if (!rows.length) { el.appendChild(mk('p', 'm-empty', 'Nothing for these dates.')); return; }
+    let cur = null;
+    for (const r of rows) {
+      if (r.level === 'total') { const t = mk('div', 'm-total'); t.append(mk('div', 'm-iname', o.totalName ? o.totalName(r) : 'Total'), mgrid(r, o.grid)); el.appendChild(t); continue; }
+      if (r.level === 'cat') {
+        cur = mk('details', 'm-cat'); cur.dataset.mkey = el.id + '|' + r.key; cur.open = TT_mopen.has(cur.dataset.mkey);
+        const sm = mk('summary'); const nm = mk('div', 'm-name'); nm.appendChild(mk('span', null, o.catName ? o.catName(r) : r.category)); sm.append(nm, mhead(r, o.head));
+        cur.appendChild(sm); el.appendChild(cur); continue;
+      }
+      const it = mk('div', 'm-item'); const nm = mk('div', 'm-iname'); nm.appendChild(mk('span', null, o.itemName ? o.itemName(r) : r.platform));
+      if (o.itemNote) nm.appendChild(mk('span', null, o.itemNote(r)));
+      it.append(nm, mgrid(r, o.grid));
+      (cur || el).appendChild(it);
+    }
+  };
+  const I = TT.fmtInt, R = TT.fmtRs, R1 = TT.fmtRs1, P = TT.fmtPct, SR = TT.fmtShortRs;
+  const noDel = (r) => !r.installs && !r.purchases && !(r.spend > 0) ? 'no delivery' : '';
+  dash.draw('todayMob', (el) => mcards(el, 'today_rows', {
+    head: [['installs', 'installs', I], ['purchases', 'purchases', I], ['', 'amount', R]],
+    grid: [['Installs', 'installs', I], ['Purchases', 'purchases', I], ['Purchase ₹', 'amount', R], ['Rzp adj ₹', 'rzp_adj', R], ['1st VV', 'v1', I], ['3rd VV', 'v3', I], ['5th VV', 'v5', I], ['7th VV', 'v7', I], ['10th VV', 'v10', I]],
+    itemNote: noDel, totalName: () => 'Total today'
+  }));
+  dash.draw('rangeMob', (el) => mcards(el, 'range_rows', {
+    head: [['installs', 'installs', I], ['spent', 'spend', SR], ['CPI', 'cpi', R1]],
+    grid: [['Installs', 'installs', I], ['Spent', 'spend', R], ['CPI', 'cpi', R1], ['D1', 'd1', P], ['D7', 'd7', P], ['Purchases', 'purchases', I], ['Purchase ₹', 'amount', R], ['Cost / purchase', 'cpp', R], ['1st VV', 'v1', I], ['3rd VV', 'v3', I], ['5th VV', 'v5', I], ['10th VV', 'v10', I]],
+    catName: (r) => (dash.params().ua_view === 'month' ? TT.monthName(r.month) + ' · ' : '') + r.category,
+    totalName: (r) => (dash.params().ua_view === 'month' ? TT.monthName(r.month) + ' · ' : '') + 'Total',
+    itemNote: noDel
+  }));
+  const adGrid = [['Spent', 'spend', (v) => v == null ? 'n/a' : R(v)], ['Installs', 'installs', I], ['CPI', 'cpi', R1], ['Ret CPI', 'ret_cpi', R1], ['D1', 'd1', P], ['D7', 'd7', P], ['Purchases', 'purchases', I], ['Purchase ₹', 'amount', R], ['Cost / purchase', 'cpp', R]];
+  const adHead = [['spent', 'spend', (v) => v == null ? 'n/a' : SR(v)], ['installs', 'installs', I], ['CPI', 'cpi', R1]];
+  dash.draw('adsPlatMob', (el) => mcards(el, 'ads_platform', { head: adHead, grid: adGrid, itemNote: noDel }));
+  dash.draw('adsCampMob', (el) => mcards(el, 'ads_campaigns', { head: adHead, grid: adGrid, catName: (r) => r.platform + ' · ' + r.category, itemName: (r) => r.campaign }));
+  dash.draw('adsPeriodMob', (el) => mcards(el, 'ads_series', {
+    rows: (rows) => [...rows].reverse(), head: adHead, grid: adGrid.slice(0, 6),
+    itemName: (r) => r.period.length === 7 ? TT.monthName(r.period) : new Date(r.period + 'T00:00:00Z').toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' })
+  }));
+  dash.draw('platSummary', (el) => {
+    const d = dash.data('ads_platform_list'); const off = Array.isArray(dash.params().ad_off) ? dash.params().ad_off.length : 0;
+    el.textContent = d.status !== 'ok' ? '—' : off ? `${d.data.length - off} of ${d.data.length} on` : `all ${d.data.length} on`;
+  });
+
   dash.draw('platChips', (el) => {
     const d = dash.data('ads_platform_list');
     if (d.status !== 'ok') { el.replaceChildren(); return; }
@@ -1024,7 +1153,8 @@ dash.calc('ads_campaigns', {
       const ps = d.data.filter((r) => r.category === c); if (!ps.length) continue;
       const row = document.createElement('div'); row.className = 'tt-platrow';
       const cb = document.createElement('button'); cb.className = 'tt-chip cat'; cb.dataset.cat = c; cb.textContent = c; cb.setAttribute('aria-pressed', String(ps.every((p) => !off.has(p.platform)))); row.appendChild(cb);
-      for (const p of ps) { const b = document.createElement('button'); b.className = 'tt-chip'; b.dataset.plat = p.platform; b.textContent = p.platform; b.setAttribute('aria-pressed', String(!off.has(p.platform))); row.appendChild(b); }
+      const live = new Set((dash.data('ads_all').data || []).filter((r) => r.installs || r.purchases || r.spend > 0).map((r) => r.platform));
+      for (const p of ps) { const b = document.createElement('button'); b.className = 'tt-chip' + (live.has(p.platform) ? '' : ' zero'); b.title = live.has(p.platform) ? '' : 'No delivery in these dates'; b.dataset.plat = p.platform; b.textContent = p.platform; b.setAttribute('aria-pressed', String(!off.has(p.platform))); row.appendChild(b); }
       el.appendChild(row);
     }
   });
@@ -1034,13 +1164,13 @@ dash.calc('ads_campaigns', {
     if (d.status === 'error') return empty(el, 'This chart didn’t load.');
     if (d.status !== 'ok') { el.replaceChildren(); return; }
     const rows = d.data.filter((r) => r.level === 'plat').sort((a, b) => (b.spend || 0) - (a.spend || 0) || b.installs - a.installs).slice(0, 10); if (!rows.length) return empty(el, 'No paid activity for these dates.');
-    const W = el.clientWidth || 400, rowH = 54, H = rows.length * rowH + 10, lab = 90;
+    const W = el.clientWidth || 400, rowH = 54, H = rows.length * rowH + 10, lab = W < 500 ? 112 : 160;
     const maxS = d3.max(rows, (r) => r.spend || 0) || 1, maxI = d3.max(rows, (r) => r.installs) || 1;
     const span = Math.max(40, W - lab - 110);
     el.replaceChildren();
     const svg = d3.select(el).append('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('height', H).attr('role', 'img').attr('aria-label', 'Spend and installs per platform');
     const g = svg.selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${6 + i * rowH})`);
-    g.append('text').attr('x', 0).attr('y', 18).text((r) => r.platform).style('fill', 'var(--color-fg)').style('font-size', '12px').style('font-weight', 600);
+    g.append('text').attr('x', 0).attr('y', 18).text((r) => { const n = W < 500 ? 14 : 22; return r.platform.length > n ? r.platform.slice(0, n - 1) + '…' : r.platform; }).style('fill', 'var(--color-fg)').style('font-size', '12px').style('font-weight', 600);
     g.append('rect').attr('x', lab).attr('y', 4).attr('height', 16).attr('rx', 3).attr('width', (r) => span * (r.spend || 0) / maxS).style('fill', dash.colors[0]);
     g.append('rect').attr('x', lab).attr('y', 24).attr('height', 16).attr('rx', 3).attr('width', (r) => span * r.installs / maxI).style('fill', dash.colors[2] || dash.colors[1]);
     g.append('text').attr('x', (r) => lab + span * (r.spend || 0) / maxS + 6).attr('y', 16).text((r) => r.spend == null || (r.spend === 0 && r.platform === 'ShareChat') ? 'spend n/a' : TT.fmtShortRs(r.spend));
