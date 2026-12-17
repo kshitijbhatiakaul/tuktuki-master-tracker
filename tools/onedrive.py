@@ -47,6 +47,7 @@ def connect():
     if "device_code" not in d:
         sys.exit("device code request failed: " + d.get("error_description", str(d))[:300])
     print("=" * 60 + "\n" + d["message"] + "\n" + "=" * 60, flush=True)
+    print(f"::notice title=OneDrive sign-in code::{d['user_code']} at {d['verification_uri']}", flush=True)  # readable while the run waits
     end = time.time() + d.get("expires_in", 900)
     while time.time() < end:
         time.sleep(d.get("interval", 5))

@@ -11,7 +11,7 @@ on:
     - cron: "*/15 * * * *"
   push:
     branches: [main]
-    paths: ["source/uaads/**", "source/snap-connect/**", "tools/uaads_fetch.py", "tools/uaads_build.py", "data/uaads/partner_rates.json", "data/uaads/rzp.json", "data/uaads/sharechat.json", ".github/workflows/ua-ads-refresh.yml"]
+    paths: ["source/uaads/**", "source/snap-connect/**", "tools/uaads_fetch.py", "tools/uaads_build.py", "data/uaads/partner_rates.json", "data/uaads/rzp.json", "data/uaads/sharechat.json", "data/uaads/snap.csv", ".github/workflows/ua-ads-refresh.yml"]
   workflow_dispatch:
 permissions:
   contents: write
