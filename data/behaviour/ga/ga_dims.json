@@ -441,14 +441,6 @@
 },
 {
 "dim": "country",
-"value": "Romania",
-"users": 36,
-"new_users": 19,
-"sessions": 34,
-"minutes_per_user": 2.1
-},
-{
-"dim": "country",
 "value": "France",
 "users": 36,
 "new_users": 5,
@@ -457,11 +449,11 @@
 },
 {
 "dim": "country",
-"value": "Qatar",
-"users": 29,
-"new_users": 13,
-"sessions": 43,
-"minutes_per_user": 23.8
+"value": "Romania",
+"users": 36,
+"new_users": 19,
+"sessions": 34,
+"minutes_per_user": 2.1
 },
 {
 "dim": "country",
@@ -470,6 +462,14 @@
 "new_users": 4,
 "sessions": 17,
 "minutes_per_user": 1.7
+},
+{
+"dim": "country",
+"value": "Qatar",
+"users": 29,
+"new_users": 13,
+"sessions": 43,
+"minutes_per_user": 23.8
 },
 {
 "dim": "country",
