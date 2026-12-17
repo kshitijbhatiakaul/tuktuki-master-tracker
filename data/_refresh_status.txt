@@ -1,4 +1,4 @@
-Run 2026-12-17 10:27 IST  (push)
+Run 2026-12-17 10:57 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
@@ -39,7 +39,7 @@ behaviour/chanday.csv: 1191 rows, 2026-08-01 to 2026-12-16
 behaviour/funnel.csv: 22 rows, 2026-11-25 to 2026-12-16
 behaviour/funnelchan.csv: 338 rows, 2026-11-25 to 2026-12-16
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 200 rows, 2026-12-01 to 2026-12-16
+oem/oem_daily.csv: 225 rows, 2026-12-01 to 2026-12-16
 
 == creators
 sheet skipped: Files.Read.All not granted yet - run 'Connect OneDrive' once (invalid_grant)
