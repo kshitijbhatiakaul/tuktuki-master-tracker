@@ -796,16 +796,17 @@
   // (e.g. "OPPO Global", "Oppo India OEM", "Oppo Affinity" -> Oppo). Checked in this order: Affiliate Subscribers, Affiliate Installs
   // (also anything containing "affiliate"), OEM, Performance. AI Markit stays with Meta (Kshitij, 27 Nov 2026).
   const CATDEF = [
-    ['Affiliate Subscribers', [['AdVishwa', 'advishwa'], ['Admobs', 'admobs'], ['Media Infinity', 'media infinity'], ['Ads Flicker', 'ads flicker'], ['Performance Launch Pad', 'performance launch pad']]],
+    // Affiliate Subscribers (Kshitij, 17 Dec 2026): ALL of these are affiliate subscription partners. Names are matched with spaces, _ and - removed.
+    ['Affiliate Subscribers', [['AdVishwa', 'advishwa'], ['Admobs', 'admobs'], ['Media Infinity', 'mediainfinity'], ['Adsflicker', 'adsflicker'], ['Performance Launchpad', 'performancelaunchpad'], ['App Monetize', 'appmonetize'], ['Afflix Traffic', 'afflix'], ['Other subscription partners', 'subscription']]],
     ['Affiliate Installs', [['Agami Media', 'agami'], ['Efra', 'efra'], ['Click2Commission', 'click2commission'], ['Popbrain', 'popbrain'], ['Avow', 'avow'], ['Mintegral', 'mintegral'], ['Liftoff', 'liftoff'], ['TrafficStars', 'trafficstars'], ['Other affiliates', 'affiliate']]],
     ['OEM', [['Xiaomi', 'xiaomi'], ['Vivo', 'vivo'], ['Oppo', 'oppo'], ['Transsion', 'transsion'], ['Samsung', 'samsung']]],
     ['Performance', [['Meta', 'facebook'], ['Meta', 'instagram installs'], ['Meta', 'ai markit'], ['Google', 'google ads'], ['ShareChat', 'sharechat'], ['Snapchat', 'snapchat'], ['Appnext', 'appnext']]],
   ];
-  const chanCat = (name) => { const s = String(name || '').toLowerCase(); for (const [cat, list] of CATDEF) for (const [plat, k] of list) if (s.includes(k)) return { cat, plat }; return null; };
+  const chanCat = (name) => { const norm = (x) => String(x || '').toLowerCase().replace(/[\s_-]+/g, ''); const s = norm(name); for (const [cat, list] of CATDEF) for (const [plat, k] of list) if (s.includes(norm(k))) return { cat, plat }; return null; };
   window.__chanCat = chanCat;
   // Rates Kshitij gave on 9 Dec 2026: CPI per install (OEM + affiliate installs) and cost per purchase (affiliate subscribers; their CPI = spend / installs).
   const CPI_RATE = { Xiaomi: 12, Vivo: 16, Oppo: 12, Transsion: 12, Samsung: 12, 'Agami Media': 12, Efra: 15, Click2Commission: 15, Popbrain: 12 };
-  const CPP_RATE = { AdVishwa: 180, Admobs: 190, 'Media Infinity': 150, 'Ads Flicker': 150, 'Performance Launch Pad': 150 };
+  const CPP_RATE = { AdVishwa: 180, Admobs: 190, 'Media Infinity': 150, Adsflicker: 150, 'Performance Launchpad': 150 }; // App Monetize, Afflix Traffic: no rate yet
   const PAYCHAN = (() => { const r = (window.__DASH_RAW || {}).paychan; return r && r.text ? d3.csvParse(r.text) : []; })();
   const purchOf = (plat, months) => d3.sum(PAYCHAN.filter((r) => months.includes(r.month) && (chanCat(r.channel) || {}).plat === plat), (r) => n(r['purchase count_events']));
   const estSpend = (rows, months) => { let sp = 0; const subs = new Set(); rows.forEach((r) => { const c = chanCat(r.network || r.channel); if (!c) return; if (CPI_RATE[c.plat] != null) sp += n(r.installs) * CPI_RATE[c.plat]; if (CPP_RATE[c.plat] != null) subs.add(c.plat); }); subs.forEach((pl) => { sp += purchOf(pl, months) * CPP_RATE[pl]; }); return sp; };

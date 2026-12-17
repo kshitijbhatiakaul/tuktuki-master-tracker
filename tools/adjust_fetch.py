@@ -17,7 +17,9 @@ TODAY = datetime.datetime.now(IST).date()
 YDAY = TODAY - datetime.timedelta(days=1)
 # OEM + affiliate networks (Kshitij, 9 Dec 2026): any network whose name contains one of these (case-insensitive).
 OEM_KEYS = ["xiaomi", "vivo", "oppo", "transsion", "samsung", "affiliate", "agami", "efra", "click2commission", "popbrain", "avow",
-            "mintegral", "liftoff", "trafficstars", "advishwa", "admobs", "media infinity", "ads flicker", "performance launch pad", "affinity"]
+            "mintegral", "liftoff", "trafficstars", "advishwa", "admobs", "mediainfinity", "adsflicker", "performancelaunchpad",
+            "appmonetize", "afflix", "subscription", "affinity"]  # affiliate subscription partners (Kshitij, 17 Dec 2026)
+NORM = lambda x: "".join(ch for ch in x.lower() if ch not in " _-")  # match with spaces, _ and - removed
 
 # file, dimension columns (in file order), extra filters
 SETS = [
@@ -76,7 +78,7 @@ def main():
         body = [r for r in got[1:] if r]
         if rel.startswith("oem/"):  # keep OEM and affiliate networks only
             ni = head.index("network")
-            body = [r for r in body if any(k in r[ni].lower() for k in OEM_KEYS)]
+            body = [r for r in body if any(NORM(k) in NORM(r[ni]) for k in OEM_KEYS)]
         if rel == "behaviour/backcamp.csv":  # keep the campaigns that actually brought users back
             i, j = head.index("reattributions"), head.index("reinstalls")
             body = [r for r in body if float(r[i] or 0) or float(r[j] or 0)]
