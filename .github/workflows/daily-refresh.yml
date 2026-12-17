@@ -46,6 +46,10 @@ jobs:
         id: ig
         continue-on-error: true
         run: bash tools/ig_rebuild.sh "$S" 2>&1 | tail -30 | tee "$L/ig.txt"; exit ${PIPESTATUS[0]}
+      - name: Razorpay revenue emails (UA & Ads page)
+        id: rzp
+        continue-on-error: true
+        run: python3 tools/rzp_fetch.py 2>&1 | tee "$L/rzp.txt"; exit ${PIPESTATUS[0]}
       - name: Keep the OneDrive sign-in fresh
         if: always()
         env:
@@ -100,8 +104,8 @@ jobs:
         run: |
           {
             echo "Run $(TZ=Asia/Kolkata date '+%F %H:%M') IST  (${{ github.event_name }})"
-            echo "onedrive=${{ steps.onedrive.outcome }} ads_rebuild=${{ steps.ads.outcome }} ig_rebuild=${{ steps.ig.outcome }} adjust=${{ steps.adjust.outcome }} ga=${{ steps.ga.outcome }} export=${{ steps.export.outcome }} social=${{ steps.social.outcome }} creators=${{ steps.creators.outcome }}"
-            for f in onedrive ads ig adjust creators ga export social sources; do [ -f "$L/$f.txt" ] && { echo; echo "== $f"; tail -25 "$L/$f.txt"; }; done
+            echo "onedrive=${{ steps.onedrive.outcome }} ads_rebuild=${{ steps.ads.outcome }} ig_rebuild=${{ steps.ig.outcome }} adjust=${{ steps.adjust.outcome }} ga=${{ steps.ga.outcome }} export=${{ steps.export.outcome }} social=${{ steps.social.outcome }} creators=${{ steps.creators.outcome }} rzp=${{ steps.rzp.outcome }}"
+            for f in onedrive ads ig rzp adjust creators ga export social sources; do [ -f "$L/$f.txt" ] && { echo; echo "== $f"; tail -25 "$L/$f.txt"; }; done
           } > data/_refresh_status.txt
       - name: Commit and push
         if: always()

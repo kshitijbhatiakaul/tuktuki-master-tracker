@@ -1,0 +1,17 @@
+[
+ {"partner":"Xiaomi","match":"xiaomi","category":"OEM","basis":"per install","rate":12},
+ {"partner":"Vivo","match":"vivo","category":"OEM","basis":"per install","rate":16},
+ {"partner":"Oppo","match":"oppo","category":"OEM","basis":"per install","rate":12},
+ {"partner":"Transsion","match":"transsion","category":"OEM","basis":"per install","rate":12},
+ {"partner":"Samsung","match":"samsung","category":"OEM","basis":"per install","rate":12},
+ {"partner":"Agami Media","match":"agami","category":"Affiliate Installs","basis":"per install","rate":12},
+ {"partner":"Efra","match":"efra","category":"Affiliate Installs","basis":"per install","rate":15},
+ {"partner":"Click2Commission","match":"click2commission","category":"Affiliate Installs","basis":"per install","rate":15},
+ {"partner":"Popbrain","match":"popbrain","category":"Affiliate Installs","basis":"per install","rate":12},
+ {"partner":"AdVishwa","match":"advishwa","category":"Affiliate Subscribers","basis":"per purchase","rate":180},
+ {"partner":"Admobs","match":"admobs","category":"Affiliate Subscribers","basis":"per purchase","rate":190},
+ {"partner":"Media Infinity","match":"mediainfinity","category":"Affiliate Subscribers","basis":"per purchase","rate":150},
+ {"partner":"Adsflicker","match":"adsflicker","category":"Affiliate Subscribers","basis":"per purchase","rate":150},
+ {"partner":"Performance Launchpad","match":"performancelaunchpad","category":"Affiliate Subscribers","basis":"per purchase","rate":150},
+ {"partner":"Influencer","match":"influencer","category":"Influencer","basis":"per install","rate":16.5}
+]

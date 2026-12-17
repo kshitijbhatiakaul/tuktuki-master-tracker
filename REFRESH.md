@@ -46,3 +46,11 @@ Public page: https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/creators
 - Reel views, likes and comments come from Instagram itself (business discovery on each creator's account, using the same Meta key as the Instagram step). Until that key is added, the sheet's numbers are shown. Shares and saves are never public, so they stay with the sheet.
 - Columns are matched by header name, so adding "Saves Received" or "Status" columns to the sheet is picked up automatically.
 - **Hourly Claude task "Creators dashboard – hourly sheet + reels"** (~07:17–23:17 IST): reads the sheet through the Microsoft 365 connector (no OneDrive permission needed) and, when the Mac's Chrome is up, reads likes / comments / reposts / shares / views of reels that are *not* Collabs with @tuktuki_in; it merges them with `tools/creators_update.py` and pushes `data/creators/data.json` (the push starts this Action, which republishes the page). Collab reels are left to the Action (business-account insights, needs the Meta key).
+
+## UA & Ads page (`/ua-ads/`)
+
+Public page: https://kshitijbhatiakaul.github.io/tuktuki-master-tracker/ua-ads/ — the same page as the Claude dashboard "Tuktuki UA & Ads Command Center" (`source/uaads/page.html`), served by a small stand-in runtime (`source/uaads/shim.js`) that filters the data by the page's date pickers.
+- **Every 15 minutes** the Action "UA & Ads refresh (15 min)" (`.github/workflows/ua-ads-refresh.yml`) pulls Adjust (`tools/uaads_fetch.py`: day × network since 1 Jul 2026, day × network × campaign for the last 120 days; only the last 10 days are asked for again each run), rebuilds `docs/ua-ads/` and pushes when the numbers changed. Uses `ADJUST_API_TOKEN`.
+- **Razorpay per day** (for the Razorpay-adjusted amount) comes from the daily "TukTuki Revenue Report" emails, read by the hourly Action (`tools/rzp_fetch.py`, Mail.Read). It needs the OneDrive sign-in to include Mail.Read: run **Connect OneDrive** once. Until then that column shows —.
+- **Snapchat spend** has no key here, so it shows — on this copy (the Claude dashboard has it). ShareChat spend has no live source anywhere.
+- Partner rates: `data/uaads/partner_rates.json`. When the page changes in Claude, copy its `files/index.html` text to `source/uaads/page.html`.
