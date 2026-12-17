@@ -1,5 +1,5 @@
-Run 2026-12-17 13:28 IST  (push)
-onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
+Run 2026-12-17 13:36 IST  (push)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,871,700 bytes
@@ -24,6 +24,9 @@ files from Tuktuki Social Analytics/_pipeline: 18
 Instagram data saved on 2026-12-17 (status full )
 {"rows": 835, "with_insights": 835, "frozen": 783, "youtube": {"yt_videos": 872, "yt_shorts": 648, "yt_with_retention": 842, "yt_frozen": 511}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
+
+== rzp
+Mail sign-in not ready (run 'Connect OneDrive' once to add Mail.Read): b'{"error":"invalid_grant","error_description":"AADSTS65001: The user or administrator has not consented to use the application with ID \'90ea05bc-7d0a-42c0-a921-041294dd144a\' named \'Tuktuki Tracker Sync\'. Send an interactive authorization request for this user and resource. Trace ID: cc572cba-d6de-4e6'
 
 == adjust
 behaviour/daily.csv: 437 rows, 2025-10-06 to 2026-12-16
@@ -82,7 +85,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 873 videos refreshed, 15 new
+YouTube: 874 videos refreshed, 16 new
 
 == sources
 sources: {'adjust': '2026-12-16', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-17', 'ga': '2026-12-14', 'ig': '2026-12-16', 'oem': '2026-12-16', 'yt': '2026-12-16'}
