@@ -1,4 +1,4 @@
-Run 2026-12-17 13:47 IST  (push)
+Run 2026-12-17 14:01 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -17,6 +17,7 @@ trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Mon
 cpi_trend: rows 109
 creative rows 447 | why 43 | playbook events 6
 saved /tmp/eng/out.xlsx | summary rows 125 | recs 22 | ledger 1065 | suggestions 363 | day-wise rows 10337
+ShareChat spend days: 57 latest 2026-12-09
 Daily Ads workbook rebuilt from the engine files
 
 == ig
@@ -26,7 +27,7 @@ Instagram data saved on 2026-12-17 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == rzp
-Mail sign-in not ready (run 'Connect OneDrive' once to add Mail.Read): b'{"error":"invalid_grant","error_description":"AADSTS65001: The user or administrator has not consented to use the application with ID \'90ea05bc-7d0a-42c0-a921-041294dd144a\' named \'Tuktuki Tracker Sync\'. Send an interactive authorization request for this user and resource. Trace ID: 624abd08-dc90-46a'
+Mail sign-in not ready (run 'Connect OneDrive' once to add Mail.Read): b'{"error":"invalid_grant","error_description":"AADSTS65001: The user or administrator has not consented to use the application with ID \'90ea05bc-7d0a-42c0-a921-041294dd144a\' named \'Tuktuki Tracker Sync\'. Send an interactive authorization request for this user and resource. Trace ID: 7cb752cb-3f55-454'
 
 == adjust
 behaviour/daily.csv: 437 rows, 2025-10-06 to 2026-12-16
