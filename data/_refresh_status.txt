@@ -1,9 +1,9 @@
-Run 2026-12-17 10:15 IST  (push)
+Run 2026-12-17 10:27 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 3,865,049 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 655,385 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 3,871,700 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 683,884 bytes
 Tuktuki Business Performance Tracker.xlsx: 36,556 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,631 bytes
 engine/adset_meta.json: 10,133 bytes
@@ -21,8 +21,8 @@ Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-17 (status started )
-{"rows": 806, "with_insights": 806, "frozen": 752, "youtube": {"yt_videos": 817, "yt_shorts": 619, "yt_with_retention": 784, "yt_frozen": 607}, "out": "/tmp/igp/out.xlsx"}
+Instagram data saved on 2026-12-17 (status full )
+{"rows": 835, "with_insights": 835, "frozen": 783, "youtube": {"yt_videos": 872, "yt_shorts": 648, "yt_with_retention": 842, "yt_frozen": 511}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == adjust
@@ -54,8 +54,8 @@ ga_monthly.json: 15 months
 ga_breakdowns.json: 951 rows
 
 == export
-ig_04 YT Video Log 821 rows 1 tables 0 charts
-ig_05 YT What Works 219 rows 1 tables 0 charts
+ig_04 YT Video Log 876 rows 1 tables 0 charts
+ig_05 YT What Works 223 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
 biz_00 Business Performance 341 rows 12 tables 0 charts
 biz_02 Syndication people 27 rows 1 tables 0 charts
@@ -82,7 +82,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 872 videos refreshed, 69 new
+YouTube: 872 videos refreshed, 14 new
 
 == sources
 sources: {'adjust': '2026-12-16', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-17', 'ga': '2026-12-14', 'ig': '2026-12-16', 'oem': '2026-12-16', 'yt': '2026-12-16'}
