@@ -3050,7 +3050,7 @@ window.dash = (function () {
   window.__chanCat = chanCat;
   // Rates Kshitij gave on 9 Dec 2026: CPI per install (OEM + affiliate installs) and cost per purchase (affiliate subscribers; their CPI = spend / installs).
   const CPI_RATE = { Xiaomi: 12, Vivo: 16, Oppo: 12, Transsion: 12, Samsung: 12, 'Agami Media': 12, Efra: 15, Click2Commission: 15, Popbrain: 12 };
-  const CPP_RATE = { AdVishwa: 180, Admobs: 190, 'Media Infinity': 150, Adsflicker: 150, 'Performance Launchpad': 150 }; // App Monetize, Afflix Traffic: no rate yet
+  const CPP_RATE = { AdVishwa: 180, Admobs: 190, 'Media Infinity': 150, Adsflicker: 150, 'Performance Launchpad': 150, 'App Monetize': 150, 'Afflix Traffic': 150 };
   const PAYCHAN = (() => { const r = (window.__DASH_RAW || {}).paychan; return r && r.text ? d3.csvParse(r.text) : []; })();
   const purchOf = (plat, months) => d3.sum(PAYCHAN.filter((r) => months.includes(r.month) && (chanCat(r.channel) || {}).plat === plat), (r) => n(r['purchase count_events']));
   const estSpend = (rows, months) => { let sp = 0; const subs = new Set(); rows.forEach((r) => { const c = chanCat(r.network || r.channel); if (!c) return; if (CPI_RATE[c.plat] != null) sp += n(r.installs) * CPI_RATE[c.plat]; if (CPP_RATE[c.plat] != null) subs.add(c.plat); }); subs.forEach((pl) => { sp += purchOf(pl, months) * CPP_RATE[pl]; }); return sp; };
