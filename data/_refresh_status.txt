@@ -1,9 +1,9 @@
-Run 2026-12-18 10:23 IST  (push)
+Run 2026-12-18 10:29 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 3,912,449 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 683,884 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 696,470 bytes
 Tuktuki Business Performance Tracker.xlsx: 37,605 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,631 bytes
 engine/adset_meta.json: 10,133 bytes
@@ -22,8 +22,8 @@ Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-18 (status started )
-{"rows": 835, "with_insights": 835, "frozen": 783, "youtube": {"yt_videos": 872, "yt_shorts": 648, "yt_with_retention": 842, "yt_frozen": 511}, "out": "/tmp/igp/out.xlsx"}
+Instagram data saved on 2026-12-18 (status full )
+{"rows": 842, "with_insights": 842, "frozen": 788, "youtube": {"yt_videos": 895, "yt_shorts": 660, "yt_with_retention": 866, "yt_frozen": 656}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == rzp
@@ -60,7 +60,7 @@ ga_monthly.json: 15 months
 ga_breakdowns.json: 954 rows
 
 == export
-ig_05 YT What Works 223 rows 1 tables 0 charts
+ig_05 YT What Works 224 rows 1 tables 0 charts
 ig_06 About 30 rows 1 tables 0 charts
 biz_00 Business Performance 341 rows 12 tables 0 charts
 biz_02 Syndication people 27 rows 1 tables 0 charts
@@ -88,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 881 videos refreshed, 23 new
+YouTube: 881 videos refreshed, 0 new
 
 == sources
 sources: {'adjust': '2026-12-17', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-18', 'ga': '2026-12-15', 'ig': '2026-12-17', 'oem': '2026-12-17', 'yt': '2026-12-17'}

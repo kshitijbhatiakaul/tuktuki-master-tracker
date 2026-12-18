@@ -139,7 +139,7 @@
   "id": "ig_01",
   "book": "ig",
   "title": "Post Log",
-  "rows": 839,
+  "rows": 846,
   "tables": 1,
   "charts": 0
  },
@@ -147,7 +147,7 @@
   "id": "ig_02",
   "book": "ig",
   "title": "What Works",
-  "rows": 136,
+  "rows": 137,
   "tables": 1,
   "charts": 0
  },
@@ -163,7 +163,7 @@
   "id": "ig_04",
   "book": "ig",
   "title": "YT Video Log",
-  "rows": 876,
+  "rows": 899,
   "tables": 1,
   "charts": 0
  },
@@ -171,7 +171,7 @@
   "id": "ig_05",
   "book": "ig",
   "title": "YT What Works",
-  "rows": 223,
+  "rows": 224,
   "tables": 1,
   "charts": 0
  },
