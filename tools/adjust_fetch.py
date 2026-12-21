@@ -48,6 +48,37 @@ def report(dims, metrics, start, end, extra):
         return r.read().decode("utf-8-sig")
 
 
+def quality_only(got, head):
+    """Retention and weighted quality metrics count only Performance, Influencer, Social Media and Organic installs
+    (Kshitij, 21 Dec 2026): drop OEM, affiliate-install and affiliate-subscriber networks, then rebuild one row per day.
+    Rates and per-user values are install-weighted; counts are summed."""
+    h = got[0]
+    if "network" not in h:
+        return got
+    ni, di = h.index("network"), h.index("day")
+    idx = {c: h.index(c) for c in head}
+    agg = {}
+    for r in got[1:]:
+        if not r or any(NORM(k) in NORM(r[ni]) for k in OEM_KEYS):
+            continue
+        a = agg.setdefault(r[di], {c: 0.0 for c in head if c != "day"})
+        inst = float(r[idx["installs"]] or 0)
+        for c in a:
+            v = float(r[idx[c]] or 0)
+            a[c] += v * inst if (c.startswith("retention_rate") or "per_user" in c) else v
+    out = [head]
+    for day in sorted(agg):
+        a = agg[day]; inst = a["installs"]
+        row = [day]
+        for c in head[1:]:
+            v = a[c]
+            if c.startswith("retention_rate") or "per_user" in c:
+                v = round(v / inst, 4) if inst else 0.0
+            row.append(str(int(v)) if c != "installs" and v == int(v) and not (c.startswith("retention_rate") or "per_user" in c) else (str(int(v)) if c == "installs" else str(v)))
+        out.append(row)
+    return out
+
+
 def main():
     bad = 0
     for rel, dims, extra in SETS:
@@ -66,13 +97,16 @@ def main():
         else:
             start = datetime.date.fromisoformat(first if tcol == "day" else first + "-01")
             end = YDAY
+        qual = rel == "behaviour/cohorts.csv"  # quality cohort: Perf + Influencer + Social + Organic only (Kshitij, 21 Dec 2026)
         try:
-            text = report(dims, metrics, start, end, extra)
+            text = report(dims + ["network"] if qual else dims, metrics, start, end, extra)
         except urllib.error.HTTPError as e:
             print(f"!! {rel}: HTTP {e.code} {e.read()[:300]!r} - kept the old file"); bad += 1; continue
         except Exception as e:
             print(f"!! {rel}: {e} - kept the old file"); bad += 1; continue
         got = list(csv.reader(io.StringIO(text)))
+        if qual and got:
+            got = quality_only(got, head)
         if not got or got[0] != head:
             print(f"!! {rel}: unexpected columns {got[0][:6] if got else None} - kept the old file"); bad += 1; continue
         body = [r for r in got[1:] if r]
