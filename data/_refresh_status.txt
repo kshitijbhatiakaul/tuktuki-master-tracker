@@ -1,4 +1,4 @@
-Run 2026-12-21 22:32 IST  (push)
+Run 2026-12-21 23:30 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -57,7 +57,7 @@ data/creators/data.json updated
 ga_daily.csv: 33 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 954 rows
+ga_breakdowns.json: 952 rows
 
 == export
 ig_05 YT What Works 233 rows 1 tables 0 charts
