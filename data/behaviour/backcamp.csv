@@ -278,7 +278,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,TT_Meta_5VV_Oct,Facebook,10,10,3
 2026-11,TT_Meta_7VV_Nov,Facebook,5,8,2
 2026-11,TT_Meta_AppInstall,Facebook,0,3,0
-2026-11,TT_Meta_FVV_Sep,Facebook,211,219,46
+2026-11,TT_Meta_FVV_Sep,Facebook,211,220,46
 2026-11,TT_Meta_Purchase_Sep,Facebook,27,34,9
 2026-11,TT_Sharechat/Moj_20s_Sep,ShareChat,24,70,15
 2026-11,TT_Sharechat/Moj_30s_Sep,ShareChat,64,296,30
@@ -347,11 +347,11 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,17,108,16
 2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,24,201,18
 2026-12,TT_Meta_10VV_ABO,Facebook,4,248,4
-2026-12,TT_Meta_3VV_Sep,Facebook,100,1014,18
+2026-12,TT_Meta_3VV_Sep,Facebook,100,1015,18
 2026-12,TT_Meta_5VV_Oct,Facebook,9,113,3
 2026-12,TT_Meta_7VV_Nov,Facebook,7,134,3
 2026-12,TT_Meta_AppInstall,Facebook,1,0,0
-2026-12,TT_Meta_FVV_Sep,Facebook,128,943,32
+2026-12,TT_Meta_FVV_Sep,Facebook,128,944,32
 2026-12,TT_Meta_Purchase_Sep,Facebook,16,167,6
 2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,17,129,12
 2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,48,330,36
