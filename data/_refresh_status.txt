@@ -1,4 +1,4 @@
-Run 2026-12-21 21:30 IST  (push)
+Run 2026-12-21 22:32 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -54,7 +54,7 @@ instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
 data/creators/data.json updated
 
 == ga
-ga_daily.csv: 32 days
+ga_daily.csv: 33 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
 ga_breakdowns.json: 954 rows
@@ -91,4 +91,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 926 videos refreshed, 10 new
 
 == sources
-sources: {'adjust': '2026-12-20', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-21', 'ga': '2026-12-18', 'ig': '2026-12-20', 'oem': '2026-12-20', 'yt': '2026-12-20'}
+sources: {'adjust': '2026-12-20', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-21', 'ga': '2026-12-19', 'ig': '2026-12-20', 'oem': '2026-12-20', 'yt': '2026-12-20'}
