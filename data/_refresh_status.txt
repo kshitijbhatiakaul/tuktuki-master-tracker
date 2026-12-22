@@ -1,4 +1,4 @@
-Run 2026-12-22 17:36 IST  (schedule)
+Run 2026-12-22 18:29 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -51,6 +51,7 @@ oem/oem_daily.csv: 457 rows, 2026-12-01 to 2026-12-21
 sheet: 21 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
+data/creators/data.json updated
 
 == ga
 ga_daily.csv: 33 days
@@ -87,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 932 videos refreshed, 5 new
+YouTube: 933 videos refreshed, 6 new
 
 == sources
 sources: {'adjust': '2026-12-21', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-22', 'ga': '2026-12-19', 'ig': '2026-12-21', 'oem': '2026-12-21', 'yt': '2026-12-21'}
