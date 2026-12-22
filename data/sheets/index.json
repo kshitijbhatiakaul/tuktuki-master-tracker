@@ -139,7 +139,7 @@
   "id": "ig_01",
   "book": "ig",
   "title": "Post Log",
-  "rows": 852,
+  "rows": 855,
   "tables": 1,
   "charts": 0
  },
@@ -235,7 +235,7 @@
   "id": "infl_02",
   "book": "infl",
   "title": "Agencies",
-  "rows": 9,
+  "rows": 12,
   "tables": 1,
   "charts": 0
  },
