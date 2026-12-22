@@ -1,5 +1,5 @@
-Run 2026-12-22 17:29 IST  (push)
-onedrive=success ads_rebuild=success ig_rebuild=failure adjust=success ga=success export=success social=success creators=success rzp=success
+Run 2026-12-22 17:36 IST  (schedule)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,071,658 bytes
@@ -21,31 +21,10 @@ ShareChat spend days: 57 latest 2026-12-09
 Daily Ads workbook rebuilt from the engine files
 
 == ig
-    engine(sys.argv[3], sys.argv[2])
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 110, in engine
-    print("files from", src + ":", tree(src, out, t["access_token"]))
-                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 97, in tree
-    with urllib.request.urlopen(it["@microsoft.graph.downloadUrl"]) as r, open(path, "wb") as f:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+files from Tuktuki Social Analytics/_pipeline: 18
+Instagram data saved on 2026-12-22 (status full )
+{"rows": 851, "with_insights": 851, "frozen": 795, "youtube": {"yt_videos": 941, "yt_shorts": 685, "yt_with_retention": 908, "yt_frozen": 548}, "out": "/tmp/igp/out.xlsx"}
+Instagram workbook rebuilt from the pipeline files
 
 == rzp
 /home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -72,7 +51,6 @@ oem/oem_daily.csv: 457 rows, 2026-12-01 to 2026-12-21
 sheet: 21 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
-data/creators/data.json updated
 
 == ga
 ga_daily.csv: 33 days
