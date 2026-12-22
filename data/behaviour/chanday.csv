@@ -863,7 +863,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-24,Google Ads,74,60,29,24,21,17
 2026-11-24,Google Organic Search,3,0,0,0,0,0
 2026-11-24,Influencer,405,286,137,127,119,111
-2026-11-24,Organic,192,29,8,7,9,9
+2026-11-24,Organic,193,29,8,7,9,9
 2026-11-24,ShareChat,70,56,29,27,26,22
 2026-11-24,Social Media,58,55,37,39,37,29
 2026-11-24,Vivo 国际 | Vivo Global,122,94,39,39,36,34
@@ -886,7 +886,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-26,Google Organic Search,3,3,0,0,0,0
 2026-11-26,Influencer,410,314,139,142,139,119
 2026-11-26,OPPO国际 | OPPO Global,1,0,0,0,0,0
-2026-11-26,Organic,280,61,10,7,5,3
+2026-11-26,Organic,281,61,10,7,5,3
 2026-11-26,ShareChat,61,45,21,15,13,13
 2026-11-26,Social Media,44,38,17,21,22,17
 2026-11-26,Vivo 国际 | Vivo Global,111,90,42,40,37,32
@@ -1216,7 +1216,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-17,ShareChat,68,58,31,23,24,18
 2026-12-17,Snapchat,33,30,17,18,19,15
 2026-12-17,Social Media,34,54,32,35,39,30
-2026-12-17,Transsion Holdings,34,6,0,0,0,0
+2026-12-17,Transsion Holdings,34,7,0,0,0,0
 2026-12-17,Vivo 国际 | Vivo Global,84,56,25,21,20,17
 2026-12-17,Xiaomi Global,671,257,93,71,71,57
 2026-12-17,YouTube,1,1,1,1,1,0
@@ -1273,10 +1273,10 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-20,App Monetize,7419,1,9,7,7,6
 2026-12-20,Click2Commission,329,23,20,15,13,10
 2026-12-20,Facebook,1926,1477,687,608,573,486
-2026-12-20,Google Ads,184,128,83,64,62,47
+2026-12-20,Google Ads,185,128,83,64,62,47
 2026-12-20,Google Organic Search,3,3,0,1,0,0
 2026-12-20,Influencer,55,42,20,14,9,11
-2026-12-20,Oppo India OEM,414,285,130,122,107,102
+2026-12-20,Oppo India OEM,415,285,130,122,107,102
 2026-12-20,Organic,199,46,16,12,10,10
 2026-12-20,Performance Launchpad,1324,235,123,125,116,101
 2026-12-20,Popbrain,7,7,0,0,1,1
@@ -1288,25 +1288,25 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-20,Vivo 国际 | Vivo Global,210,139,56,51,51,50
 2026-12-20,Xiaomi Global,728,339,228,192,194,89
 2026-12-20,tuktuki,143,199,121,117,103,89
-2026-12-21,Adsflicker,6675,776,631,521,459,31
-2026-12-21,Advishwa,668,78,68,57,52,0
-2026-12-21,Afflix Traffic,5597,1130,932,788,723,13
-2026-12-21,Agami Media,193,146,48,42,40,33
-2026-12-21,App Monetize,6290,4,7,6,7,6
-2026-12-21,Click2Commission,417,47,35,26,23,15
-2026-12-21,Facebook,1648,1228,558,506,461,433
-2026-12-21,Google Ads,263,199,99,88,82,68
+2026-12-21,Adsflicker,7259,812,656,537,474,33
+2026-12-21,Advishwa,696,79,69,58,53,1
+2026-12-21,Afflix Traffic,5859,1169,965,813,745,16
+2026-12-21,Agami Media,196,149,50,45,43,36
+2026-12-21,App Monetize,7125,5,7,6,7,6
+2026-12-21,Click2Commission,487,57,40,28,25,17
+2026-12-21,Facebook,1709,1284,601,546,507,467
+2026-12-21,Google Ads,278,209,109,98,91,76
 2026-12-21,Google Organic Search,4,3,1,1,1,1
-2026-12-21,Influencer,340,15,5,6,6,5
-2026-12-21,Oppo India OEM,361,244,90,90,75,62
-2026-12-21,Organic,208,62,12,8,9,7
-2026-12-21,Performance Launchpad,1052,242,106,117,97,92
-2026-12-21,Popbrain,449,335,6,6,3,2
-2026-12-21,ShareChat,42,34,19,23,20,12
-2026-12-21,Snapchat,29,26,11,14,11,9
-2026-12-21,Social Media,39,60,29,28,32,29
-2026-12-21,Transsion Holdings,31,7,0,0,0,0
-2026-12-21,Untrusted Devices,254,20,17,16,17,0
-2026-12-21,Vivo 国际 | Vivo Global,189,119,57,45,42,39
-2026-12-21,Xiaomi Global,933,445,242,212,205,73
-2026-12-21,tuktuki,126,197,119,112,97,79
+2026-12-21,Influencer,470,15,5,6,6,5
+2026-12-21,Oppo India OEM,370,254,94,95,80,66
+2026-12-21,Organic,216,63,12,8,9,7
+2026-12-21,Performance Launchpad,1146,246,110,122,102,95
+2026-12-21,Popbrain,450,337,6,6,3,2
+2026-12-21,ShareChat,43,36,20,25,23,12
+2026-12-21,Snapchat,30,27,12,15,11,10
+2026-12-21,Social Media,41,61,33,31,34,30
+2026-12-21,Transsion Holdings,33,8,0,0,0,0
+2026-12-21,Untrusted Devices,291,23,18,16,17,0
+2026-12-21,Vivo 国际 | Vivo Global,193,123,59,46,43,40
+2026-12-21,Xiaomi Global,942,453,249,215,209,78
+2026-12-21,tuktuki,129,204,123,118,102,82

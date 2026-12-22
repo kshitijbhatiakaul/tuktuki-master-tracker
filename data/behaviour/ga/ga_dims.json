@@ -113,19 +113,19 @@
 },
 {
 "dim": "app_version",
-"value": "1.5.1",
-"users": 2043,
-"new_users": 85,
-"sessions": 2089,
-"minutes_per_user": 3.6
-},
-{
-"dim": "app_version",
 "value": "1.4.1",
 "users": 2043,
 "new_users": 62,
 "sessions": 1829,
 "minutes_per_user": 1.8
+},
+{
+"dim": "app_version",
+"value": "1.5.1",
+"users": 2043,
+"new_users": 85,
+"sessions": 2089,
+"minutes_per_user": 3.6
 },
 {
 "dim": "app_version",
@@ -633,11 +633,11 @@
 },
 {
 "dim": "language",
-"value": "fr-fr",
+"value": "en-ae",
 "users": 57,
-"new_users": 6,
-"sessions": 113,
-"minutes_per_user": 3.3
+"new_users": 40,
+"sessions": 72,
+"minutes_per_user": 10.8
 },
 {
 "dim": "os_version",
@@ -769,19 +769,19 @@
 },
 {
 "dim": "os_version",
-"value": "iOS 26.6.2",
-"users": 19,
-"new_users": 7,
-"sessions": 50,
-"minutes_per_user": 17.3
-},
-{
-"dim": "os_version",
 "value": "Android 7.1.2",
 "users": 19,
 "new_users": 14,
 "sessions": 37,
 "minutes_per_user": 26.6
+},
+{
+"dim": "os_version",
+"value": "iOS 26.6.2",
+"users": 19,
+"new_users": 7,
+"sessions": 50,
+"minutes_per_user": 17.3
 },
 {
 "dim": "os_version",
