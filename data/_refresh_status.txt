@@ -1,10 +1,10 @@
-Run 2026-12-22 09:44 IST  (schedule)
+Run 2026-12-22 13:33 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,068,918 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 696,470 bytes
-Tuktuki Business Performance Tracker.xlsx: 37,687 bytes
+Tuktuki Business Performance Tracker.xlsx: 37,697 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,297 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -22,14 +22,14 @@ Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-21 (status failed )
+Instagram data saved on 2026-12-22 (status failed )
 {"rows": 842, "with_insights": 842, "frozen": 788, "youtube": {"yt_videos": 930, "yt_shorts": 678, "yt_with_retention": 901, "yt_frozen": 554}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == rzp
 /home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   since = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
-rzp.json: 21 days, latest 2026-12-20 = 3826.0
+rzp.json: 22 days, latest 2026-12-21 = 3163.0
 
 == adjust
 behaviour/daily.csv: 442 rows, 2025-10-06 to 2026-12-21
@@ -88,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 926 videos refreshed, 10 new
+YouTube: 927 videos refreshed, 11 new
 
 == sources
-sources: {'adjust': '2026-12-21', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-22', 'ga': '2026-12-19', 'ig': '2026-12-20', 'oem': '2026-12-21', 'yt': '2026-12-21'}
+sources: {'adjust': '2026-12-21', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-22', 'ga': '2026-12-19', 'ig': '2026-12-21', 'oem': '2026-12-21', 'yt': '2026-12-21'}
