@@ -1,4 +1,4 @@
-Run 2026-12-22 23:29 IST  (push)
+Run 2026-12-23 01:13 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -32,20 +32,20 @@ Instagram workbook rebuilt from the pipeline files
 rzp.json: 22 days, latest 2026-12-21 = 3163.0
 
 == adjust
-behaviour/daily.csv: 442 rows, 2025-10-06 to 2026-12-21
-behaviour/events.csv: 442 rows, 2025-10-06 to 2026-12-21
-behaviour/cohorts.csv: 442 rows, 2025-10-06 to 2026-12-21
-behaviour/purchases.csv: 143 rows, 2026-08-01 to 2026-12-21
-behaviour/paycohort.csv: 129 rows, 2026-08-15 to 2026-12-21
-behaviour/channels.csv: 208 rows, 2025-10-01 to 2026-12-21
-behaviour/paychan.csv: 63 rows, 2026-09-01 to 2026-12-21
-behaviour/backcamp.csv: 388 rows, 2026-03-01 to 2026-12-21
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-21
-behaviour/chanday.csv: 1311 rows, 2026-08-01 to 2026-12-21
-behaviour/funnel.csv: 27 rows, 2026-11-25 to 2026-12-21
-behaviour/funnelchan.csv: 455 rows, 2026-11-25 to 2026-12-21
+behaviour/daily.csv: 443 rows, 2025-10-06 to 2026-12-22
+behaviour/events.csv: 443 rows, 2025-10-06 to 2026-12-22
+behaviour/cohorts.csv: 443 rows, 2025-10-06 to 2026-12-22
+behaviour/purchases.csv: 144 rows, 2026-08-01 to 2026-12-22
+behaviour/paycohort.csv: 130 rows, 2026-08-15 to 2026-12-22
+behaviour/channels.csv: 209 rows, 2025-10-01 to 2026-12-22
+behaviour/paychan.csv: 64 rows, 2026-09-01 to 2026-12-22
+behaviour/backcamp.csv: 393 rows, 2026-03-01 to 2026-12-22
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-22
+behaviour/chanday.csv: 1335 rows, 2026-08-01 to 2026-12-22
+behaviour/funnel.csv: 28 rows, 2026-11-25 to 2026-12-22
+behaviour/funnelchan.csv: 480 rows, 2026-11-25 to 2026-12-22
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 457 rows, 2026-12-01 to 2026-12-21
+oem/oem_daily.csv: 505 rows, 2026-12-01 to 2026-12-22
 
 == creators
 sheet: 21 rows
@@ -91,4 +91,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 935 videos refreshed, 8 new
 
 == sources
-sources: {'adjust': '2026-12-21', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-22', 'ga': '2026-12-19', 'ig': '2026-12-21', 'oem': '2026-12-21', 'yt': '2026-12-21'}
+sources: {'adjust': '2026-12-22', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-23', 'ga': '2026-12-19', 'ig': '2026-12-21', 'oem': '2026-12-22', 'yt': '2026-12-22'}
