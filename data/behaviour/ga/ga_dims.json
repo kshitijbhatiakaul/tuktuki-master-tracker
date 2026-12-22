@@ -593,19 +593,19 @@
 },
 {
 "dim": "language",
-"value": "en-mm",
-"users": 72,
-"new_users": 35,
-"sessions": 105,
-"minutes_per_user": 15.7
-},
-{
-"dim": "language",
 "value": "ta-in",
 "users": 72,
 "new_users": 41,
 "sessions": 79,
 "minutes_per_user": 0.4
+},
+{
+"dim": "language",
+"value": "en-mm",
+"users": 72,
+"new_users": 35,
+"sessions": 105,
+"minutes_per_user": 15.7
 },
 {
 "dim": "language",
@@ -633,11 +633,11 @@
 },
 {
 "dim": "language",
-"value": "fr-fr",
+"value": "en-ae",
 "users": 57,
-"new_users": 6,
-"sessions": 113,
-"minutes_per_user": 3.3
+"new_users": 40,
+"sessions": 72,
+"minutes_per_user": 10.8
 },
 {
 "dim": "os_version",
