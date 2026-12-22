@@ -473,11 +473,11 @@
 },
 {
 "dim": "country",
-"value": "Singapore",
+"value": "Mexico",
 "users": 28,
-"new_users": 16,
-"sessions": 21,
-"minutes_per_user": 4
+"new_users": 2,
+"sessions": 53,
+"minutes_per_user": 0.2
 },
 {
 "dim": "language",
@@ -633,11 +633,11 @@
 },
 {
 "dim": "language",
-"value": "fr-fr",
+"value": "en-ae",
 "users": 57,
-"new_users": 6,
-"sessions": 113,
-"minutes_per_user": 3.3
+"new_users": 40,
+"sessions": 72,
+"minutes_per_user": 10.8
 },
 {
 "dim": "os_version",
@@ -769,19 +769,19 @@
 },
 {
 "dim": "os_version",
-"value": "iOS 26.6.2",
-"users": 19,
-"new_users": 7,
-"sessions": 50,
-"minutes_per_user": 17.3
-},
-{
-"dim": "os_version",
 "value": "Android 7.1.2",
 "users": 19,
 "new_users": 14,
 "sessions": 37,
 "minutes_per_user": 26.6
+},
+{
+"dim": "os_version",
+"value": "iOS 26.6.2",
+"users": 19,
+"new_users": 7,
+"sessions": 50,
+"minutes_per_user": 17.3
 },
 {
 "dim": "os_version",
