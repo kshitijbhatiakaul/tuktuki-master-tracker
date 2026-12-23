@@ -1,11 +1,11 @@
-Run 2026-12-23 10:43 IST  (push)
+Run 2026-12-23 11:31 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 4,134,043 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 715,665 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 4,138,409 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 720,366 bytes
 Tuktuki Business Performance Tracker.xlsx: 37,703 bytes
-TukTuki_Influencer_Dashboard.xlsx: 147,336 bytes
+TukTuki_Influencer_Dashboard.xlsx: 147,316 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
 
@@ -88,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 936 videos refreshed, 0 new
+YouTube: 937 videos refreshed, 1 new
 
 == sources
 sources: {'adjust': '2026-12-22', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-23', 'ga': '2026-12-20', 'ig': '2026-12-22', 'oem': '2026-12-22', 'yt': '2026-12-22'}
