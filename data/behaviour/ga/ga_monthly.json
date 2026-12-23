@@ -128,9 +128,9 @@
 {
 "month": "2026-12",
 "active_users": 140452,
-"new_users": 98632,
-"engaged_sessions": 189052,
-"engagement_rate": 0.6635,
+"new_users": 98636,
+"engaged_sessions": 189098,
+"engagement_rate": 0.6636,
 "avg_engagement_sec": 1150,
 "revenue_usd": 394.0
 }
