@@ -1,8 +1,8 @@
-Run 2026-12-23 01:13 IST  (schedule)
+Run 2026-12-23 09:14 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 4,071,658 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 4,134,043 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 715,665 bytes
 Tuktuki Business Performance Tracker.xlsx: 37,698 bytes
 TukTuki_Influencer_Dashboard.xlsx: 147,336 bytes
@@ -12,7 +12,7 @@ engine/ads_hist.json: 2,079,059 bytes
 == ads
 files from Tuktuki Meta Daily Report/_engine (do not edit): 64
 Daily Ads data up to 2026-12-09 (last run Thu Dec 10, 9:17 am )
-pm extract: 0 new comment lines from prev.xlsx (run 2026-12-22); total 62
+pm extract: 0 new comment lines from prev.xlsx (run 2026-12-23); total 62
 trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
 cpi_trend: rows 109
 creative rows 447 | why 43 | playbook events 6
@@ -29,7 +29,7 @@ Instagram workbook rebuilt from the pipeline files
 == rzp
 /home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   since = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
-rzp.json: 22 days, latest 2026-12-21 = 3163.0
+rzp.json: 21 days, latest 2026-12-21 = 3163.0
 
 == adjust
 behaviour/daily.csv: 443 rows, 2025-10-06 to 2026-12-22
@@ -54,7 +54,7 @@ instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
 data/creators/data.json updated
 
 == ga
-ga_daily.csv: 33 days
+ga_daily.csv: 34 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
 ga_breakdowns.json: 954 rows
@@ -91,4 +91,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 935 videos refreshed, 8 new
 
 == sources
-sources: {'adjust': '2026-12-22', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-23', 'ga': '2026-12-19', 'ig': '2026-12-21', 'oem': '2026-12-22', 'yt': '2026-12-22'}
+sources: {'adjust': '2026-12-22', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-23', 'ga': '2026-12-20', 'ig': '2026-12-21', 'oem': '2026-12-22', 'yt': '2026-12-22'}
