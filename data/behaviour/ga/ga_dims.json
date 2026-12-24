@@ -473,11 +473,11 @@
 },
 {
 "dim": "country",
-"value": "Singapore",
+"value": "Mexico",
 "users": 28,
-"new_users": 16,
-"sessions": 21,
-"minutes_per_user": 4
+"new_users": 2,
+"sessions": 53,
+"minutes_per_user": 0.2
 },
 {
 "dim": "language",
@@ -633,11 +633,11 @@
 },
 {
 "dim": "language",
-"value": "en-ae",
+"value": "fr-fr",
 "users": 57,
-"new_users": 40,
-"sessions": 72,
-"minutes_per_user": 10.8
+"new_users": 6,
+"sessions": 113,
+"minutes_per_user": 3.3
 },
 {
 "dim": "os_version",
