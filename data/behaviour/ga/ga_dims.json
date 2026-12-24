@@ -577,14 +577,6 @@
 },
 {
 "dim": "language",
-"value": "hi-",
-"users": 78,
-"new_users": 60,
-"sessions": 90,
-"minutes_per_user": 12.3
-},
-{
-"dim": "language",
 "value": "en-ca",
 "users": 78,
 "new_users": 40,
@@ -593,11 +585,11 @@
 },
 {
 "dim": "language",
-"value": "ta-in",
-"users": 73,
-"new_users": 41,
-"sessions": 79,
-"minutes_per_user": 0.4
+"value": "hi-",
+"users": 78,
+"new_users": 60,
+"sessions": 90,
+"minutes_per_user": 12.3
 },
 {
 "dim": "language",
@@ -606,6 +598,14 @@
 "new_users": 35,
 "sessions": 106,
 "minutes_per_user": 15.4
+},
+{
+"dim": "language",
+"value": "ta-in",
+"users": 73,
+"new_users": 41,
+"sessions": 79,
+"minutes_per_user": 0.4
 },
 {
 "dim": "language",
@@ -633,11 +633,11 @@
 },
 {
 "dim": "language",
-"value": "fr-fr",
+"value": "en-ae",
 "users": 57,
-"new_users": 6,
-"sessions": 113,
-"minutes_per_user": 3.3
+"new_users": 40,
+"sessions": 72,
+"minutes_per_user": 10.8
 },
 {
 "dim": "os_version",
