@@ -247,14 +247,14 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-11,Snapchat,23,3,1,1,0
 2026-12-11,Social Media,42,49,3,3,2
 2026-12-11,Transsion Holdings,20,1,0,0,0
-2026-12-11,Untrusted Devices,1,0,0,0,0
+2026-12-11,Untrusted Devices,2,0,0,0,0
 2026-12-11,Vivo 国际 | Vivo Global,137,23,3,3,2
 2026-12-11,Xiaomi Global,642,110,8,8,3
 2026-12-11,YouTube,3,6,4,4,0
 2026-12-11,tuktuki,160,65,7,7,4
 2026-12-12,AI Markit,0,2,0,0,0
 2026-12-12,Agami Media,309,48,2,2,1
-2026-12-12,Facebook,2573,552,70,70,37
+2026-12-12,Facebook,2573,553,70,70,37
 2026-12-12,Google Ads,168,38,1,1,0
 2026-12-12,Google Organic Search,2,1,0,0,0
 2026-12-12,Influencer,85,20,4,4,1
@@ -496,7 +496,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-23,Influencer,729,16,2,2,0
 2026-12-23,Oppo India OEM,287,84,8,8,2
 2026-12-23,Organic,1428,431,104,100,39
-2026-12-23,Performance Launchpad,1061,405,53,52,2
+2026-12-23,Performance Launchpad,1062,405,54,53,2
 2026-12-23,Popbrain,190,45,13,13,0
 2026-12-23,ShareChat,48,17,0,0,0
 2026-12-23,Snapchat,36,10,0,0,0
@@ -504,5 +504,5 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-23,Transsion Holdings,53,3,0,0,0
 2026-12-23,Untrusted Devices,582,40,12,8,6
 2026-12-23,Vivo 国际 | Vivo Global,164,42,6,6,0
-2026-12-23,Xiaomi Global,1061,494,119,104,73
+2026-12-23,Xiaomi Global,1062,494,119,104,73
 2026-12-23,tuktuki,166,67,3,3,3
