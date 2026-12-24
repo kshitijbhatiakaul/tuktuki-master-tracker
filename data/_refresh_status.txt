@@ -1,4 +1,4 @@
-Run 2026-12-24 23:31 IST  (push)
+Run 2026-12-25 00:47 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -32,20 +32,20 @@ Instagram workbook rebuilt from the pipeline files
 rzp.json: 22 days, latest 2026-12-23 = 2912.0
 
 == adjust
-behaviour/daily.csv: 444 rows, 2025-10-06 to 2026-12-23
-behaviour/events.csv: 444 rows, 2025-10-06 to 2026-12-23
-behaviour/cohorts.csv: 444 rows, 2025-10-06 to 2026-12-23
-behaviour/purchases.csv: 145 rows, 2026-08-01 to 2026-12-23
-behaviour/paycohort.csv: 131 rows, 2026-08-15 to 2026-12-23
-behaviour/channels.csv: 209 rows, 2025-10-01 to 2026-12-23
-behaviour/paychan.csv: 65 rows, 2026-09-01 to 2026-12-23
-behaviour/backcamp.csv: 396 rows, 2026-03-01 to 2026-12-23
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-23
-behaviour/chanday.csv: 1363 rows, 2026-08-01 to 2026-12-23
-behaviour/funnel.csv: 29 rows, 2026-11-25 to 2026-12-23
-behaviour/funnelchan.csv: 507 rows, 2026-11-25 to 2026-12-23
+behaviour/daily.csv: 445 rows, 2025-10-06 to 2026-12-24
+behaviour/events.csv: 445 rows, 2025-10-06 to 2026-12-24
+behaviour/cohorts.csv: 445 rows, 2025-10-06 to 2026-12-24
+behaviour/purchases.csv: 146 rows, 2026-08-01 to 2026-12-24
+behaviour/paycohort.csv: 132 rows, 2026-08-15 to 2026-12-24
+behaviour/channels.csv: 209 rows, 2025-10-01 to 2026-12-24
+behaviour/paychan.csv: 65 rows, 2026-09-01 to 2026-12-24
+behaviour/backcamp.csv: 398 rows, 2026-03-01 to 2026-12-24
+behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-24
+behaviour/chanday.csv: 1387 rows, 2026-08-01 to 2026-12-24
+behaviour/funnel.csv: 30 rows, 2026-11-25 to 2026-12-24
+behaviour/funnelchan.csv: 530 rows, 2026-11-25 to 2026-12-24
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
-oem/oem_daily.csv: 557 rows, 2026-12-01 to 2026-12-23
+oem/oem_daily.csv: 607 rows, 2026-12-01 to 2026-12-24
 
 == creators
 sheet: 21 rows
@@ -57,7 +57,7 @@ data/creators/data.json updated
 ga_daily.csv: 36 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 951 rows
+ga_breakdowns.json: 954 rows
 
 == export
 ig_06 About 30 rows 1 tables 0 charts
@@ -91,4 +91,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 965 videos refreshed, 15 new
 
 == sources
-sources: {'adjust': '2026-12-23', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-24', 'ga': '2026-12-22', 'ig': '2026-12-23', 'oem': '2026-12-23', 'yt': '2026-12-23'}
+sources: {'adjust': '2026-12-24', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-25', 'ga': '2026-12-22', 'ig': '2026-12-23', 'oem': '2026-12-24', 'yt': '2026-12-24'}
