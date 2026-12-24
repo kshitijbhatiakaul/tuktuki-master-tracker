@@ -473,11 +473,11 @@
 },
 {
 "dim": "country",
-"value": "Mexico",
+"value": "Singapore",
 "users": 28,
-"new_users": 2,
-"sessions": 53,
-"minutes_per_user": 0.2
+"new_users": 16,
+"sessions": 21,
+"minutes_per_user": 4
 },
 {
 "dim": "language",
@@ -585,11 +585,11 @@
 },
 {
 "dim": "language",
-"value": "hi-",
-"users": 78,
-"new_users": 60,
-"sessions": 90,
-"minutes_per_user": 12.3
+"value": "ta-in",
+"users": 73,
+"new_users": 41,
+"sessions": 79,
+"minutes_per_user": 0.4
 },
 {
 "dim": "language",
@@ -598,14 +598,6 @@
 "new_users": 35,
 "sessions": 106,
 "minutes_per_user": 15.4
-},
-{
-"dim": "language",
-"value": "ta-in",
-"users": 73,
-"new_users": 41,
-"sessions": 79,
-"minutes_per_user": 0.4
 },
 {
 "dim": "language",
