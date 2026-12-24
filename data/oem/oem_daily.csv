@@ -6,7 +6,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-01,Vivo Affinity,Affinity_Vivo,114,3,229,163.0,60,0.1282,0.0598
 2026-12-01,Xiaomi,Xiaomi,333,5,594,444.0,201,0.1538,0.0207
 2026-12-01,Xiaomi,xiaomi_direct,0,0,20,20.0,1,0.0,0.0
-2026-12-02,Oppo Affinity,OppoAffinity,0,0,81,72.0,9,0.0,0.0
+2026-12-02,Oppo Affinity,OppoAffinity,0,0,82,73.0,9,0.0,0.0
 2026-12-02,Oppo Affinity,Oppo_Affinity,0,0,23,21.0,0,0.0,0.0
 2026-12-02,Oppo India OEM,unknown,8,0,11,8.0,5,0.125,0.0
 2026-12-02,Transsion Holdings,transsion_pai,0,0,10,9.0,1,0.0,0.0
@@ -97,14 +97,14 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-09,Oppo India OEM,unknown,2,0,3,3.0,2,0.0,0.0
 2026-12-09,Transsion Holdings,transsion_pai,24,0,47,42.0,12,0.0,0.0417
 2026-12-09,Vivo Affinity,Affinity_Vivo,123,3,236,160.0,64,0.1111,0.0079
-2026-12-09,Xiaomi,Xiaomi,580,20,944,684.0,325,0.1117,0.0217
+2026-12-09,Xiaomi,Xiaomi,580,20,945,685.0,325,0.1117,0.0217
 2026-12-09,Xiaomi,xiaomi_direct,0,0,20,19.0,2,0.0,0.0
 2026-12-10,Advishwa,Advishwa,8,2,11,9.0,2,0.0,0.0
 2026-12-10,Affiliate_Efra,Efra,140,0,148,144.0,110,0.0071,0.0
 2026-12-10,Agami Media,Agami_1196-011_03687_59934,2,0,24,22.0,0,0.5,0.5
 2026-12-10,Agami Media,Agami_CP,1,0,3,2.0,0,1.0,0.0
 2026-12-10,Agami Media,Agami_[Sub_Source_id],60,3,134,80.0,38,0.0476,0.0
-2026-12-10,Oppo Affinity,OppoAffinity,0,0,80,77.0,5,0.0,0.0
+2026-12-10,Oppo Affinity,OppoAffinity,0,0,82,78.0,5,0.0,0.0
 2026-12-10,Oppo Affinity,Oppo_Affinity,0,0,20,20.0,3,0.0,0.0
 2026-12-10,Oppo India OEM,oppo,19,0,20,20.0,11,0.1053,0.0526
 2026-12-10,Oppo India OEM,oppocd,632,24,1006,757.0,331,0.096,0.0091
@@ -224,14 +224,14 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-16,Vivo Affinity,Affinity_Vivo,31,1,78,61.0,15,0.0625,0.0
 2026-12-16,Xiaomi,Xiaomi,360,96,871,621.0,188,0.1184,0.0132
 2026-12-16,Xiaomi,xiaomi_direct,0,0,23,22.0,1,0.0,0.0
-2026-12-17,Adsflicker Subscription,Subscription_299,4519,47,4824,4719.0,15,0.0219,0.0008
+2026-12-17,Adsflicker Subscription,Subscription_299,4519,47,4824,4719.0,15,0.0219,0.0009
 2026-12-17,Adsflicker Subscription,Subscription_299_34829027,333,0,333,333.0,0,0.0,0.0
 2026-12-17,Adsflicker Subscription,Subscription_299_773CdnORx,94,0,94,94.0,0,0.0,0.0
 2026-12-17,Adsflicker Subscription,Subscription_299_859139652,193,0,193,193.0,0,0.0,0.0
 2026-12-17,Adsflicker Subscription,Subscription_299_859TsRePIjtL,206,0,206,206.0,0,0.0,0.0
-2026-12-17,Advishwa,Advishwa,879,6,999,946.0,4,0.0294,0.0014
+2026-12-17,Advishwa,Advishwa,879,6,999,946.0,4,0.0294,0.0037
 2026-12-17,Affiliate_Efra,Efra,0,0,1,1.0,1,0.0,0.0
-2026-12-17,Afflix traffic Subscription,Subscription_299,1747,4,1912,1777.0,4,0.0457,0.0036
+2026-12-17,Afflix traffic Subscription,Subscription_299,1747,4,1912,1777.0,4,0.0457,0.0045
 2026-12-17,Agami Media,Agami_115,0,0,3,2.0,0,0.0,0.0
 2026-12-17,Agami Media,Agami_119,0,2,15,9.0,2,0.0,0.0
 2026-12-17,Agami Media,Agami_1196-011_03687_59934,0,0,11,11.0,0,0.0,0.0
@@ -239,8 +239,8 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-17,Agami Media,Agami_[Sub_Source_id],0,3,42,34.0,5,0.0,0.0
 2026-12-17,Agami Media,Agami_{Sub_Source_id},1,0,15,5.0,2,0.0,0.0
 2026-12-17,App Monetize,115_PK_AG03,199,0,199,199.0,0,0.0,0.0
-2026-12-17,App Monetize,22624,195,1,382,290.0,0,0.2704,0.0345
-2026-12-17,App Monetize,22629,250,2,483,375.0,0,0.2698,0.0254
+2026-12-17,App Monetize,22624,195,1,382,290.0,0,0.2704,0.0447
+2026-12-17,App Monetize,22629,250,2,483,375.0,0,0.2698,0.0213
 2026-12-17,App Monetize,652,0,2,115,115.0,0,0.0,0.0
 2026-12-17,App Monetize,ADST,0,1,1,1.0,0,0.0,0.0
 2026-12-17,App Monetize,banner_IN_20261217,57,0,57,57.0,0,0.0,0.0
@@ -253,13 +253,13 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-17,Oppo Affinity,OppoAffinity,0,0,86,79.0,0,0.0,0.0
 2026-12-17,Oppo Affinity,Oppo_Affinity,0,0,16,14.0,0,0.0,0.0
 2026-12-17,Oppo India OEM,oppo,4,0,6,6.0,2,0.0,0.0
-2026-12-17,Oppo India OEM,oppocd,326,26,531,431.0,139,0.0483,0.005
-2026-12-17,Performance Launchpad,Tuktuki_PL,1722,182,2147,1883.0,845,0.031,0.0026
+2026-12-17,Oppo India OEM,oppocd,326,26,531,431.0,139,0.0483,0.0038
+2026-12-17,Performance Launchpad,Tuktuki_PL,1722,182,2147,1883.0,845,0.031,0.0019
 2026-12-17,Popbrain,Creators_App Install,4,0,4,4.0,1,0.25,0.0
 2026-12-17,Popbrain,InAppAds_Tuktuki_,27,0,27,27.0,19,0.0,0.0
 2026-12-17,Transsion Holdings,transsion_pai,34,0,55,52.0,10,0.0294,0.0
-2026-12-17,Vivo Affinity,Affinity_Vivo,84,5,125,107.0,41,0.0337,0.0556
-2026-12-17,Xiaomi,Xiaomi,672,72,1188,950.0,200,0.0309,0.0
+2026-12-17,Vivo Affinity,Affinity_Vivo,84,5,125,107.0,41,0.0337,0.0167
+2026-12-17,Xiaomi,Xiaomi,672,72,1188,950.0,200,0.0309,0.0027
 2026-12-17,Xiaomi,xiaomi_direct,0,0,20,18.0,1,0.0,0.0
 2026-12-18,Adsflicker Subscription,Subscription_299,5115,63,5790,5474.0,23,0.0224,0.0
 2026-12-18,Adsflicker Subscription,Subscription_299_16688265,93,0,93,93.0,0,0.0,0.0
@@ -352,7 +352,7 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-19,Oppo Affinity,Oppo_Affinity,0,0,17,15.0,0,0.0,0.0
 2026-12-19,Oppo India OEM,oppo,3,0,4,4.0,1,0.0,0.0
 2026-12-19,Oppo India OEM,oppocd,312,45,525,430.0,135,0.056,0.0
-2026-12-19,Performance Launchpad,Tuktuki_PL,1347,182,1818,1575.0,696,0.0235,0.0
+2026-12-19,Performance Launchpad,Tuktuki_PL,1347,182,1818,1575.0,696,0.0242,0.0
 2026-12-19,Popbrain,Creators_App Install,7,1,13,8.0,3,0.0,0.0
 2026-12-19,Popbrain,InAppAds_Tuktuki_,36,0,36,36.0,26,0.0,0.0
 2026-12-19,Transsion Holdings,transsion_pai,30,0,49,46.0,15,0.0,0.0
@@ -401,10 +401,10 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-20,Performance Launchpad,Tuktuki_PL,1326,182,1800,1567.0,682,0.0225,0.0
 2026-12-20,Popbrain,Creators_App Install,7,1,14,10.0,2,0.125,0.0
 2026-12-20,Transsion Holdings,transsion_pai,43,0,66,59.0,16,0.0233,0.0
-2026-12-20,Vivo Affinity,Affinity_Vivo,210,7,289,250.0,79,0.0507,0.0
+2026-12-20,Vivo Affinity,Affinity_Vivo,211,7,290,251.0,79,0.0505,0.0
 2026-12-20,Xiaomi,Xiaomi,729,90,1194,954.0,169,0.0659,0.0
 2026-12-20,Xiaomi,xiaomi_direct,0,0,20,17.0,1,0.0,0.0
-2026-12-21,Adsflicker Subscription,Subscription_299,6522,102,7286,6972.0,16,0.0299,0.0
+2026-12-21,Adsflicker Subscription,Subscription_299,6522,102,7287,6972.0,16,0.0299,0.0
 2026-12-21,Adsflicker Subscription,Subscription_299_112218283,10,0,10,10.0,0,0.0,0.0
 2026-12-21,Adsflicker Subscription,Subscription_299_24670278,5,0,5,5.0,0,0.0,0.0
 2026-12-21,Adsflicker Subscription,Subscription_299_249YBrtyMiV,204,0,204,204.0,0,0.0,0.0
@@ -448,15 +448,15 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-21,Oppo Affinity,Oppo_Affinity,0,0,25,22.0,2,0.0,0.0
 2026-12-21,Oppo India OEM,oppo,2,1,6,5.0,2,0.3333,0.0
 2026-12-21,Oppo India OEM,oppocd,368,52,640,524.0,65,0.0571,0.0
-2026-12-21,Performance Launchpad,Tuktuki_PL,1147,210,1661,1414.0,240,0.0243,0.0
+2026-12-21,Performance Launchpad,Tuktuki_PL,1147,210,1662,1415.0,240,0.0243,0.0
 2026-12-21,Performance Launchpad,{sub2},0,0,1,1.0,0,0.0,0.0
 2026-12-21,Popbrain,Creators_App Install,14,2,29,19.0,0,0.0,0.0
 2026-12-21,Popbrain,InAppAds_Tuktuki_,436,1,449,438.0,1,0.0412,0.0
 2026-12-21,Transsion Holdings,transsion_pai,34,0,53,50.0,9,0.0294,0.0
 2026-12-21,Vivo Affinity,Affinity_Vivo,195,7,275,234.0,29,0.0495,0.0
-2026-12-21,Xiaomi,Xiaomi,948,80,1409,1171.0,83,0.0457,0.0
+2026-12-21,Xiaomi,Xiaomi,949,80,1410,1172.0,83,0.0457,0.0
 2026-12-21,Xiaomi,xiaomi_direct,0,0,22,21.0,0,0.0,0.0
-2026-12-22,Adsflicker Subscription,Subscription_299,6480,114,7437,7086.0,0,0.0156,0.0
+2026-12-22,Adsflicker Subscription,Subscription_299,6480,114,7437,7086.0,0,0.0164,0.0
 2026-12-22,Adsflicker Subscription,Subscription_299_249YBrtyMiV,1,0,1,1.0,0,0.0,0.0
 2026-12-22,Adsflicker Subscription,Subscription_299_57biZ2XoG,3,0,3,3.0,0,0.0,0.0
 2026-12-22,Adsflicker Subscription,Subscription_299_6196742354,8,0,8,8.0,0,0.0,0.0
@@ -489,22 +489,22 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-22,App Monetize,porvsj,503,18,536,529.0,0,0.0038,0.0
 2026-12-22,App Monetize,video_IN_20261221,0,1,1,1.0,0,0.0,0.0
 2026-12-22,App Monetize,video_IN_20261222,46,0,46,46.0,0,0.0,0.0
-2026-12-22,Click2Commission,AY_BT,209,5,216,215.0,0,0.0,0.0
+2026-12-22,Click2Commission,AY_BT,209,5,216,215.0,0,0.0047,0.0
 2026-12-22,Click2Commission,C2C_1218,97,1,99,98.0,0,0.0,0.0
 2026-12-22,Click2Commission,owa9wgi1,102,4,108,107.0,0,0.0,0.0
 2026-12-22,Click2Commission,unknown,192,11,211,197.0,0,0.0296,0.0
 2026-12-22,Oppo Affinity,OppoAffinity,0,1,48,44.0,0,0.0,0.0
-2026-12-22,Oppo Affinity,Oppo_Affinity,0,0,19,17.0,0,0.0,0.0
+2026-12-22,Oppo Affinity,Oppo_Affinity,0,0,20,17.0,0,0.0,0.0
 2026-12-22,Oppo India OEM,oppo,3,0,5,4.0,0,0.0,0.0
-2026-12-22,Oppo India OEM,oppocd,292,68,532,436.0,0,0.0528,0.0
-2026-12-22,Performance Launchpad,Tuktuki_PL,1218,203,1725,1480.0,0,0.0289,0.0
+2026-12-22,Oppo India OEM,oppocd,292,68,532,436.0,0,0.0556,0.0
+2026-12-22,Performance Launchpad,Tuktuki_PL,1219,203,1727,1482.0,0,0.0323,0.0
 2026-12-22,Popbrain,Creators_App Install,10,1,12,11.0,0,0.0,0.0
 2026-12-22,Popbrain,InAppAds_Tuktuki_,661,2,726,686.0,0,0.0256,0.0
 2026-12-22,Transsion Holdings,transsion_pai,38,0,73,62.0,0,0.0526,0.0
 2026-12-22,Vivo Affinity,Affinity_Vivo,171,13,257,216.0,0,0.0543,0.0
-2026-12-22,Xiaomi,Xiaomi,1006,123,1584,1280.0,0,0.0514,0.0
+2026-12-22,Xiaomi,Xiaomi,1006,123,1584,1280.0,0,0.0523,0.0
 2026-12-22,Xiaomi,xiaomi_direct,0,0,15,14.0,0,0.0,0.0
-2026-12-23,Adsflicker Subscription,Subscription_299,6144,139,6874,6560.0,0,0.0225,0.0
+2026-12-23,Adsflicker Subscription,Subscription_299,6144,139,6874,6560.0,0,0.0265,0.0
 2026-12-23,Adsflicker Subscription,Subscription_299_144FjUdQQ,191,1,192,192.0,0,0.0,0.0
 2026-12-23,Adsflicker Subscription,Subscription_299_5160840,196,0,196,196.0,0,0.0,0.0
 2026-12-23,Adsflicker Subscription,Subscription_299_52Q56Al1v6,202,0,202,202.0,0,0.0,0.0
@@ -514,22 +514,22 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-23,Adsflicker Subscription,Subscription_299_71hHf7xtY,8,0,8,8.0,0,0.0,0.0
 2026-12-23,Adsflicker Subscription,Subscription_299_87JMbsuE,7,0,7,7.0,0,0.0,0.0
 2026-12-23,Adsflicker Subscription,Subscription_299_996GyFvCdGq,3,0,3,3.0,0,0.0,0.0
-2026-12-23,Advishwa,Advishwa,0,5,71,67.0,0,0.0,0.0
+2026-12-23,Advishwa,Advishwa,0,5,71,67.0,0,0.25,0.0
 2026-12-23,Advishwa,Advishwa_1223,23,0,24,23.0,0,0.0435,0.0
 2026-12-23,Affiliate,LitmusMedia_VIVO,1,0,1,1.0,0,0.0,0.0
-2026-12-23,Afflix traffic CPI,hdch_12s,49,0,53,51.0,0,0.0345,0.0
-2026-12-23,Afflix traffic Subscription,Subscription_299,7061,43,7269,7233.0,0,0.0003,0.0
+2026-12-23,Afflix traffic CPI,hdch_12s,49,0,53,51.0,0,0.0312,0.0
+2026-12-23,Afflix traffic Subscription,Subscription_299,7061,43,7269,7233.0,0,0.0006,0.0
 2026-12-23,Agami Media,Agami_115,16,1,20,18.0,0,0.0,0.0
-2026-12-23,Agami Media,Agami_119,252,24,359,287.0,0,0.0315,0.0
+2026-12-23,Agami Media,Agami_119,252,24,359,287.0,0,0.0517,0.0
 2026-12-23,Agami Media,Agami_1196-011_03687_59934,0,0,12,12.0,0,0.0,0.0
 2026-12-23,Agami Media,Agami_128,2,0,3,3.0,0,0.0,0.0
 2026-12-23,Agami Media,Agami_[Sub_Source_id],1,0,21,17.0,0,0.0,0.0
 2026-12-23,App Monetize,115_PK_AG03,201,1,203,203.0,0,0.0,0.0
-2026-12-23,App Monetize,22624,168,6,384,319.0,0,0.2403,0.0
-2026-12-23,App Monetize,22629,227,6,562,452.0,0,0.27,0.0
+2026-12-23,App Monetize,22624,168,6,384,319.0,0,0.2586,0.0
+2026-12-23,App Monetize,22629,227,6,562,452.0,0,0.2672,0.0
 2026-12-23,App Monetize,652,1,0,2,2.0,0,0.0,0.0
 2026-12-23,App Monetize,652_a,0,0,1,1.0,0,0.0,0.0
-2026-12-23,App Monetize,Aduclick_wings_1218,5725,45,5782,5772.0,0,0.0,0.0
+2026-12-23,App Monetize,Aduclick_wings_1218,5725,45,5782,5772.0,0,0.0005,0.0
 2026-12-23,App Monetize,banner_IN_20261221,1,1,2,2.0,0,0.0,0.0
 2026-12-23,App Monetize,banner_IN_20261223,56,0,56,56.0,0,0.0,0.0
 2026-12-23,App Monetize,interstitial_IN_20261219,0,1,1,1.0,0,0.0,0.0
@@ -543,16 +543,16 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2026-12-23,Click2Commission,AY_BT,85,5,92,91.0,0,0.0,0.0
 2026-12-23,Click2Commission,C2C_1218,96,1,97,97.0,0,0.0,0.0
 2026-12-23,Click2Commission,owa9wgi1,102,7,110,108.0,0,0.0,0.0
-2026-12-23,Click2Commission,unknown,208,13,250,226.0,0,0.0079,0.0
+2026-12-23,Click2Commission,unknown,208,13,250,226.0,0,0.0326,0.0
 2026-12-23,Oppo Affinity,OppoAffinity,0,0,59,57.0,0,0.0,0.0
-2026-12-23,Oppo Affinity,Oppo_Affinity,0,0,21,19.0,0,0.0,0.0
+2026-12-23,Oppo Affinity,Oppo_Affinity,0,0,22,20.0,0,0.0,0.0
 2026-12-23,Oppo India OEM,oppo,4,0,6,6.0,0,0.0,0.0
-2026-12-23,Oppo India OEM,oppocd,283,63,583,462.0,0,0.0331,0.0
-2026-12-23,Performance Launchpad,Tuktuki_PL,1062,197,1556,1331.0,0,0.0076,0.0
+2026-12-23,Oppo India OEM,oppocd,283,63,583,462.0,0,0.0372,0.0
+2026-12-23,Performance Launchpad,Tuktuki_PL,1062,197,1557,1331.0,0,0.0119,0.0
 2026-12-23,Performance Launchpad,{sub2},0,0,1,1.0,0,0.0,0.0
 2026-12-23,Popbrain,Creators_App Install,12,2,20,14.0,0,0.0,0.0
 2026-12-23,Popbrain,InAppAds_Tuktuki_,178,2,257,219.0,0,0.0056,0.0
-2026-12-23,Transsion Holdings,transsion_pai,53,0,84,78.0,0,0.0303,0.0
-2026-12-23,Vivo Affinity,Affinity_Vivo,164,12,271,220.0,0,0.0,0.0
-2026-12-23,Xiaomi,Xiaomi,1062,90,1640,1375.0,0,0.0241,0.0
+2026-12-23,Transsion Holdings,transsion_pai,53,0,85,79.0,0,0.0426,0.0
+2026-12-23,Vivo Affinity,Affinity_Vivo,164,12,271,220.0,0,0.0216,0.0
+2026-12-23,Xiaomi,Xiaomi,1063,90,1641,1376.0,0,0.0307,0.0
 2026-12-23,Xiaomi,xiaomi_direct,0,0,14,13.0,0,0.0,0.0

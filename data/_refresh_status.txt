@@ -1,4 +1,4 @@
-Run 2026-12-24 19:28 IST  (push)
+Run 2026-12-24 22:30 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -57,7 +57,7 @@ data/creators/data.json updated
 ga_daily.csv: 36 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 954 rows
+ga_breakdowns.json: 951 rows
 
 == export
 ig_06 About 30 rows 1 tables 0 charts
@@ -88,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 961 videos refreshed, 11 new
+YouTube: 965 videos refreshed, 15 new
 
 == sources
 sources: {'adjust': '2026-12-23', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-24', 'ga': '2026-12-22', 'ig': '2026-12-23', 'oem': '2026-12-23', 'yt': '2026-12-23'}
