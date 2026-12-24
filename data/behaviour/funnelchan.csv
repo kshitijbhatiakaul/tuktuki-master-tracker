@@ -28,7 +28,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-11-27,Google Ads,79,22,0,0,0
 2026-11-27,Google Organic Search,3,1,0,0,0
 2026-11-27,Influencer,68,17,1,1,1
-2026-11-27,Organic,224,15,1,1,1
+2026-11-27,Organic,225,15,1,1,1
 2026-11-27,ShareChat,70,23,0,0,0
 2026-11-27,Social Media,39,8,4,4,2
 2026-11-27,Untrusted Devices,1,0,0,0,0
@@ -81,6 +81,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-01,ShareChat,126,50,4,4,2
 2026-12-01,Social Media,40,8,1,1,1
 2026-12-01,Transsion Holdings,0,4,2,2,0
+2026-12-01,Untrusted Devices,1,0,0,0,0
 2026-12-01,Vivo 国际 | Vivo Global,114,23,1,1,0
 2026-12-01,Xiaomi Global,333,47,3,3,0
 2026-12-01,tuktuki,91,24,1,1,0
@@ -423,7 +424,7 @@ day,channel,installs,paywall_viewed_events,plan_selected_events,payment_initiate
 2026-12-20,OPPO国际 | OPPO Global,0,1,0,0,0
 2026-12-20,Oppo India OEM,415,78,5,5,2
 2026-12-20,Organic,200,20,5,5,3
-2026-12-20,Performance Launchpad,1325,377,53,53,3
+2026-12-20,Performance Launchpad,1326,377,53,53,3
 2026-12-20,Popbrain,7,5,1,1,0
 2026-12-20,ShareChat,56,18,2,2,1
 2026-12-20,Snapchat,11,0,0,0,0
