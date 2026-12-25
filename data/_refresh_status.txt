@@ -1,4 +1,4 @@
-Run 2026-12-25 18:30 IST  (push)
+Run 2026-12-25 21:29 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -41,9 +41,9 @@ behaviour/channels.csv: 209 rows, 2025-10-01 to 2026-12-24
 behaviour/paychan.csv: 65 rows, 2026-09-01 to 2026-12-24
 behaviour/backcamp.csv: 399 rows, 2026-03-01 to 2026-12-24
 behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-24
-behaviour/chanday.csv: 1391 rows, 2026-08-01 to 2026-12-24
+behaviour/chanday.csv: 1393 rows, 2026-08-01 to 2026-12-24
 behaviour/funnel.csv: 30 rows, 2026-11-25 to 2026-12-24
-behaviour/funnelchan.csv: 533 rows, 2026-11-25 to 2026-12-24
+behaviour/funnelchan.csv: 534 rows, 2026-11-25 to 2026-12-24
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
 oem/oem_daily.csv: 607 rows, 2026-12-01 to 2026-12-24
 
@@ -57,7 +57,7 @@ data/creators/data.json updated
 ga_daily.csv: 37 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 954 rows
+ga_breakdowns.json: 951 rows
 
 == export
 ig_06 About 30 rows 1 tables 0 charts
@@ -88,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 967 videos refreshed, 4 new
+YouTube: 969 videos refreshed, 6 new
 
 == sources
 sources: {'adjust': '2026-12-24', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-25', 'ga': '2026-12-23', 'ig': '2026-12-24', 'oem': '2026-12-24', 'yt': '2026-12-24'}
