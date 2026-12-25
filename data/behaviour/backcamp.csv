@@ -127,11 +127,11 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-08,Auto Branding,Poster - QR,0,2,0
 2026-08,DipakFacebook,Influencer,0,1,0
 2026-08,Dushyant_Viral_Zindagi,Influencer,1,3,0
-2026-08,Expired Attributions,Facebook,38,0,0
+2026-08,Expired Attributions,Facebook,39,0,0
 2026-08,Facebook,tuktuki,8,183,2
 2026-08,Harshal_Facebook,Influencer,0,1,0
 2026-08,Instagram,Social Media,1,3,1
-2026-08,Install_Campaign_Experiment,Facebook,39,80,20
+2026-08,Install_Campaign_Experiment,Facebook,38,80,20
 2026-08,LS - Andriod App installation - India - In Market,Google Ads,9,0,0
 2026-08,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,5,0,0
 2026-08,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,2,0,0
@@ -206,13 +206,13 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-09,xiaomi_direct,Xiaomi Global,2,0,0
 2026-09,yt_long,Social Media,0,137,0
 2026-10,Auto Branding,Poster - QR,1,0,0
-2026-10,Expired Attributions,Facebook,2,0,0
+2026-10,Expired Attributions,Facebook,3,0,0
 2026-10,Facebook,tuktuki,2,13,0
 2026-10,Google/FVV_3VV_Sub/2809,Google Ads,194,227,130
 2026-10,IG_Show,Social Media,1,21,0
 2026-10,IG_Shows,Social Media,1,19,0
 2026-10,Instagram,Social Media,2,0,0
-2026-10,Install_Campaign_Experiment,Facebook,27,0,0
+2026-10,Install_Campaign_Experiment,Facebook,26,0,0
 2026-10,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,1,0,0
 2026-10,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,1,0,0
 2026-10,LS - Andriod Videoview - India - In Market_07April26_NP,Google Ads,1,0,0
@@ -294,16 +294,16 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-11,tuktuki app,Google Organic Search,1,2,1
 2026-11,unknown,Organic,60,0,0
 2026-12,115_PK_AG03,App Monetize,0,5,0
-2026-12,22624,App Monetize,0,38,0
-2026-12,22629,App Monetize,2,44,2
+2026-12,22624,App Monetize,0,40,0
+2026-12,22629,App Monetize,2,45,2
 2026-12,652,App Monetize,1,8,1
 2026-12,652_a,App Monetize,0,1,0
 2026-12,652_k,App Monetize,0,1,0
 2026-12,ADST,App Monetize,0,5,0
 2026-12,AY_BT,Click2Commission,0,23,0
-2026-12,Aduclick_wings_1218,App Monetize,1,191,1
+2026-12,Aduclick_wings_1218,App Monetize,1,196,1
 2026-12,Advishwa,Advishwa,0,74,0
-2026-12,Affinity_Vivo,Vivo 国际 | Vivo Global,53,126,40
+2026-12,Affinity_Vivo,Vivo 国际 | Vivo Global,55,128,42
 2026-12,Agami_115,Agami Media,1,6,1
 2026-12,Agami_119,Agami Media,28,131,26
 2026-12,Agami_1196-011_03687_59934,Agami Media,0,1,0
@@ -312,19 +312,19 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,Agami_CP,Agami Media,2,2,2
 2026-12,Agami_[Sub_Source_id],Agami Media,53,193,50
 2026-12,Agami_{Sub_Source_id},Agami Media,1,7,1
-2026-12,Broad_2412,ShareChat,1,15,1
+2026-12,Broad_2412,ShareChat,2,15,2
 2026-12,C2C_1218,Click2Commission,0,5,0
 2026-12,Creators_App Install,Popbrain,0,7,0
 2026-12,Efra,Affiliate_Efra,2,4,2
 2026-12,Expired Attributions,Facebook,1,0,0
-2026-12,Facebook,tuktuki,43,1660,38
+2026-12,Facebook,tuktuki,43,1661,38
 2026-12,Google/10VV/3011,Google Ads,9,11,7
-2026-12,Google/3VV_0712,Google Ads,56,82,52
+2026-12,Google/3VV_0712,Google Ads,57,83,53
 2026-12,Google/5VV_0712,Google Ads,3,7,3
-2026-12,Google/5VV_7VV/1611,Google Ads,273,588,207
+2026-12,Google/5VV_7VV/1611,Google Ads,273,590,207
 2026-12,Google/7VV_0712,Google Ads,30,58,27
 2026-12,Google/FVV_0712,Google Ads,20,25,19
-2026-12,Google/FVV_3VV_Sub/2809,Google Ads,227,1086,137
+2026-12,Google/FVV_3VV_Sub/2809,Google Ads,227,1090,137
 2026-12,IG_Show,Social Media,5,573,3
 2026-12,IG_Shows,Social Media,7,317,2
 2026-12,InAppAds_Tuktuki_,Popbrain,5,7,3
@@ -338,40 +338,41 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,RT_TT_Meta_5VV_NoPurchase,Facebook,1,24,1
 2026-12,Review_Campaign,Influencer,2,18,2
 2026-12,SDKOPCOD,AI Markit,3,0,0
-2026-12,Subscription_299,Adsflicker,12,751,12
-2026-12,Subscription_299,Afflix Traffic,2,193,2
+2026-12,Subscription_299,Adsflicker,12,759,12
+2026-12,Subscription_299,Afflix Traffic,2,194,2
 2026-12,Subscription_299_144FjUdQQ,Adsflicker,0,1,0
 2026-12,TT/App_Install/0312,Snapchat,12,92,12
 2026-12,TT/Baapu/Int/30sec,ShareChat,8,37,5
 2026-12,TT/DT/Int/2min,ShareChat,16,45,6
-2026-12,TT/DT/Int/30sec,ShareChat,17,122,15
+2026-12,TT/DT/Int/30sec,ShareChat,17,123,15
 2026-12,TT/Deva/Int/30sec,ShareChat,15,179,12
 2026-12,TT/Google/App Install,Google Ads,23,31,19
 2026-12,TT/HBBM/Int/2min,ShareChat,19,129,14
-2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,22,136,21
+2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,22,137,21
 2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,28,243,21
-2026-12,TT_Meta_10VV_ABO,Facebook,5,334,4
-2026-12,TT_Meta_3VV_Sep,Facebook,128,1370,24
+2026-12,TT_Meta_10VV_ABO,Facebook,5,337,4
+2026-12,TT_Meta_3VV_Sep,Facebook,128,1380,24
 2026-12,TT_Meta_5VV_Oct,Facebook,11,155,4
 2026-12,TT_Meta_7VV_Nov,Facebook,7,183,3
 2026-12,TT_Meta_AppInstall,Facebook,1,0,0
-2026-12,TT_Meta_FVV_Sep,Facebook,158,1224,36
-2026-12,TT_Meta_Purchase_Sep,Facebook,23,228,9
-2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,18,161,13
-2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,52,392,37
+2026-12,TT_Meta_FVV_Sep,Facebook,158,1226,36
+2026-12,TT_Meta_Purchase_Sep,Facebook,23,229,9
+2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,18,162,13
+2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,52,394,37
 2026-12,TT_YouTube_FVV&3VV_2409,Google Ads,1,0,0
-2026-12,Tuktuki_PL,Performance Launchpad,88,1693,79
+2026-12,Tuktuki_PL,Performance Launchpad,89,1704,80
 2026-12,VP_2,Influencer,19,32,1
-2026-12,VP_4,Influencer,32,217,29
+2026-12,VP_3,Influencer,1,0,0
+2026-12,VP_4,Influencer,34,221,31
 2026-12,VP_5,Influencer,0,1,0
 2026-12,VP_6,Influencer,0,3,0
-2026-12,Xiaomi,Xiaomi Global,258,1464,210
+2026-12,Xiaomi,Xiaomi Global,259,1465,210
 2026-12,banner_IN_20261218,App Monetize,0,1,0
 2026-12,banner_IN_20261219,App Monetize,0,1,0
 2026-12,banner_IN_20261221,App Monetize,0,1,0
 2026-12,banner_IN_20261222,App Monetize,0,1,0
 2026-12,google,App Monetize,0,1,0
-2026-12,google,tuktuki,135,2183,90
+2026-12,google,tuktuki,135,2187,90
 2026-12,indian drama app,Google Organic Search,2,0,0
 2026-12,interstitial_IN_20261219,App Monetize,0,1,0
 2026-12,interstitial_IN_20261221,App Monetize,0,2,0
@@ -382,14 +383,14 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,native_IN_20261221,App Monetize,0,2,0
 2026-12,native_IN_20261222,App Monetize,0,1,0
 2026-12,oppo,Oppo India OEM,2,3,2
-2026-12,oppocd,Oppo India OEM,156,806,147
+2026-12,oppocd,Oppo India OEM,157,810,148
 2026-12,owa9wgi1,Click2Commission,3,34,3
-2026-12,porvsj,App Monetize,1,119,1
+2026-12,porvsj,App Monetize,1,121,1
 2026-12,tuk tuki app,Google Organic Search,1,0,0
 2026-12,tuktui,Google Organic Search,0,1,0
 2026-12,tuktuki app,Google Organic Search,4,3,0
 2026-12,unknown,App Monetize,2,2,2
-2026-12,unknown,Click2Commission,3,43,3
+2026-12,unknown,Click2Commission,4,45,4
 2026-12,unknown,Organic,46,0,0
 2026-12,unknown,tuktuki_trailer,0,3,0
 2026-12,video_IN_20261217,App Monetize,0,1,0

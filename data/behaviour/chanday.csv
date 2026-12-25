@@ -637,7 +637,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-10-29,Facebook,1752,1400,594,581,527,0
 2026-10-29,Google Ads,52,30,17,9,11,0
 2026-10-29,Influencer,426,314,144,140,134,0
-2026-10-29,Organic,233,46,10,15,12,0
+2026-10-29,Organic,234,46,10,15,12,0
 2026-10-29,ShareChat,77,58,27,20,11,0
 2026-10-29,Social Media,32,33,13,15,12,0
 2026-10-29,Untrusted Devices,1,0,0,0,0,0
@@ -757,7 +757,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-12,Google Ads,53,37,20,20,15,0
 2026-11-12,Google Organic Search,5,3,2,2,2,0
 2026-11-12,Influencer,435,336,170,182,170,0
-2026-11-12,Organic,234,50,17,13,17,0
+2026-11-12,Organic,235,50,17,13,17,0
 2026-11-12,ShareChat,42,31,16,14,12,0
 2026-11-12,Social Media,41,39,23,24,24,0
 2026-11-12,tuktuki,73,62,32,37,30,0
@@ -1276,7 +1276,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-20,Agami Media,112,69,27,21,19,18
 2026-12-20,App Monetize,7419,1,9,7,7,6
 2026-12-20,Click2Commission,329,23,20,15,13,10
-2026-12-20,Facebook,1926,1477,687,608,573,486
+2026-12-20,Facebook,1927,1477,687,608,573,486
 2026-12-20,Google Ads,186,128,83,64,62,47
 2026-12-20,Google Organic Search,3,3,0,1,0,0
 2026-12-20,Influencer,55,42,20,14,9,11
@@ -1322,7 +1322,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-22,Agami Media,259,195,67,64,47,35
 2026-12-22,App Monetize,7054,4,12,10,9,9
 2026-12-22,Click2Commission,600,134,86,63,53,42
-2026-12-22,Facebook,1807,1417,666,615,552,508
+2026-12-22,Facebook,1808,1417,666,615,552,508
 2026-12-22,Google Ads,279,221,152,146,117,108
 2026-12-22,Google Organic Search,1,1,0,1,1,1
 2026-12-22,Influencer,722,38,17,15,13,11
@@ -1347,7 +1347,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-23,Agami Media,271,186,80,76,63,55
 2026-12-23,App Monetize,7029,8,14,14,12,11
 2026-12-23,Click2Commission,491,145,92,71,56,35
-2026-12-23,Facebook,1841,1455,718,635,596,528
+2026-12-23,Facebook,1841,1455,718,637,596,528
 2026-12-23,Google Ads,236,191,124,114,98,83
 2026-12-23,Google Organic Search,8,7,2,3,2,2
 2026-12-23,Influencer,729,44,21,22,23,16
@@ -1363,26 +1363,26 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-23,Vivo 国际 | Vivo Global,164,114,51,61,57,45
 2026-12-23,Xiaomi Global,1063,424,279,240,204,134
 2026-12-23,tuktuki,166,223,134,121,107,94
-2026-12-24,Adsflicker,5995,743,610,484,425,242
+2026-12-24,Adsflicker,6775,806,655,512,444,253
 2026-12-24,Advishwa,24,4,3,2,2,0
-2026-12-24,Afflix Traffic,2563,528,432,362,333,193
-2026-12-24,Afflix traffic CPI,30,20,13,9,9,6
+2026-12-24,Afflix Traffic,2712,533,438,368,339,196
+2026-12-24,Afflix traffic CPI,43,23,16,12,12,7
 2026-12-24,Agami Media,266,183,87,74,74,62
-2026-12-24,App Monetize,5650,3,10,9,7,6
-2026-12-24,Click2Commission,333,109,70,62,51,33
-2026-12-24,Facebook,1792,1423,677,617,565,487
-2026-12-24,Google Ads,272,217,128,107,91,80
-2026-12-24,Google Organic Search,3,1,2,2,2,1
-2026-12-24,Influencer,676,138,64,46,39,30
-2026-12-24,Oppo India OEM,292,181,79,74,68,60
-2026-12-24,Organic,1038,350,246,185,150,84
-2026-12-24,Performance Launchpad,935,232,124,116,111,95
-2026-12-24,Popbrain,7,3,0,1,0,0
-2026-12-24,ShareChat,70,62,23,19,18,16
-2026-12-24,Snapchat,21,16,6,3,3,4
-2026-12-24,Social Media,22,23,10,12,10,10
-2026-12-24,Transsion Holdings,48,16,1,0,0,0
-2026-12-24,Untrusted Devices,386,38,26,17,10,5
-2026-12-24,Vivo 国际 | Vivo Global,180,125,64,64,54,53
-2026-12-24,Xiaomi Global,1101,354,290,234,212,133
-2026-12-24,tuktuki,88,124,81,71,73,55
+2026-12-24,App Monetize,6774,3,12,13,10,8
+2026-12-24,Click2Commission,395,139,89,75,61,43
+2026-12-24,Facebook,1947,1551,758,697,635,547
+2026-12-24,Google Ads,293,233,139,117,101,91
+2026-12-24,Google Organic Search,4,2,3,3,3,2
+2026-12-24,Influencer,901,174,90,65,54,41
+2026-12-24,Oppo India OEM,308,191,83,80,70,65
+2026-12-24,Organic,1114,380,268,199,165,90
+2026-12-24,Performance Launchpad,1063,244,131,122,115,102
+2026-12-24,Popbrain,9,4,1,1,0,0
+2026-12-24,ShareChat,75,67,24,22,18,18
+2026-12-24,Snapchat,22,17,7,4,4,5
+2026-12-24,Social Media,23,24,11,13,11,11
+2026-12-24,Transsion Holdings,52,17,1,0,0,0
+2026-12-24,Untrusted Devices,435,42,28,18,11,5
+2026-12-24,Vivo 国际 | Vivo Global,199,142,69,69,58,58
+2026-12-24,Xiaomi Global,1108,357,292,235,213,134
+2026-12-24,tuktuki,89,124,83,72,74,56
