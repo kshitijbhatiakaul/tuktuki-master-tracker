@@ -1,4 +1,4 @@
-Run 2026-12-25 08:29 IST  (push)
+Run 2026-12-25 08:58 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive

@@ -577,19 +577,19 @@
 },
 {
 "dim": "language",
-"value": "en-ca",
-"users": 78,
-"new_users": 40,
-"sessions": 134,
-"minutes_per_user": 18.7
-},
-{
-"dim": "language",
 "value": "hi-",
 "users": 78,
 "new_users": 60,
 "sessions": 90,
 "minutes_per_user": 12.3
+},
+{
+"dim": "language",
+"value": "en-ca",
+"users": 78,
+"new_users": 40,
+"sessions": 134,
+"minutes_per_user": 18.7
 },
 {
 "dim": "language",
