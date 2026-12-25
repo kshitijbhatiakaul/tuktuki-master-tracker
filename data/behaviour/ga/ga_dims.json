@@ -473,11 +473,11 @@
 },
 {
 "dim": "country",
-"value": "Singapore",
+"value": "Mexico",
 "users": 28,
-"new_users": 16,
-"sessions": 21,
-"minutes_per_user": 4
+"new_users": 2,
+"sessions": 53,
+"minutes_per_user": 0.2
 },
 {
 "dim": "language",
@@ -577,14 +577,6 @@
 },
 {
 "dim": "language",
-"value": "en-ca",
-"users": 78,
-"new_users": 40,
-"sessions": 134,
-"minutes_per_user": 18.7
-},
-{
-"dim": "language",
 "value": "hi-",
 "users": 78,
 "new_users": 60,
@@ -593,11 +585,11 @@
 },
 {
 "dim": "language",
-"value": "en-mm",
-"users": 73,
-"new_users": 35,
-"sessions": 106,
-"minutes_per_user": 15.4
+"value": "en-ca",
+"users": 78,
+"new_users": 40,
+"sessions": 134,
+"minutes_per_user": 18.7
 },
 {
 "dim": "language",
@@ -606,6 +598,14 @@
 "new_users": 41,
 "sessions": 79,
 "minutes_per_user": 0.4
+},
+{
+"dim": "language",
+"value": "en-mm",
+"users": 73,
+"new_users": 35,
+"sessions": 106,
+"minutes_per_user": 15.4
 },
 {
 "dim": "language",
