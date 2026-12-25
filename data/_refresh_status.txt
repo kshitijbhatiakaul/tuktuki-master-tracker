@@ -1,10 +1,10 @@
-Run 2026-12-25 09:28 IST  (push)
+Run 2026-12-25 10:30 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,212,795 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 736,494 bytes
-Tuktuki Business Performance Tracker.xlsx: 37,695 bytes
+Tuktuki Business Performance Tracker.xlsx: 37,701 bytes
 TukTuki_Influencer_Dashboard.xlsx: 148,847 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -29,7 +29,7 @@ Instagram workbook rebuilt from the pipeline files
 == rzp
 /home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   since = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
-rzp.json: 21 days, latest 2026-12-23 = 2912.0
+rzp.json: 22 days, latest 2026-12-24 = 2965.0
 
 == adjust
 behaviour/daily.csv: 445 rows, 2025-10-06 to 2026-12-24
@@ -41,9 +41,9 @@ behaviour/channels.csv: 209 rows, 2025-10-01 to 2026-12-24
 behaviour/paychan.csv: 65 rows, 2026-09-01 to 2026-12-24
 behaviour/backcamp.csv: 399 rows, 2026-03-01 to 2026-12-24
 behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-24
-behaviour/chanday.csv: 1387 rows, 2026-08-01 to 2026-12-24
+behaviour/chanday.csv: 1388 rows, 2026-08-01 to 2026-12-24
 behaviour/funnel.csv: 30 rows, 2026-11-25 to 2026-12-24
-behaviour/funnelchan.csv: 530 rows, 2026-11-25 to 2026-12-24
+behaviour/funnelchan.csv: 531 rows, 2026-11-25 to 2026-12-24
 oem/oem_monthly.csv: 68 rows, 2025-12-01 to 2026-11-30
 oem/oem_daily.csv: 607 rows, 2026-12-01 to 2026-12-24
 
