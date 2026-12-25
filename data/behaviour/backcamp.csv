@@ -348,7 +348,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT/Deva/Int/30sec,ShareChat,15,179,12
 2026-12,TT/Google/App Install,Google Ads,23,31,19
 2026-12,TT/HBBM/Int/2min,ShareChat,19,129,14
-2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,22,137,21
+2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,22,138,21
 2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,28,243,21
 2026-12,TT_Meta_10VV_ABO,Facebook,5,337,4
 2026-12,TT_Meta_3VV_Sep,Facebook,128,1380,24
@@ -357,7 +357,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT_Meta_AppInstall,Facebook,1,0,0
 2026-12,TT_Meta_FVV_Sep,Facebook,158,1226,36
 2026-12,TT_Meta_Purchase_Sep,Facebook,23,229,9
-2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,18,162,13
+2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,18,163,13
 2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,52,394,37
 2026-12,TT_YouTube_FVV&3VV_2409,Google Ads,1,0,0
 2026-12,Tuktuki_PL,Performance Launchpad,89,1704,80
