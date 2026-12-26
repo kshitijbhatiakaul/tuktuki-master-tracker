@@ -1,5 +1,5 @@
-Run 2026-12-26 19:36 IST  (push)
-onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=failure
+Run 2026-12-26 20:32 IST  (push)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,248,230 bytes
@@ -27,31 +27,9 @@ Instagram data saved on 2026-12-25 (status full )
 Instagram workbook rebuilt from the pipeline files
 
 == rzp
-Traceback (most recent call last):
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py", line 54, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py", line 30, in main
-    msgs = json.load(urllib.request.urlopen(r)).get("value", [])
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  since = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
+rzp.json: 22 days, latest 2026-12-25 = 5063.0
 
 == adjust
 behaviour/daily.csv: 446 rows, 2025-10-06 to 2026-12-25
@@ -73,6 +51,7 @@ oem/oem_daily.csv: 647 rows, 2026-12-01 to 2026-12-25
 sheet: 21 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
+data/creators/data.json updated
 
 == ga
 ga_daily.csv: 38 days
@@ -109,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 974 videos refreshed, 10 new
+YouTube: 976 videos refreshed, 11 new
 
 == sources
 sources: {'adjust': '2026-12-25', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-26', 'ga': '2026-12-24', 'ig': '2026-12-24', 'oem': '2026-12-25', 'yt': '2026-12-25'}
