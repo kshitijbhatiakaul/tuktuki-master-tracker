@@ -593,19 +593,19 @@
 },
 {
 "dim": "language",
-"value": "ta-in",
-"users": 73,
-"new_users": 41,
-"sessions": 79,
-"minutes_per_user": 0.4
-},
-{
-"dim": "language",
 "value": "en-mm",
 "users": 73,
 "new_users": 35,
 "sessions": 106,
 "minutes_per_user": 15.4
+},
+{
+"dim": "language",
+"value": "ta-in",
+"users": 73,
+"new_users": 41,
+"sessions": 79,
+"minutes_per_user": 0.4
 },
 {
 "dim": "language",
