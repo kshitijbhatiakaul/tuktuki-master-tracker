@@ -1,10 +1,10 @@
-Run 2026-12-26 08:57 IST  (schedule)
+Run 2026-12-26 11:33 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,248,230 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 736,494 bytes
-Tuktuki Business Performance Tracker.xlsx: 37,714 bytes
+Tuktuki Business Performance Tracker.xlsx: 37,721 bytes
 TukTuki_Influencer_Dashboard.xlsx: 148,847 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -29,7 +29,7 @@ Instagram workbook rebuilt from the pipeline files
 == rzp
 /home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   since = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
-rzp.json: 21 days, latest 2026-12-24 = 2965.0
+rzp.json: 22 days, latest 2026-12-25 = 5063.0
 
 == adjust
 behaviour/daily.csv: 446 rows, 2025-10-06 to 2026-12-25
