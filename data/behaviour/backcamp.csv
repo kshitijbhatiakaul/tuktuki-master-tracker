@@ -206,13 +206,13 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-09,xiaomi_direct,Xiaomi Global,2,0,0
 2026-09,yt_long,Social Media,0,137,0
 2026-10,Auto Branding,Poster - QR,1,0,0
-2026-10,Expired Attributions,Facebook,4,0,0
+2026-10,Expired Attributions,Facebook,5,0,0
 2026-10,Facebook,tuktuki,2,13,0
 2026-10,Google/FVV_3VV_Sub/2809,Google Ads,194,227,130
 2026-10,IG_Show,Social Media,1,21,0
 2026-10,IG_Shows,Social Media,1,19,0
 2026-10,Instagram,Social Media,2,0,0
-2026-10,Install_Campaign_Experiment,Facebook,25,0,0
+2026-10,Install_Campaign_Experiment,Facebook,24,0,0
 2026-10,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,1,0,0
 2026-10,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,1,0,0
 2026-10,LS - Andriod Videoview - India - In Market_07April26_NP,Google Ads,1,0,0
@@ -301,7 +301,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,652_k,App Monetize,0,1,0
 2026-12,ADST,App Monetize,0,5,0
 2026-12,AY_BT,Click2Commission,0,24,0
-2026-12,Aduclick_wings_1218,App Monetize,1,254,1
+2026-12,Aduclick_wings_1218,App Monetize,1,255,1
 2026-12,Advishwa,Advishwa,0,81,0
 2026-12,Affinity_Vivo,Vivo 国际 | Vivo Global,59,141,46
 2026-12,Agami_115,Agami Media,2,7,2
