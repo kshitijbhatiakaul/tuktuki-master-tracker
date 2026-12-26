@@ -16,14 +16,14 @@ Oppo Affinity,2026-06,OppoAffinity,2,15,0,13667,426.7333,2595,0.0,0.0,0.0
 Oppo Affinity,2026-06,Oppo_Affinity,67,62,0,6663,204.3,1214,0.0,0.0,0.0
 Oppo Affinity,2026-07,OppoAffinity,0,8,0,9819,296.5161,1907,0.0,0.0,0.0
 Oppo Affinity,2026-07,Oppo_Affinity,0,11,0,3960,115.0,676,0.0,0.0,0.0
-Oppo Affinity,2026-08,OppoAffinity,1,2,0,6912,208.6129,899,0.0,0.0,0.0
-Oppo Affinity,2026-08,Oppo_Affinity,0,2,0,2487,73.6774,324,0.0,0.0,0.0
-Oppo Affinity,2026-09,OppoAffinity,12,4,0,4977,154.5,498,0.0,0.0,0.0
+Oppo Affinity,2026-08,OppoAffinity,1,2,0,6912,208.6129,959,0.0,0.0,0.0
+Oppo Affinity,2026-08,Oppo_Affinity,0,2,0,2487,73.6774,362,0.0,0.0,0.0
+Oppo Affinity,2026-09,OppoAffinity,12,4,0,4977,154.5,505,0.0,0.0,0.0
 Oppo Affinity,2026-09,Oppo_Affinity,0,0,0,1605,49.0333,177,0.0,0.0,0.0
-Oppo Affinity,2026-10,OppoAffinity,13,0,0,3831,115.5806,313,0.0,0.0,0.0
-Oppo Affinity,2026-10,Oppo_Affinity,0,2,0,1193,33.8387,80,0.0,0.0,0.0
-Oppo Affinity,2026-11,OppoAffinity,3,3,0,2884,88.9667,169,0.0,0.0,0.0
-Oppo Affinity,2026-11,Oppo_Affinity,0,0,0,792,24.7333,53,0.0,0.0,0.0
+Oppo Affinity,2026-10,OppoAffinity,13,0,0,3831,115.5806,318,0.0,0.0,0.0
+Oppo Affinity,2026-10,Oppo_Affinity,0,2,0,1193,33.8387,85,0.0,0.0,0.0
+Oppo Affinity,2026-11,OppoAffinity,3,3,0,2885,89.0,179,0.0,0.0,0.0
+Oppo Affinity,2026-11,Oppo_Affinity,0,0,0,792,24.7333,55,0.0,0.0,0.0
 Transsion Holdings,2026-01,Transsion,1,0,2,3,0.0968,0,0.0,0.0,0.0
 Transsion Holdings,2026-02,Transsion,1,0,2,4,0.1429,0,0.0,0.0,0.0
 Transsion Holdings,2026-02,transsion_pai,5,0,0,5,0.1786,0,0.2,0.0,60.0
@@ -35,7 +35,7 @@ Transsion Holdings,2026-06,Transsion,1,0,0,3,0.1,0,0.0,0.0,0.0
 Transsion Holdings,2026-06,transsion_pai,315,6,0,6520,201.1667,953,0.0286,0.0159,1.0
 Transsion Holdings,2026-07,Transsion,0,0,0,2,0.0645,0,0.0,0.0,0.0
 Transsion Holdings,2026-07,transsion_pai,0,5,0,3318,96.8387,535,0.0,0.0,0.0
-Transsion Holdings,2026-08,transsion_pai,1,2,0,1787,53.8065,261,0.0,0.0,216.0
+Transsion Holdings,2026-08,transsion_pai,1,2,0,1787,53.8065,276,0.0,0.0,216.0
 Transsion Holdings,2026-09,Transsion,0,0,0,4,0.1333,0,0.0,0.0,0.0
 Transsion Holdings,2026-09,transsion_pai,0,0,0,1129,34.7333,114,0.0,0.0,0.0
 Transsion Holdings,2026-10,Transsion,0,0,0,2,0.0645,1,0.0,0.0,0.0
@@ -52,7 +52,7 @@ Vivo Affinity,2026-07,Affinity_Vivo,0,0,0,65,2.0323,8,0.0,0.0,0.0
 Vivo Affinity,2026-08,Affinity_Vivo,0,0,0,38,1.1935,4,0.0,0.0,0.0
 Vivo Affinity,2026-09,Affinity_Vivo,0,0,0,31,1.0333,3,0.0,0.0,0.0
 Vivo Affinity,2026-10,Affinity_Vivo,0,0,0,28,0.7742,2,0.0,0.0,0.0
-Vivo Affinity,2026-11,Affinity_Vivo,1651,27,32,3279,82.5333,1112,0.1248,0.025,969.0
+Vivo Affinity,2026-11,Affinity_Vivo,1651,27,32,3279,82.5333,1120,0.1248,0.025,969.0
 Xiaomi,2025-12,unknown,1,0,0,1,0.0323,0,0.0,0.0,0.0
 Xiaomi,2025-12,xiaomi_direct,36212,0,250,47751,1311.7097,0,0.0421,0.008,167.0
 Xiaomi,2026-01,xiaomi_direct,80082,0,673,104689,3103.0968,1,0.0264,0.0068,19.0
@@ -62,8 +62,8 @@ Xiaomi,2026-04,xiaomi_direct,19995,156,339,40500,1141.6,12360,0.0549,0.011,271.0
 Xiaomi,2026-05,xiaomi_direct,143,53,0,6657,197.7742,934,0.028,0.007,28.0
 Xiaomi,2026-06,xiaomi_direct,0,23,0,3823,120.7667,430,0.0,0.0,0.0
 Xiaomi,2026-07,xiaomi_direct,0,2,0,2743,84.2903,296,0.0,0.0,0.0
-Xiaomi,2026-08,xiaomi_direct,0,0,0,1994,60.0323,139,0.0,0.0,0.0
+Xiaomi,2026-08,xiaomi_direct,0,0,0,1994,60.0323,154,0.0,0.0,0.0
 Xiaomi,2026-09,xiaomi_direct,0,2,0,1377,43.1667,82,0.0,0.0,0.0
-Xiaomi,2026-10,xiaomi_direct,0,0,0,999,30.2903,37,0.0,0.0,0.0
+Xiaomi,2026-10,xiaomi_direct,0,0,0,999,30.2903,39,0.0,0.0,0.0
 Xiaomi,2026-11,Xiaomi,982,14,24,1634,40.0,597,0.1163,0.0328,770.0
 Xiaomi,2026-11,xiaomi_direct,0,0,0,762,23.8333,28,0.0,0.0,0.0
