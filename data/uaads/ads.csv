@@ -5917,7 +5917,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-19,Instagram Installs,TT_Meta_3VV_Sep,254,0.0,1,49.0,0.1683,0.0198,212,301,0,277,0,251,0,187
 2026-12-19,Instagram Installs,TT_Meta_5VV_Oct,21,0.0,0,0.0,0.1154,0.0385,19,35,0,30,0,20,0,22
 2026-12-19,Instagram Installs,TT_Meta_7VV_Nov,23,0.0,0,0.0,0.16,0.0,21,34,0,31,0,37,0,26
-2026-12-19,Instagram Installs,TT_Meta_FVV_Sep,252,0.0,0,0.0,0.0957,0.0142,178,180,0,143,0,143,0,120
+2026-12-19,Instagram Installs,TT_Meta_FVV_Sep,252,0.0,0,0.0,0.0957,0.0177,178,180,0,143,0,143,0,120
 2026-12-19,Instagram Installs,TT_Meta_Purchase_Sep,67,0.0,4,296.0,0.0548,0.0274,58,46,0,41,0,40,0,31
 2026-12-19,Oppo Affinity,OppoAffinity,0,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
 2026-12-19,Oppo India OEM,oppo,3,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
@@ -5944,7 +5944,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-19,tuktuki,Facebook,53,0.0,0,0.0,0.0422,0.0,79,102,0,89,0,75,0,61
 2026-12-19,tuktuki,facebook,0,0.0,0,0.0,0.0,0.0,0,0,0,1,0,1,0,1
 2026-12-19,tuktuki,google,69,0.0,1,49.0,0.0753,0.0161,105,103,0,89,0,86,0,55
-2026-12-20,Adsflicker Subscription,Subscription_299,5335,0.0,82,8120.0,0.0238,0.0009,438,420,298,341,91,284,60,47
+2026-12-20,Adsflicker Subscription,Subscription_299,5335,0.0,82,8120.0,0.0238,0.0012,438,420,298,341,91,284,60,47
 2026-12-20,Adsflicker Subscription,Subscription_299_112218283,114,0.0,6,694.0,0.0,0.0,35,29,0,23,0,21,0,0
 2026-12-20,Adsflicker Subscription,Subscription_299_126SC3TzJOX,10,0.0,0,0.0,0.0,0.0,4,2,0,3,0,3,0,0
 2026-12-20,Adsflicker Subscription,Subscription_299_24670278,210,0.0,15,2835.0,0.0,0.0,74,63,0,57,0,51,0,0
@@ -5998,7 +5998,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-20,Facebook Installs,TT_Meta_3VV_Sep,275,0.0,1,49.0,0.1318,0.0084,235,297,0,250,0,224,0,171
 2026-12-20,Facebook Installs,TT_Meta_5VV_Oct,35,0.0,0,0.0,0.2051,0.0,29,42,0,35,0,30,0,21
 2026-12-20,Facebook Installs,TT_Meta_7VV_Nov,52,0.0,0,0.0,0.2586,0.0,45,58,0,51,0,47,0,34
-2026-12-20,Facebook Installs,TT_Meta_FVV_Sep,509,0.0,2,98.0,0.1041,0.0139,348,258,0,216,0,186,0,160
+2026-12-20,Facebook Installs,TT_Meta_FVV_Sep,509,0.0,2,98.0,0.1041,0.0185,348,258,0,216,0,186,0,160
 2026-12-20,Facebook Installs,TT_Meta_Purchase_Sep,41,0.0,3,147.0,0.2083,0.0833,36,48,0,41,0,35,0,36
 2026-12-20,Google Ads ACI,Google/10VV/3011,55,1661.3195,0,0.0,0.0702,0.0,35,6,0,4,0,2,0,1
 2026-12-20,Google Ads ACI,Google/3VV_0712,28,318.5622,0,0.0,0.1935,0.0,25,22,0,17,0,19,0,12
@@ -6044,7 +6044,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-20,Untrusted Devices,Invalid Signature,358,0.0,5,295.0,0.1313,0.0,29,20,4,24,2,23,2,1
 2026-12-20,Vivo Affinity,Affinity_Vivo,211,0.0,2,98.0,0.0507,0.0,138,76,0,73,0,66,0,57
 2026-12-20,Xiaomi,Xiaomi,731,0.0,36,4664.0,0.0679,0.0,372,395,0,319,0,312,0,155
-2026-12-20,tuktuki,Facebook,65,0.0,2,69.0,0.1111,0.0,98,108,0,97,0,80,0,74
+2026-12-20,tuktuki,Facebook,65,0.0,2,69.0,0.1111,0.0118,98,108,0,97,0,80,0,74
 2026-12-20,tuktuki,facebook,0,0.0,0,0.0,0.0,0.0,0,2,0,2,0,2,0,2
 2026-12-20,tuktuki,google,79,0.0,0,0.0,0.0531,0.023,115,119,0,104,0,90,0,71
 2026-12-21,Adsflicker Subscription,Subscription_299,6280,0.0,127,17523.0,0.0301,0.0,637,590,284,466,81,401,53,52
@@ -6513,7 +6513,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-24,tuktuki,google,55,0.0,1,49.0,0.075,0.0,77,80,0,77,0,70,0,50
 2026-12-24,tuktuki,notification,0,0.0,0,0.0,0.0,0.0,0,1,0,0,0,0,0,0
 2026-12-24,tuktuki,scan,1,0.0,0,0.0,0.0,0.0,1,1,0,1,0,1,0,1
-2026-12-25,Adsflicker Subscription,Subscription_299,5559,0.0,94,9409.0,0.0381,0.0,649,774,789,576,246,481,155,290
+2026-12-25,Adsflicker Subscription,Subscription_299,5559,0.0,94,9409.0,0.0382,0.0,649,774,789,576,246,481,155,290
 2026-12-25,Adsflicker Subscription,Subscription_299_112218283,0,0.0,0,0.0,0.0,0.0,5,4,0,4,0,3,0,1
 2026-12-25,Adsflicker Subscription,Subscription_299_126SC3TzJOX,0,0.0,0,0.0,0.0,0.0,0,0,0,1,0,1,0,0
 2026-12-25,Adsflicker Subscription,Subscription_299_144FjUdQQ,0,0.0,0,0.0,0.0,0.0,4,4,0,3,0,3,0,1
@@ -6538,12 +6538,12 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-25,Afflix traffic Subscription,Subscription_299,504,0.0,8,842.0,0.0019,0.0,339,487,171,400,50,364,30,200
 2026-12-25,Afflix traffic Subscription,Subscription_299_1,203,0.0,0,0.0,0.0049,0.0,0,0,0,0,0,0,0,0
 2026-12-25,Agami Media,Agami_115,7,0.0,0,0.0,0.125,0.0,5,5,0,6,0,3,0,3
-2026-12-25,Agami Media,Agami_119,258,0.0,1,99.0,0.0737,0.0,189,148,0,135,0,122,0,92
+2026-12-25,Agami Media,Agami_119,258,0.0,1,99.0,0.0772,0.0,189,148,0,135,0,122,0,92
 2026-12-25,Agami Media,Agami_128,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-25,Agami Media,Agami_[Sub_Source_id],1,0.0,0,0.0,0.0,0.0,0,2,0,2,0,1,0,1
 2026-12-25,Ai Markit Partner,SDKOPCOD,0,0.0,0,0.0,0.0,0.0,0,5,0,5,0,5,0,4
 2026-12-25,App Monetize,115_PK_AG03,85,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
-2026-12-25,App Monetize,22624,195,0.0,0,0.0,0.2775,0.0,0,4,0,4,0,3,0,3
+2026-12-25,App Monetize,22624,195,0.0,0,0.0,0.2823,0.0,0,4,0,4,0,3,0,3
 2026-12-25,App Monetize,22629,255,0.0,0,0.0,0.2564,0.0,1,4,0,4,0,4,0,2
 2026-12-25,App Monetize,652_a,0,0.0,0,0.0,0.0,0.0,0,3,0,2,0,3,0,2
 2026-12-25,App Monetize,Aduclick_wings_1218,5712,0.0,0,0.0,0.001,0.0,2,28,0,20,0,15,0,11
@@ -6599,8 +6599,8 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-25,Instagram Installs,Expired Attributions,0,0.0,0,0.0,0.0,0.0,0,1,0,1,0,1,0,0
 2026-12-25,Instagram Installs,RT_TT_Meta_5VV_NoPurchase,0,0.0,0,0.0,0.0,0.0,0,0,0,1,0,1,0,1
 2026-12-25,Instagram Installs,TT_Meta_10VV_ABO,77,0.0,0,0.0,0.1839,0.0,71,82,1,83,0,72,0,49
-2026-12-25,Instagram Installs,TT_Meta_3VV_Sep,350,0.0,1,49.0,0.1282,0.0,299,384,5,321,1,287,1,243
-2026-12-25,Instagram Installs,TT_Meta_5VV_Oct,39,0.0,0,0.0,0.186,0.0,33,59,0,50,0,42,0,31
+2026-12-25,Instagram Installs,TT_Meta_3VV_Sep,350,0.0,1,49.0,0.1308,0.0,299,384,5,321,1,287,1,243
+2026-12-25,Instagram Installs,TT_Meta_5VV_Oct,39,0.0,0,0.0,0.2093,0.0,33,59,0,50,0,42,0,31
 2026-12-25,Instagram Installs,TT_Meta_7VV_Nov,34,0.0,0,0.0,0.1351,0.0,30,47,0,50,0,48,0,32
 2026-12-25,Instagram Installs,TT_Meta_FVV_Sep,296,0.0,2,98.0,0.082,0.0,243,146,3,147,2,129,1,108
 2026-12-25,Instagram Installs,TT_Meta_Purchase_Sep,65,0.0,14,807.0,0.0959,0.0,64,48,0,50,0,43,0,43
@@ -6665,7 +6665,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-26,Afflix traffic Subscription,Subscription_299,465,0.0,5,394.0,0.0,0.0,680,912,180,779,53,736,35,431
 2026-12-26,Afflix traffic Subscription,Subscription_299_1,247,0.0,0,0.0,0.0,0.0,0,2,0,1,0,2,0,1
 2026-12-26,Agami Media,Agami_115,4,0.0,0,0.0,0.0,0.0,4,6,0,4,0,3,0,2
-2026-12-26,Agami Media,Agami_119,250,0.0,1,99.0,0.0,0.0,173,144,0,109,0,98,0,74
+2026-12-26,Agami Media,Agami_119,250,0.0,1,99.0,0.0099,0.0,173,144,0,109,0,98,0,74
 2026-12-26,Agami Media,Agami_128,7,0.0,0,0.0,0.0,0.0,3,0,0,1,0,1,0,1
 2026-12-26,Agami Media,Agami_144,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-26,Agami Media,Agami_[Sub_Source_id],0,0.0,0,0.0,0.0,0.0,0,3,0,3,0,3,0,2
@@ -6726,7 +6726,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-26,Instagram Installs,TT_Meta_3VV_Sep,319,0.0,0,0.0,0.0488,0.0,267,307,4,261,1,228,1,199
 2026-12-26,Instagram Installs,TT_Meta_5VV_Oct,31,0.0,0,0.0,0.0,0.0,28,62,0,51,0,45,0,39
 2026-12-26,Instagram Installs,TT_Meta_7VV_Nov,31,0.0,0,0.0,0.0769,0.0,29,43,0,41,0,34,0,27
-2026-12-26,Instagram Installs,TT_Meta_FVV_Sep,358,0.0,1,99.0,0.0237,0.0,290,212,8,185,3,167,2,126
+2026-12-26,Instagram Installs,TT_Meta_FVV_Sep,358,0.0,1,99.0,0.0355,0.0,290,212,8,185,3,167,2,126
 2026-12-26,Instagram Installs,TT_Meta_Purchase_Sep,61,0.0,7,314.0,0.0256,0.0,54,45,0,57,0,49,0,41
 2026-12-26,Oppo Affinity,OppoAffinity,1,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
 2026-12-26,Oppo Affinity,Oppo_Affinity,0,0.0,0,0.0,0.0,0.0,2,1,0,1,0,0,0,0
@@ -6734,10 +6734,10 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-26,Oppo India OEM,oppocd,392,0.0,2,98.0,0.0323,0.0,262,224,0,207,0,177,0,150
 2026-12-26,Oppo India OEM,unknown,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-26,Organic,unknown,610,0.0,10,790.0,0.0,0.0,317,276,434,182,115,143,71,98
-2026-12-26,Performance Launchpad,Tuktuki_PL,894,0.0,7,343.0,0.0178,0.0,283,309,0,284,0,236,0,209
+2026-12-26,Performance Launchpad,Tuktuki_PL,894,0.0,7,343.0,0.0195,0.0,283,309,0,284,0,236,0,209
 2026-12-26,Popbrain,Creators_App Install,15,0.0,0,0.0,0.0,0.0,7,0,1,0,0,0,0,1
 2026-12-26,Popbrain,InAppAds_Tuktuki_,2,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
-2026-12-26,Sharechat,Broad_2412,59,0.0,2,148.0,0.0,0.0,54,33,0,30,0,24,0,26
+2026-12-26,Sharechat,Broad_2412,59,0.0,2,148.0,0.0286,0.0,54,33,0,30,0,24,0,26
 2026-12-26,Sharechat,TT/DT/Int/2min,0,0.0,0,0.0,0.0,0.0,0,1,0,0,0,0,0,0
 2026-12-26,Sharechat,TT/DT/Int/30sec,5,0.0,0,0.0,0.0,0.0,3,2,0,1,0,1,0,2
 2026-12-26,Sharechat,TT/Deva/Int/30sec,5,0.0,0,0.0,0.0,0.0,6,6,0,8,0,3,0,3
@@ -6758,85 +6758,86 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2026-12-26,tuktuki,google,13,0.0,0,0.0,0.0667,0.0,12,54,0,32,0,23,0,20
 2026-12-26,tuktuki,scan,0,0.0,0,0.0,0.0,0.0,0,1,0,1,0,1,0,1
 2026-12-26,tuktuki_trailer,unknown,0,0.0,0,0.0,0.0,0.0,0,1,0,1,0,1,0,1
-2026-12-27,Adsflicker Subscription,Subscription_299,3201,0.0,58,5795.0,0.0,0.0,385,304,196,226,47,203,28,106
-2026-12-27,Afflix traffic CPI,hdch_12s,27,0.0,0,0.0,0.0,0.0,19,14,32,9,8,5,5,4
-2026-12-27,Afflix traffic Subscription,Subscription_299,250,0.0,1,49.0,0.0,0.0,12,13,22,6,5,5,4,3
-2026-12-27,Afflix traffic Subscription,Subscription_299_1,101,0.0,0,0.0,0.0,0.0,1,1,0,0,0,0,0,0
+2026-12-27,Adsflicker Subscription,Subscription_299,3263,0.0,58,5795.0,0.0,0.0,386,306,197,226,48,204,29,107
+2026-12-27,Afflix traffic CPI,hdch_12s,27,0.0,0,0.0,0.0,0.0,19,14,32,9,9,5,5,4
+2026-12-27,Afflix traffic Subscription,Subscription_299,251,0.0,1,49.0,0.0,0.0,12,13,22,6,5,5,4,3
+2026-12-27,Afflix traffic Subscription,Subscription_299_1,102,0.0,0,0.0,0.0,0.0,1,1,0,0,0,0,0,0
 2026-12-27,Agami Media,Agami_115,1,0.0,0,0.0,0.0,0.0,1,1,0,0,0,0,0,0
-2026-12-27,Agami Media,Agami_119,52,0.0,0,0.0,0.0,0.0,45,21,0,18,0,14,0,18
+2026-12-27,Agami Media,Agami_119,62,0.0,0,0.0,0.0,0.0,50,23,0,22,0,18,0,19
 2026-12-27,Agami Media,Agami_128,1,0.0,0,0.0,0.0,0.0,1,0,0,0,0,1,0,0
 2026-12-27,Agami Media,Agami_[Sub_Source_id],0,0.0,0,0.0,0.0,0.0,0,1,0,0,0,0,0,0
 2026-12-27,Ai Markit Partner,SDKOPCOD,0,0.0,0,0.0,0.0,0.0,0,3,0,3,0,2,0,2
-2026-12-27,App Monetize,115_PK_AG03,96,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
-2026-12-27,App Monetize,22624,94,0.0,0,0.0,0.0,0.0,0,1,0,1,0,1,0,1
+2026-12-27,App Monetize,115_PK_AG03,97,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
+2026-12-27,App Monetize,22624,95,0.0,0,0.0,0.0,0.0,0,1,0,1,0,1,0,1
 2026-12-27,App Monetize,22629,12,0.0,0,0.0,0.0,0.0,2,1,0,0,0,0,0,1
-2026-12-27,App Monetize,Aduclick_wings_1218,3004,0.0,0,0.0,0.0,0.0,1,7,0,10,0,7,0,4
+2026-12-27,App Monetize,652,1,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
+2026-12-27,App Monetize,Aduclick_wings_1218,3040,0.0,0,0.0,0.0,0.0,1,7,0,10,0,7,0,4
 2026-12-27,App Monetize,banner_IN_20261226,9,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,App Monetize,banner_IN_20261227,14,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,App Monetize,interstitial_IN_20261226,2,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
-2026-12-27,App Monetize,interstitial_IN_20261227,10,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+2026-12-27,App Monetize,interstitial_IN_20261227,11,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,App Monetize,native_IN_20261226,2,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,App Monetize,native_IN_20261227,14,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
-2026-12-27,App Monetize,porvsj,253,0.0,0,0.0,0.0,0.0,1,2,0,2,0,1,0,1
+2026-12-27,App Monetize,porvsj,259,0.0,0,0.0,0.0,0.0,1,2,0,2,0,1,0,1
 2026-12-27,App Monetize,video_IN_20261222,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,App Monetize,video_IN_20261223,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,App Monetize,video_IN_20261226,12,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
-2026-12-27,App Monetize,video_IN_20261227,15,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+2026-12-27,App Monetize,video_IN_20261227,16,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,Click2Commission,AY_BT,2,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
-2026-12-27,Click2Commission,C2C_1218,47,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
-2026-12-27,Click2Commission,owa9wgi1,13,0.0,0,0.0,0.0,0.0,0,2,0,1,0,1,0,1
-2026-12-27,Click2Commission,unknown,39,0.0,0,0.0,0.0,0.0,26,19,41,8,7,5,2,0
+2026-12-27,Click2Commission,C2C_1218,48,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+2026-12-27,Click2Commission,owa9wgi1,15,0.0,0,0.0,0.0,0.0,0,2,0,1,0,1,0,1
+2026-12-27,Click2Commission,unknown,42,0.0,0,0.0,0.0,0.0,27,24,46,11,10,6,3,0
 2026-12-27,Facebook Installs,Expired Attributions,0,0.0,0,0.0,0.0,0.0,0,2,0,1,0,1,0,0
-2026-12-27,Facebook Installs,TT_Meta_10VV_ABO,33,0.0,2,148.0,0.0,0.0,30,35,0,35,0,33,0,25
-2026-12-27,Facebook Installs,TT_Meta_3VV_Sep,122,0.0,1,49.0,0.0,0.0,100,115,2,93,0,78,0,70
-2026-12-27,Facebook Installs,TT_Meta_5VV_Oct,16,0.0,0,0.0,0.0,0.0,15,18,0,16,0,16,0,11
-2026-12-27,Facebook Installs,TT_Meta_7VV_Nov,33,0.0,0,0.0,0.0,0.0,27,25,0,22,0,18,0,15
-2026-12-27,Facebook Installs,TT_Meta_FVV_Sep,174,0.0,1,49.0,0.0,0.0,138,95,2,76,1,71,0,51
-2026-12-27,Facebook Installs,TT_Meta_Purchase_Sep,15,0.0,1,99.0,0.0,0.0,12,7,0,5,0,3,0,5
+2026-12-27,Facebook Installs,TT_Meta_10VV_ABO,34,0.0,2,148.0,0.0,0.0,30,36,0,35,0,33,0,26
+2026-12-27,Facebook Installs,TT_Meta_3VV_Sep,126,0.0,1,49.0,0.0,0.0,105,119,2,100,0,83,0,75
+2026-12-27,Facebook Installs,TT_Meta_5VV_Oct,16,0.0,0,0.0,0.0,0.0,15,18,0,17,0,16,0,11
+2026-12-27,Facebook Installs,TT_Meta_7VV_Nov,33,0.0,0,0.0,0.0,0.0,27,28,0,23,0,19,0,16
+2026-12-27,Facebook Installs,TT_Meta_FVV_Sep,180,0.0,1,49.0,0.0,0.0,140,99,2,80,1,74,0,52
+2026-12-27,Facebook Installs,TT_Meta_Purchase_Sep,15,0.0,1,99.0,0.0,0.0,12,8,0,5,0,3,0,5
 2026-12-27,Google Ads ACI,Google/10VV/3011,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
-2026-12-27,Google Ads ACI,Google/3VV_0712,26,0.0,0,0.0,0.0,0.0,23,57,0,40,0,20,0,10
-2026-12-27,Google Ads ACI,Google/5VV_0712,47,0.0,0,0.0,0.0,0.0,40,40,0,33,0,29,0,21
-2026-12-27,Google Ads ACI,Google/5VV_7VV/1611,17,0.0,0,0.0,0.0,0.0,14,18,0,13,0,8,0,7
-2026-12-27,Google Ads ACI,Google/7VV_0712,24,0.0,0,0.0,0.0,0.0,24,20,0,14,0,12,0,8
-2026-12-27,Google Ads ACI,Google/FVV_0712,49,0.0,0,0.0,0.0,0.0,34,16,0,18,0,14,0,13
-2026-12-27,Google Ads ACI,Google/FVV_3VV_Sub/2809,43,0.0,1,49.0,0.0,0.0,37,48,0,38,0,29,0,21
+2026-12-27,Google Ads ACI,Google/3VV_0712,26,0.0,0,0.0,0.0,0.0,24,59,0,41,0,20,0,11
+2026-12-27,Google Ads ACI,Google/5VV_0712,48,0.0,0,0.0,0.0,0.0,42,46,0,37,0,31,0,22
+2026-12-27,Google Ads ACI,Google/5VV_7VV/1611,16,0.0,0,0.0,0.0,0.0,14,18,0,13,0,9,0,8
+2026-12-27,Google Ads ACI,Google/7VV_0712,25,0.0,0,0.0,0.0,0.0,25,20,0,14,0,12,0,8
+2026-12-27,Google Ads ACI,Google/FVV_0712,50,0.0,0,0.0,0.0,0.0,35,17,0,18,0,14,0,14
+2026-12-27,Google Ads ACI,Google/FVV_3VV_Sub/2809,45,0.0,1,49.0,0.0,0.0,37,50,0,38,0,30,0,22
 2026-12-27,Google Ads ACI,LS - Andriod App installation - India - In Market,0,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
-2026-12-27,Google Ads ACI,TT/Google/App Install,0,0.0,0,0.0,0.0,0.0,0,2,0,1,0,2,0,0
+2026-12-27,Google Ads ACI,TT/Google/App Install,0,0.0,0,0.0,0.0,0.0,0,2,0,1,0,2,0,1
 2026-12-27,Google Organic Search,hindi micro drama app,1,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
 2026-12-27,Google Organic Search,tuktuki app,1,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,1
 2026-12-27,Influencer,Rachit_Meri_Shaadi_Karwao,0,0.0,0,0.0,0.0,0.0,0,0,0,1,0,0,0,0
 2026-12-27,Influencer,VP_2,0,0.0,0,0.0,0.0,0.0,0,2,0,3,0,0,0,0
 2026-12-27,Influencer,VP_3,41,0.0,0,0.0,0.0,0.0,26,21,42,13,13,10,9,6
-2026-12-27,Influencer,VP_4,103,0.0,0,0.0,0.0,0.0,67,51,0,44,0,33,0,26
-2026-12-27,Influencer,VP_6,369,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
+2026-12-27,Influencer,VP_4,106,0.0,0,0.0,0.0,0.0,70,54,0,46,0,36,0,30
+2026-12-27,Influencer,VP_6,371,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,Instagram Installs,Expired Attributions,0,0.0,0,0.0,0.0,0.0,0,2,0,2,0,1,0,1
-2026-12-27,Instagram Installs,TT_Meta_10VV_ABO,27,0.0,0,0.0,0.0,0.0,21,28,0,25,0,21,0,15
-2026-12-27,Instagram Installs,TT_Meta_3VV_Sep,150,0.0,0,0.0,0.0,0.0,125,121,0,116,0,102,0,89
+2026-12-27,Instagram Installs,TT_Meta_10VV_ABO,28,0.0,0,0.0,0.0,0.0,21,30,0,27,0,22,0,15
+2026-12-27,Instagram Installs,TT_Meta_3VV_Sep,156,0.0,0,0.0,0.0,0.0,128,122,0,119,0,103,0,90
 2026-12-27,Instagram Installs,TT_Meta_5VV_Oct,13,0.0,0,0.0,0.0,0.0,11,15,0,14,0,9,0,10
-2026-12-27,Instagram Installs,TT_Meta_7VV_Nov,8,0.0,0,0.0,0.0,0.0,8,12,0,14,0,13,0,11
-2026-12-27,Instagram Installs,TT_Meta_FVV_Sep,156,0.0,1,49.0,0.0,0.0,129,92,3,84,1,72,0,60
-2026-12-27,Instagram Installs,TT_Meta_Purchase_Sep,39,0.0,5,245.0,0.0,0.0,36,16,0,14,0,15,0,12
+2026-12-27,Instagram Installs,TT_Meta_7VV_Nov,10,0.0,0,0.0,0.0,0.0,10,13,0,15,0,13,0,11
+2026-12-27,Instagram Installs,TT_Meta_FVV_Sep,157,0.0,1,49.0,0.0,0.0,131,96,3,91,1,77,0,62
+2026-12-27,Instagram Installs,TT_Meta_Purchase_Sep,40,0.0,5,245.0,0.0,0.0,37,17,0,15,0,15,0,12
 2026-12-27,Oppo India OEM,oppo,6,0.0,0,0.0,0.0,0.0,4,1,0,1,0,1,0,1
-2026-12-27,Oppo India OEM,oppocd,178,0.0,3,197.0,0.0,0.0,122,97,0,82,0,72,0,70
-2026-12-27,Organic,unknown,251,0.0,0,0.0,0.0,0.0,126,86,168,49,40,37,21,19
-2026-12-27,Performance Launchpad,Tuktuki_PL,402,0.0,2,98.0,0.0,0.0,104,119,0,96,0,72,0,66
+2026-12-27,Oppo India OEM,oppocd,182,0.0,3,197.0,0.0,0.0,126,101,0,87,0,73,0,70
+2026-12-27,Organic,unknown,262,0.0,0,0.0,0.0,0.0,131,88,170,51,41,39,22,19
+2026-12-27,Performance Launchpad,Tuktuki_PL,426,0.0,2,98.0,0.0,0.0,112,134,0,110,0,81,0,72
 2026-12-27,Popbrain,Creators_App Install,3,0.0,0,0.0,0.0,0.0,2,0,0,0,0,0,0,0
-2026-12-27,Sharechat,Broad_2412,6,0.0,0,0.0,0.0,0.0,7,5,0,5,0,5,0,6
+2026-12-27,Sharechat,Broad_2412,6,0.0,0,0.0,0.0,0.0,7,6,0,5,0,5,0,6
 2026-12-27,Sharechat,TT/DT/Int/30sec,1,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
 2026-12-27,Sharechat,TT/Deva/Int/30sec,0,0.0,0,0.0,0.0,0.0,0,1,0,1,0,2,0,2
 2026-12-27,Sharechat,TT/HBBM/Int/2min,1,0.0,0,0.0,0.0,0.0,2,2,0,0,0,0,0,0
-2026-12-27,Sharechat,TT/Hisaab_Barabar/Int/30sec,0,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
+2026-12-27,Sharechat,TT/Hisaab_Barabar/Int/30sec,0,0.0,0,0.0,0.0,0.0,1,0,0,1,0,1,0,0
 2026-12-27,Sharechat,TT/Sharechat/DT/30sec/Broad,3,0.0,0,0.0,0.0,0.0,2,1,0,1,0,1,0,1
 2026-12-27,Sharechat,TT_Sharechat/Moj_20s_Sep,1,0.0,0,0.0,0.0,0.0,2,5,0,4,0,3,0,3
-2026-12-27,Sharechat,TT_Sharechat/Moj_30s_Sep,2,0.0,0,0.0,0.0,0.0,2,4,0,4,0,3,0,3
-2026-12-27,Snapchat Installs,TT/App_Install/0312,19,0.0,1,49.0,0.0,0.0,14,15,0,12,0,9,0,10
+2026-12-27,Sharechat,TT_Sharechat/Moj_30s_Sep,2,0.0,0,0.0,0.0,0.0,2,5,0,4,0,3,0,3
+2026-12-27,Snapchat Installs,TT/App_Install/0312,19,0.0,1,49.0,0.0,0.0,14,15,0,13,0,9,0,10
 2026-12-27,Social Media,IG_Show,4,0.0,0,0.0,0.0,0.0,3,1,0,2,0,1,0,1
 2026-12-27,Social Media,IG_Shows,2,0.0,0,0.0,0.0,0.0,3,10,0,5,0,3,0,4
 2026-12-27,Social Media,Instagram,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
 2026-12-27,Transsion Holdings,transsion_pai,13,0.0,0,0.0,0.0,0.0,2,0,0,0,0,0,0,0
-2026-12-27,Untrusted Devices,Invalid Signature,186,0.0,16,637.0,0.0,0.0,29,15,5,6,0,8,0,4
-2026-12-27,Vivo Affinity,Affinity_Vivo,85,0.0,0,0.0,0.0,0.0,58,45,0,49,0,48,0,33
-2026-12-27,Xiaomi,Xiaomi,1048,0.0,66,6135.0,0.0,0.0,334,285,0,243,0,222,0,133
-2026-12-27,tuktuki,Facebook,8,0.0,0,0.0,0.0,0.0,8,28,0,19,0,16,0,12
-2026-12-27,tuktuki,google,10,0.0,0,0.0,0.0,0.0,7,17,0,15,0,15,0,9
+2026-12-27,Untrusted Devices,Invalid Signature,193,0.0,17,637.0,0.0,0.0,30,15,5,6,0,8,0,4
+2026-12-27,Vivo Affinity,Affinity_Vivo,88,0.0,0,0.0,0.0,0.0,59,46,0,49,0,48,0,34
+2026-12-27,Xiaomi,Xiaomi,1050,0.0,66,6135.0,0.0,0.0,335,286,0,245,0,223,0,134
+2026-12-27,tuktuki,Facebook,9,0.0,0,0.0,0.0,0.0,9,28,0,19,0,16,0,12
+2026-12-27,tuktuki,google,10,0.0,0,0.0,0.0,0.0,7,18,0,16,0,15,0,10
 2026-12-27,tuktuki,notification,0,0.0,0,0.0,0.0,0.0,0,1,0,0,0,0,0,0
