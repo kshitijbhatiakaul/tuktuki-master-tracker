@@ -1,11 +1,11 @@
-Run 2026-12-28 16:30 IST  (push)
+Run 2026-12-28 17:34 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,320,056 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 748,050 bytes
 Tuktuki Business Performance Tracker.xlsx: 37,743 bytes
-TukTuki_Influencer_Dashboard.xlsx: 148,847 bytes
+TukTuki_Influencer_Dashboard.xlsx: 148,758 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
 
@@ -54,10 +54,10 @@ instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
 data/creators/data.json updated
 
 == ga
-ga_daily.csv: 39 days
+ga_daily.csv: 40 days
 ga_dims.json: 121 rows
 ga_monthly.json: 15 months
-ga_breakdowns.json: 952 rows
+ga_breakdowns.json: 951 rows
 
 == export
 ig_06 About 30 rows 1 tables 0 charts
@@ -76,7 +76,7 @@ infl_07 Dec Casting Probables 19 rows 1 tables 0 charts
 infl_08 January 2027 13 rows 1 tables 0 charts
 infl_09 Promotions 17 rows 1 tables 0 charts
 infl_10 Review 54 rows 1 tables 0 charts
-infl_11 Sheet2 2 rows 1 tables 0 charts
+infl_11 Sheet2 6 rows 1 tables 0 charts
 infl_12 Review Pages 43 rows 1 tables 0 charts
 infl_13 CPI-Direct 4 rows 1 tables 0 charts
 infl_14 Barter 16 rows 1 tables 0 charts
@@ -91,4 +91,4 @@ META_TOKEN not set - Instagram left as in the workbook
 YouTube: 990 videos refreshed, 8 new
 
 == sources
-sources: {'adjust': '2026-12-27', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-28', 'ga': '2026-12-25', 'ig': '2026-12-27', 'oem': '2026-12-27', 'yt': '2026-12-27'}
+sources: {'adjust': '2026-12-27', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-28', 'ga': '2026-12-26', 'ig': '2026-12-27', 'oem': '2026-12-27', 'yt': '2026-12-27'}
