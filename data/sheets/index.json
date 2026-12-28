@@ -187,7 +187,7 @@
   "id": "biz_00",
   "book": "biz",
   "title": "Business Performance",
-  "rows": 341,
+  "rows": 69,
   "tables": 12,
   "charts": 0
  },
@@ -213,6 +213,14 @@
   "title": "Brand Partnerships",
   "rows": 6,
   "tables": 2,
+  "charts": 0
+ },
+ {
+  "id": "biz_06",
+  "book": "biz",
+  "title": "Revert",
+  "rows": 43,
+  "tables": 1,
   "charts": 0
  },
  {
