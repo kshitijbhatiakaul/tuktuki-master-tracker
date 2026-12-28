@@ -31,7 +31,7 @@ month,channel,installs,purchase count_events,purchase count_d0_conversions_cohor
 2026-11,Organic,6821,29,19,21,1408.0,1,2816.0
 2026-11,ShareChat,1927,8,4,6,375.0,0,750.0
 2026-11,Social Media,1461,33,32,32,2183.0,0,4366.0
-2026-11,Untrusted Devices,16,0,0,0,0.0,0,0.0
+2026-11,Untrusted Devices,17,0,0,0,0.0,0,0.0
 2026-11,Vivo 国际 | Vivo Global,1651,24,24,24,777.0,0,1554.0
 2026-11,Xiaomi Global,982,6,6,6,228.0,0,456.0
 2026-11,tuktuki,2797,12,11,12,407.0,0,814.0
@@ -52,7 +52,7 @@ month,channel,installs,purchase count_events,purchase count_d0_conversions_cohor
 2026-12,Influencer,7191,36,28,39,2765.0,0,5728.0
 2026-12,OPPO国际 | OPPO Global,3,0,0,0,0.0,0,0.0
 2026-12,Oppo India OEM,7233,56,55,55,2654.0,0,5308.0
-2026-12,Organic,10256,184,153,187,20220.0,0,41837.0
+2026-12,Organic,10257,184,153,189,20220.0,0,41837.0
 2026-12,Performance Launchpad,14777,49,49,49,2714.0,0,5428.0
 2026-12,Popbrain,1458,0,0,0,0.0,0,0.0
 2026-12,ShareChat,2168,12,11,11,640.0,0,1280.0
@@ -61,6 +61,6 @@ month,channel,installs,purchase count_events,purchase count_d0_conversions_cohor
 2026-12,Transsion Holdings,841,0,0,0,0.0,0,0.0
 2026-12,Untrusted Devices,3900,179,173,179,11088.0,0,28197.0
 2026-12,Vivo 国际 | Vivo Global,2981,28,26,27,1284.0,0,2568.0
-2026-12,Xiaomi Global,15640,701,557,716,69498.0,0,139249.0
+2026-12,Xiaomi Global,15641,701,557,716,69498.0,0,139249.0
 2026-12,YouTube,17,3,0,2,147.0,0,294.0
 2026-12,tuktuki,2794,33,32,32,2401.0,0,4802.0
