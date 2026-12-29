@@ -1338,7 +1338,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-22,Agami Media,259,195,67,64,47,35
 2026-12-22,App Monetize,7054,4,12,10,9,9
 2026-12-22,Click2Commission,600,134,86,63,53,42
-2026-12-22,Facebook,1810,1417,666,615,552,508
+2026-12-22,Facebook,1811,1417,666,615,552,508
 2026-12-22,Google Ads,279,221,152,146,117,108
 2026-12-22,Google Organic Search,1,1,0,1,1,1
 2026-12-22,Influencer,722,38,17,15,13,11
@@ -1363,8 +1363,8 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-23,Agami Media,271,186,80,76,63,55
 2026-12-23,App Monetize,7029,8,14,14,12,11
 2026-12-23,Click2Commission,492,146,93,72,57,36
-2026-12-23,Facebook,1842,1456,718,637,596,528
-2026-12-23,Google Ads,236,191,124,114,98,83
+2026-12-23,Facebook,1843,1456,718,637,596,528
+2026-12-23,Google Ads,237,191,124,114,98,83
 2026-12-23,Google Organic Search,8,7,2,3,2,2
 2026-12-23,Influencer,731,44,21,22,23,16
 2026-12-23,Oppo India OEM,287,182,91,80,74,62
@@ -1462,7 +1462,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-27,Influencer,1037,259,132,113,95,69
 2026-12-27,Oppo India OEM,466,301,132,112,115,102
 2026-12-27,Organic,522,264,151,90,71,39
-2026-12-27,Performance Launchpad,899,283,166,157,135,114
+2026-12-27,Performance Launchpad,900,283,166,157,135,114
 2026-12-27,Popbrain,8,3,0,0,0,0
 2026-12-27,ShareChat,21,18,11,8,9,8
 2026-12-27,Snapchat,32,25,13,10,10,7
@@ -1472,14 +1472,14 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-27,Vivo 国际 | Vivo Global,203,152,78,77,77,59
 2026-12-27,Xiaomi Global,1083,379,295,250,244,141
 2026-12-27,tuktuki,46,45,55,46,35,28
-2026-12-28,Adsflicker,5943,581,478,356,310,174
+2026-12-28,Adsflicker,5943,582,479,358,311,174
 2026-12-28,Advishwa,22,16,12,4,4,2
 2026-12-28,Afflix Traffic,1316,246,195,156,119,66
 2026-12-28,Afflix traffic CPI,72,49,39,23,15,7
 2026-12-28,Agami Media,288,176,79,76,63,50
 2026-12-28,App Monetize,2922,16,17,19,16,15
 2026-12-28,Click2Commission,175,71,57,36,22,14
-2026-12-28,Facebook,2279,1853,829,792,724,652
+2026-12-28,Facebook,2279,1853,830,792,727,653
 2026-12-28,Google Ads,508,395,237,200,170,154
 2026-12-28,Google Organic Search,5,4,2,2,2,1
 2026-12-28,Influencer,1460,303,171,124,115,87
@@ -1488,7 +1488,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-28,Organic,493,113,46,32,23,19
 2026-12-28,Performance Launchpad,929,287,195,171,165,148
 2026-12-28,Popbrain,15,9,1,1,0,0
-2026-12-28,ShareChat,143,118,55,43,37,35
+2026-12-28,ShareChat,143,118,55,43,38,35
 2026-12-28,Snapchat,30,25,12,11,13,9
 2026-12-28,Social Media,48,62,26,31,31,25
 2026-12-28,Transsion Holdings,54,11,0,0,0,0
@@ -1496,3 +1496,29 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-28,Vivo 国际 | Vivo Global,89,58,27,21,20,17
 2026-12-28,Xiaomi Global,1097,360,281,241,224,149
 2026-12-28,tuktuki,147,207,142,126,115,103
+2026-12-29,Adsflicker,4984,609,476,323,283,164
+2026-12-29,Advishwa,2,0,0,0,0,0
+2026-12-29,Afflix Traffic,1476,286,238,189,163,94
+2026-12-29,Afflix traffic CPI,45,31,19,14,9,4
+2026-12-29,Agami Media,282,175,73,67,59,56
+2026-12-29,App Monetize,976,1,11,10,9,8
+2026-12-29,Appnext,27,19,10,9,10,6
+2026-12-29,Click2Commission,114,84,57,31,26,14
+2026-12-29,Facebook,1988,1489,698,648,600,511
+2026-12-29,Google Ads,465,354,172,157,136,127
+2026-12-29,Google Organic Search,2,2,1,1,0,0
+2026-12-29,Influencer,1662,590,258,212,187,156
+2026-12-29,Lead Genetics,656,1,2,2,1,0
+2026-12-29,Oppo India OEM,413,269,114,116,110,98
+2026-12-29,Organic,334,91,49,30,25,14
+2026-12-29,Performance Launchpad,862,274,151,139,129,110
+2026-12-29,Popbrain,14,9,3,3,1,1
+2026-12-29,Prodflicks,804,0,2,1,1,1
+2026-12-29,ShareChat,145,128,58,52,39,30
+2026-12-29,Snapchat,37,30,16,9,6,6
+2026-12-29,Social Media,37,59,35,31,34,26
+2026-12-29,Transsion Holdings,54,10,0,0,0,0
+2026-12-29,Untrusted Devices,282,46,35,24,20,6
+2026-12-29,Vivo 国际 | Vivo Global,11,2,0,0,0,0
+2026-12-29,Xiaomi Global,1111,351,280,220,197,116
+2026-12-29,tuktuki,201,261,156,129,116,109
