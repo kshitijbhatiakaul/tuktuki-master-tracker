@@ -798,7 +798,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-16,Organic,222,49,16,15,12,0
 2026-11-16,ShareChat,93,78,24,21,18,0
 2026-11-16,Social Media,47,46,16,20,25,0
-2026-11-16,Untrusted Devices,1,0,0,0,0,0
+2026-11-16,Untrusted Devices,2,0,0,0,0,0
 2026-11-16,tuktuki,91,83,30,26,26,0
 2026-11-17,Facebook,1845,1477,649,623,611,7
 2026-11-17,Google Ads,57,43,15,14,14,0
@@ -850,7 +850,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-22,Google Ads,108,90,46,38,39,33
 2026-11-22,Google Organic Search,2,1,0,0,0,0
 2026-11-22,Influencer,408,299,134,119,123,110
-2026-11-22,Organic,225,41,4,5,9,11
+2026-11-22,Organic,226,41,4,5,9,11
 2026-11-22,ShareChat,91,70,26,19,20,15
 2026-11-22,Social Media,57,50,33,30,28,23
 2026-11-22,Vivo 国际 | Vivo Global,8,8,5,5,4,4
@@ -1456,7 +1456,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-27,Agami Media,285,188,85,82,75,67
 2026-12-27,App Monetize,6857,9,12,13,11,8
 2026-12-27,Click2Commission,290,69,48,33,26,7
-2026-12-27,Facebook,2006,1644,794,733,683,618
+2026-12-27,Facebook,2007,1644,794,733,683,618
 2026-12-27,Google Ads,460,363,210,186,162,132
 2026-12-27,Google Organic Search,3,1,0,1,1,1
 2026-12-27,Influencer,1037,259,132,113,95,69
@@ -1472,19 +1472,19 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-27,Vivo 国际 | Vivo Global,203,152,78,77,77,59
 2026-12-27,Xiaomi Global,1083,379,295,250,244,141
 2026-12-27,tuktuki,46,45,55,46,35,28
-2026-12-28,Adsflicker,5943,581,477,356,309,174
+2026-12-28,Adsflicker,5943,581,477,356,310,174
 2026-12-28,Advishwa,22,16,12,4,4,2
-2026-12-28,Afflix Traffic,1316,245,194,156,119,66
-2026-12-28,Afflix traffic CPI,72,49,39,21,14,7
+2026-12-28,Afflix Traffic,1316,246,195,156,119,66
+2026-12-28,Afflix traffic CPI,72,49,39,23,15,7
 2026-12-28,Agami Media,288,176,79,76,63,50
 2026-12-28,App Monetize,2922,16,17,19,16,15
 2026-12-28,Click2Commission,175,69,54,33,19,12
-2026-12-28,Facebook,2279,1853,828,791,722,651
+2026-12-28,Facebook,2279,1853,829,792,723,652
 2026-12-28,Google Ads,508,395,237,200,170,154
 2026-12-28,Google Organic Search,5,4,2,2,2,1
-2026-12-28,Influencer,1460,302,168,123,114,87
+2026-12-28,Influencer,1460,303,169,123,115,87
 2026-12-28,OPPO国际 | OPPO Global,3,0,0,0,0,0
-2026-12-28,Oppo India OEM,535,333,155,148,137,120
+2026-12-28,Oppo India OEM,536,333,155,149,138,120
 2026-12-28,Organic,493,113,46,32,23,19
 2026-12-28,Performance Launchpad,929,287,195,171,165,148
 2026-12-28,Popbrain,15,9,1,1,0,0
