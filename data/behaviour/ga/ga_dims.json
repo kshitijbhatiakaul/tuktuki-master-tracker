@@ -401,19 +401,19 @@
 },
 {
 "dim": "country",
-"value": "Germany",
-"users": 50,
-"new_users": 16,
-"sessions": 43,
-"minutes_per_user": 6.6
-},
-{
-"dim": "country",
 "value": "United Kingdom",
 "users": 50,
 "new_users": 22,
 "sessions": 68,
 "minutes_per_user": 8.8
+},
+{
+"dim": "country",
+"value": "Germany",
+"users": 50,
+"new_users": 16,
+"sessions": 43,
+"minutes_per_user": 6.6
 },
 {
 "dim": "country",
@@ -633,11 +633,11 @@
 },
 {
 "dim": "language",
-"value": "fr-fr",
+"value": "en-ae",
 "users": 57,
-"new_users": 6,
-"sessions": 113,
-"minutes_per_user": 3.3
+"new_users": 40,
+"sessions": 72,
+"minutes_per_user": 10.8
 },
 {
 "dim": "os_version",
