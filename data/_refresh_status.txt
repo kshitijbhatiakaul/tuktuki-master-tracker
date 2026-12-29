@@ -1,10 +1,10 @@
-Run 2026-12-29 08:29 IST  (push)
+Run 2026-12-29 10:29 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,354,467 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 748,050 bytes
-Tuktuki Business Performance Tracker.xlsx: 45,825 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 754,712 bytes
+Tuktuki Business Performance Tracker.xlsx: 45,831 bytes
 TukTuki_Influencer_Dashboard.xlsx: 148,758 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -22,14 +22,14 @@ Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-28 (status full )
-{"rows": 879, "with_insights": 879, "frozen": 824, "youtube": {"yt_videos": 996, "yt_shorts": 714, "yt_with_retention": 970, "yt_frozen": 644}, "out": "/tmp/igp/out.xlsx"}
+Instagram data saved on 2026-12-29 (status full )
+{"rows": 884, "with_insights": 884, "frozen": 829, "youtube": {"yt_videos": 1010, "yt_shorts": 722, "yt_with_retention": 978, "yt_frozen": 762}, "out": "/tmp/igp/out.xlsx"}
 Instagram workbook rebuilt from the pipeline files
 
 == rzp
 /home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   since = (datetime.datetime.utcnow() - datetime.timedelta(days=21)).strftime("%Y-%m-%dT00:00:00Z")
-rzp.json: 21 days, latest 2026-12-27 = 4107.0
+rzp.json: 22 days, latest 2026-12-28 = 4270.0
 
 == adjust
 behaviour/daily.csv: 449 rows, 2025-10-06 to 2026-12-28
@@ -51,6 +51,7 @@ oem/oem_daily.csv: 778 rows, 2026-12-01 to 2026-12-28
 sheet: 22 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
+data/creators/data.json updated
 
 == ga
 ga_daily.csv: 40 days
@@ -87,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 996 videos refreshed, 14 new
+YouTube: 996 videos refreshed, 0 new
 
 == sources
-sources: {'adjust': '2026-12-28', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-29', 'ga': '2026-12-26', 'ig': '2026-12-27', 'oem': '2026-12-28', 'yt': '2026-12-28'}
+sources: {'adjust': '2026-12-28', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-29', 'ga': '2026-12-26', 'ig': '2026-12-28', 'oem': '2026-12-28', 'yt': '2026-12-28'}
