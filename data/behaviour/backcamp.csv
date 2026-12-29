@@ -126,11 +126,11 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-08,Auto Branding,Poster - QR,0,2,0
 2026-08,DipakFacebook,Influencer,0,1,0
 2026-08,Dushyant_Viral_Zindagi,Influencer,1,3,0
-2026-08,Expired Attributions,Facebook,42,1,1
+2026-08,Expired Attributions,Facebook,42,3,1
 2026-08,Facebook,tuktuki,8,183,2
 2026-08,Harshal_Facebook,Influencer,0,1,0
 2026-08,Instagram,Social Media,1,3,1
-2026-08,Install_Campaign_Experiment,Facebook,35,79,19
+2026-08,Install_Campaign_Experiment,Facebook,35,77,19
 2026-08,LS - Andriod App installation - India - In Market,Google Ads,9,0,0
 2026-08,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,5,0,0
 2026-08,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,2,0,0
@@ -205,13 +205,13 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-09,xiaomi_direct,Xiaomi Global,2,0,0
 2026-09,yt_long,Social Media,0,137,0
 2026-10,Auto Branding,Poster - QR,1,0,0
-2026-10,Expired Attributions,Facebook,7,0,0
+2026-10,Expired Attributions,Facebook,8,0,0
 2026-10,Facebook,tuktuki,2,13,0
 2026-10,Google/FVV_3VV_Sub/2809,Google Ads,194,227,130
 2026-10,IG_Show,Social Media,1,21,0
 2026-10,IG_Shows,Social Media,1,19,0
 2026-10,Instagram,Social Media,2,0,0
-2026-10,Install_Campaign_Experiment,Facebook,22,0,0
+2026-10,Install_Campaign_Experiment,Facebook,21,0,0
 2026-10,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,1,0,0
 2026-10,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,1,0,0
 2026-10,LS - Andriod Videoview - India - In Market_07April26_NP,Google Ads,1,0,0
@@ -320,7 +320,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,Google/10VV/3011,Google Ads,10,11,7
 2026-12,Google/3VV_0712,Google Ads,94,128,82
 2026-12,Google/5VV_0712,Google Ads,30,53,28
-2026-12,Google/5VV_7VV/1611,Google Ads,308,766,237
+2026-12,Google/5VV_7VV/1611,Google Ads,308,767,237
 2026-12,Google/7VV_0712,Google Ads,69,148,64
 2026-12,Google/FVV_0712,Google Ads,46,63,43
 2026-12,Google/FVV_3VV_Sub/2809,Google Ads,291,1426,183
@@ -362,7 +362,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,19,183,14
 2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,62,441,44
 2026-12,TT_YouTube_FVV&3VV_2409,Google Ads,1,0,0
-2026-12,Tuktuki_PL,Performance Launchpad,162,2567,146
+2026-12,Tuktuki_PL,Performance Launchpad,162,2568,146
 2026-12,VP_2,Influencer,21,33,1
 2026-12,VP_3,Influencer,1,0,0
 2026-12,VP_4,Influencer,85,429,78
