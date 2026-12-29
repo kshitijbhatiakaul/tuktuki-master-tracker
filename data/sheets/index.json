@@ -187,7 +187,7 @@
   "id": "biz_00",
   "book": "biz",
   "title": "Business Performance",
-  "rows": 69,
+  "rows": 346,
   "tables": 12,
   "charts": 0
  },
@@ -219,7 +219,7 @@
   "id": "biz_06",
   "book": "biz",
   "title": "Revert",
-  "rows": 50,
+  "rows": 47,
   "tables": 1,
   "charts": 0
  },
