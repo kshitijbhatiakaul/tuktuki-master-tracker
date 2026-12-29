@@ -1,10 +1,10 @@
-Run 2026-12-29 10:37 IST  (push)
+Run 2026-12-29 11:30 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,354,467 bytes
 Updated Tuktuki Instagram Daily Analysis.xlsx: 754,712 bytes
-Tuktuki Business Performance Tracker.xlsx: 45,831 bytes
+Tuktuki Business Performance Tracker.xlsx: 45,253 bytes
 TukTuki_Influencer_Dashboard.xlsx: 148,758 bytes
 engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
@@ -64,7 +64,7 @@ biz_00 Business Performance 69 rows 12 tables 0 charts
 biz_02 Syndication people 27 rows 1 tables 0 charts
 biz_03 Brand Deals Personal 8 rows 1 tables 0 charts
 biz_04 Brand Partnerships 6 rows 2 tables 0 charts
-biz_06 Revert 43 rows 1 tables 0 charts
+biz_06 Revert 50 rows 1 tables 0 charts
 infl_00 Dashboard 76 rows 3 tables 0 charts
 infl_01 Reachout Counts 20 rows 1 tables 0 charts
 infl_02 Agencies 12 rows 1 tables 0 charts
