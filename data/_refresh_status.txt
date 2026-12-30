@@ -1,9 +1,9 @@
-Run 2026-12-30 12:13 IST  (push)
-onedrive=success ads_rebuild=success ig_rebuild=failure adjust=success ga=success export=success social=success creators=success rzp=success
+Run 2026-12-30 12:29 IST  (push)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
-Updated Tuktuki Meta Daily Report.xlsx: 4,423,051 bytes
-Updated Tuktuki Instagram Daily Analysis.xlsx: 754,712 bytes
+Updated Tuktuki Meta Daily Report.xlsx: 4,425,087 bytes
+Updated Tuktuki Instagram Daily Analysis.xlsx: 761,894 bytes
 Tuktuki Business Performance Tracker.xlsx: 48,994 bytes
 TukTuki_Influencer_Dashboard.xlsx: 148,758 bytes
 engine/adset_meta.json: 10,133 bytes
@@ -22,20 +22,9 @@ Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
-Instagram data saved on 2026-12-30 (status started )
-Traceback (most recent call last):
-  File "/tmp/igp/build_workbook.py", line 686, in <module>
-    main(sys.argv[1], sys.argv[2])
-  File "/tmp/igp/build_workbook.py", line 665, in main
-    bench = benchmarks(rows)
-            ^^^^^^^^^^^^^^^^
-  File "/tmp/igp/build_workbook.py", line 252, in benchmarks
-    for r in reels: lb[length_bucket(r["length"])].append(1 if r["eng_rel"] > 1 else 0)
-                       ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/tmp/igp/build_workbook.py", line 56, in length_bucket
-    if s <= 30: return "0–30s"
-       ^^^^^^^
-TypeError: '<=' not supported between instances of 'str' and 'int'
+Instagram data saved on 2026-12-30 (status full )
+{"rows": 893, "with_insights": 893, "frozen": 837, "youtube": {"yt_videos": 1024, "yt_shorts": 730, "yt_with_retention": 990, "yt_frozen": 801}, "out": "/tmp/igp/out.xlsx"}
+Instagram workbook rebuilt from the pipeline files
 
 == rzp
 /home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/rzp_fetch.py:25: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
@@ -62,7 +51,6 @@ oem/oem_daily.csv: 822 rows, 2026-12-01 to 2026-12-29
 sheet: 22 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
-data/creators/data.json updated
 
 == ga
 ga_daily.csv: 41 days
@@ -99,7 +87,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 1010 videos refreshed, 14 new
+YouTube: 1010 videos refreshed, 0 new
 
 == sources
-sources: {'adjust': '2026-12-29', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-30', 'ga': '2026-12-27', 'ig': '2026-12-28', 'oem': '2026-12-29', 'yt': '2026-12-29'}
+sources: {'adjust': '2026-12-29', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2026-12-30', 'ga': '2026-12-27', 'ig': '2026-12-29', 'oem': '2026-12-29', 'yt': '2026-12-29'}
