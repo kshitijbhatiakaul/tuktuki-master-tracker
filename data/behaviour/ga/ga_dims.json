@@ -185,19 +185,19 @@
 },
 {
 "dim": "city",
-"value": "Ahmedabad",
-"users": 10247,
-"new_users": 4718,
-"sessions": 14013,
-"minutes_per_user": 14.1
-},
-{
-"dim": "city",
 "value": "Delhi",
 "users": 10247,
 "new_users": 5195,
 "sessions": 13884,
 "minutes_per_user": 17
+},
+{
+"dim": "city",
+"value": "Ahmedabad",
+"users": 10247,
+"new_users": 4718,
+"sessions": 14013,
+"minutes_per_user": 14.1
 },
 {
 "dim": "city",
