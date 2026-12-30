@@ -126,11 +126,11 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-08,Auto Branding,Poster - QR,0,2,0
 2026-08,DipakFacebook,Influencer,0,1,0
 2026-08,Dushyant_Viral_Zindagi,Influencer,1,3,0
-2026-08,Expired Attributions,Facebook,43,9,1
+2026-08,Expired Attributions,Facebook,44,10,2
 2026-08,Facebook,tuktuki,8,183,2
 2026-08,Harshal_Facebook,Influencer,0,1,0
 2026-08,Instagram,Social Media,1,3,1
-2026-08,Install_Campaign_Experiment,Facebook,34,71,19
+2026-08,Install_Campaign_Experiment,Facebook,33,70,18
 2026-08,LS - Andriod App installation - India - In Market,Google Ads,9,0,0
 2026-08,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,5,0,0
 2026-08,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,2,0,0
@@ -358,13 +358,13 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,29,280,22
 2026-12,TT_Meta_10VV_ABO,Facebook,8,446,6
 2026-12,TT_Meta_3VV_Sep,Facebook,175,1761,29
-2026-12,TT_Meta_5VV_Oct,Facebook,16,214,4
+2026-12,TT_Meta_5VV_Oct,Facebook,16,215,4
 2026-12,TT_Meta_7VV_Nov,Facebook,7,239,3
 2026-12,TT_Meta_AppInstall,Facebook,1,0,0
 2026-12,TT_Meta_FVV_Sep,Facebook,213,1545,44
 2026-12,TT_Meta_Purchase_Sep,Facebook,28,274,12
-2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,19,194,14
-2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,64,465,46
+2026-12,TT_Sharechat/Moj_20s_Sep,ShareChat,19,195,14
+2026-12,TT_Sharechat/Moj_30s_Sep,ShareChat,64,466,46
 2026-12,TT_YouTube_FVV&3VV_2409,Google Ads,1,0,0
 2026-12,Tuktuki_CPA,Prodflicks,0,4,0
 2026-12,Tuktuki_DB_CPI_NP,Appnext,1,3,1
