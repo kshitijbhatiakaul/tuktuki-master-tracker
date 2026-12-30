@@ -5,7 +5,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-08-01,Organic,611,52,0,0,0,0
 2026-08-01,Social Media,2,1,0,0,0,0
 2026-08-01,tuktuki,67,57,0,0,0,0
-2026-08-02,Facebook,869,597,0,0,0,0
+2026-08-02,Facebook,869,595,0,0,0,0
 2026-08-02,Google Organic Search,5,5,0,0,0,0
 2026-08-02,Influencer,12,9,0,0,0,0
 2026-08-02,Organic,660,58,0,0,0,0
@@ -694,7 +694,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-11-04,Organic,231,51,21,24,18,0
 2026-11-04,ShareChat,51,42,15,12,11,0
 2026-11-04,Social Media,48,44,20,21,23,0
-2026-11-04,Untrusted Devices,1,0,0,0,0,0
+2026-11-04,Untrusted Devices,2,0,0,0,0,0
 2026-11-04,tuktuki,137,112,48,48,49,0
 2026-11-05,Affiliate,4,0,0,0,0,0
 2026-11-05,Facebook,1806,1409,677,603,602,0
@@ -1152,7 +1152,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-13,Google Organic Search,3,2,0,0,0,0
 2026-12-13,Influencer,87,56,26,28,20,24
 2026-12-13,Oppo India OEM,274,172,78,83,74,61
-2026-12-13,Organic,229,51,18,12,16,10
+2026-12-13,Organic,230,51,18,12,16,10
 2026-12-13,ShareChat,82,69,30,30,27,25
 2026-12-13,Snapchat,13,9,4,3,3,3
 2026-12-13,Social Media,41,57,35,25,24,23
@@ -1504,7 +1504,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-29,App Monetize,1010,1,13,13,11,10
 2026-12-29,Appnext,28,21,11,10,11,9
 2026-12-29,Click2Commission,119,87,61,36,31,16
-2026-12-29,Facebook,2035,1532,750,686,646,552
+2026-12-29,Facebook,2035,1532,750,686,648,552
 2026-12-29,Google Ads,475,368,187,170,150,137
 2026-12-29,Google Organic Search,2,2,1,1,0,0
 2026-12-29,Influencer,1910,647,304,259,232,185
@@ -1521,4 +1521,4 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-29,Untrusted Devices,354,47,36,24,20,6
 2026-12-29,Vivo 国际 | Vivo Global,11,2,0,0,0,0
 2026-12-29,Xiaomi Global,1111,351,280,221,199,117
-2026-12-29,tuktuki,203,267,165,138,125,117
+2026-12-29,tuktuki,203,267,165,138,126,117
