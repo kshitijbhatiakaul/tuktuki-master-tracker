@@ -5,7 +5,7 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-08-01,Organic,611,52,0,0,0,0
 2026-08-01,Social Media,2,1,0,0,0,0
 2026-08-01,tuktuki,67,57,0,0,0,0
-2026-08-02,Facebook,869,598,0,0,0,0
+2026-08-02,Facebook,869,595,0,0,0,0
 2026-08-02,Google Organic Search,5,5,0,0,0,0
 2026-08-02,Influencer,12,9,0,0,0,0
 2026-08-02,Organic,660,58,0,0,0,0
@@ -1522,22 +1522,22 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-29,Vivo 国际 | Vivo Global,11,2,0,0,0,0
 2026-12-29,Xiaomi Global,1112,351,280,221,199,117
 2026-12-29,tuktuki,203,267,165,138,126,118
-2026-12-30,Adsflicker,3766,678,516,371,303,163
+2026-12-30,Adsflicker,3766,678,516,371,303,164
 2026-12-30,Afflix Traffic,715,55,43,25,21,11
 2026-12-30,Afflix traffic CPI,58,42,25,16,13,7
-2026-12-30,Agami Media,288,167,76,66,61,55
+2026-12-30,Agami Media,289,167,77,66,61,55
 2026-12-30,App Monetize,788,4,11,12,9,8
 2026-12-30,Appnext,59,47,24,21,20,17
 2026-12-30,Click2Commission,117,67,50,34,24,13
 2026-12-30,DigiNature,10,2,1,1,2,2
-2026-12-30,Facebook,2053,1572,736,679,650,533
-2026-12-30,Google Ads,549,389,196,170,155,138
+2026-12-30,Facebook,2053,1577,740,683,656,536
+2026-12-30,Google Ads,549,389,196,172,157,141
 2026-12-30,Google Organic Search,3,3,1,1,2,2
 2026-12-30,Influencer,1373,668,284,236,206,179
 2026-12-30,Lead Genetics,1665,3,7,5,4,3
 2026-12-30,Oppo India OEM,422,275,142,124,106,98
 2026-12-30,Organic,910,172,100,69,56,33
-2026-12-30,Performance Launchpad,772,169,123,111,105,80
+2026-12-30,Performance Launchpad,773,169,123,111,105,80
 2026-12-30,Popbrain,12,6,2,0,0,0
 2026-12-30,Prodflicks,992,0,5,4,6,4
 2026-12-30,ShareChat,155,125,59,41,41,33
@@ -1547,4 +1547,4 @@ day,channel,installs,first_video_view_d0_conversions_cohort,third_video_view_com
 2026-12-30,Untrusted Devices,153,58,29,17,39,19
 2026-12-30,Vivo 国际 | Vivo Global,11,3,1,2,2,1
 2026-12-30,Xiaomi Global,1063,360,271,214,205,132
-2026-12-30,tuktuki,175,225,141,136,126,106
+2026-12-30,tuktuki,175,226,141,136,126,107
