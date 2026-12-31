@@ -2,146 +2,146 @@
 {
 "dim": "app_version",
 "value": "1.5.6",
-"users": 39436,
+"users": 39440,
 "new_users": 25651,
-"sessions": 69413,
+"sessions": 69417,
 "minutes_per_user": 27.6
 },
 {
 "dim": "app_version",
 "value": "1.5.7",
-"users": 36621,
-"new_users": 30502,
-"sessions": 52394,
+"users": 36633,
+"new_users": 30509,
+"sessions": 52410,
 "minutes_per_user": 12.4
 },
 {
 "dim": "app_version",
 "value": "1.5.9",
-"users": 27487,
-"new_users": 15973,
-"sessions": 37077,
+"users": 27547,
+"new_users": 16002,
+"sessions": 37134,
 "minutes_per_user": 17.8
 },
 {
 "dim": "app_version",
 "value": "1.5.8",
-"users": 19777,
-"new_users": 13480,
-"sessions": 28744,
+"users": 19779,
+"new_users": 13481,
+"sessions": 28749,
 "minutes_per_user": 19
 },
 {
 "dim": "app_version",
 "value": "1.5.5",
-"users": 17290,
-"new_users": 4603,
-"sessions": 20557,
+"users": 17298,
+"new_users": 4606,
+"sessions": 20563,
 "minutes_per_user": 9.6
 },
 {
 "dim": "app_version",
 "value": "1.3.1",
-"users": 16608,
-"new_users": 2748,
-"sessions": 15033,
+"users": 16647,
+"new_users": 2755,
+"sessions": 15066,
 "minutes_per_user": 0.2
 },
 {
 "dim": "app_version",
 "value": "1.5.10",
-"users": 11351,
-"new_users": 3861,
-"sessions": 5955,
-"minutes_per_user": 10
+"users": 11501,
+"new_users": 3889,
+"sessions": 6044,
+"minutes_per_user": 9.9
 },
 {
 "dim": "app_version",
 "value": "1.5.2",
-"users": 10098,
+"users": 10107,
 "new_users": 212,
-"sessions": 10983,
+"sessions": 10991,
 "minutes_per_user": 3.2
 },
 {
 "dim": "app_version",
 "value": "1.2.36",
-"users": 7481,
-"new_users": 501,
-"sessions": 9169,
+"users": 7496,
+"new_users": 502,
+"sessions": 9191,
 "minutes_per_user": 0.1
 },
 {
 "dim": "app_version",
 "value": "1.3.0",
-"users": 5947,
-"new_users": 1024,
-"sessions": 6454,
+"users": 5958,
+"new_users": 1027,
+"sessions": 6475,
 "minutes_per_user": 0.2
 },
 {
 "dim": "app_version",
 "value": "1.2.28",
-"users": 4890,
+"users": 4898,
 "new_users": 354,
-"sessions": 4887,
+"sessions": 4902,
 "minutes_per_user": 0.2
 },
 {
 "dim": "app_version",
 "value": "1.2.33",
-"users": 3784,
+"users": 3794,
 "new_users": 297,
-"sessions": 3870,
+"sessions": 3879,
 "minutes_per_user": 0.2
 },
 {
 "dim": "app_version",
 "value": "1.5.3",
-"users": 2946,
+"users": 2947,
 "new_users": 151,
 "sessions": 3083,
-"minutes_per_user": 7.5
+"minutes_per_user": 7.4
 },
 {
 "dim": "app_version",
 "value": "1.4.3",
-"users": 2307,
+"users": 2310,
 "new_users": 71,
-"sessions": 3187,
+"sessions": 3191,
 "minutes_per_user": 1.5
 },
 {
 "dim": "app_version",
 "value": "1.4.1",
-"users": 2081,
+"users": 2085,
 "new_users": 63,
-"sessions": 1871,
+"sessions": 1874,
 "minutes_per_user": 1.8
 },
 {
 "dim": "app_version",
 "value": "1.5.1",
-"users": 2077,
+"users": 2082,
 "new_users": 86,
-"sessions": 2120,
+"sessions": 2125,
 "minutes_per_user": 3.5
 },
 {
 "dim": "app_version",
 "value": "1.2.21",
-"users": 1933,
+"users": 1939,
 "new_users": 135,
-"sessions": 2195,
+"sessions": 2201,
 "minutes_per_user": 0.1
 },
 {
 "dim": "app_version",
 "value": "1.5.11",
-"users": 1400,
-"new_users": 16,
-"sessions": 39,
-"minutes_per_user": 0.9
+"users": 1927,
+"new_users": 35,
+"sessions": 91,
+"minutes_per_user": 1.3
 },
 {
 "dim": "app_version",
@@ -154,209 +154,209 @@
 {
 "dim": "app_version",
 "value": "1.4.0",
-"users": 493,
+"users": 495,
 "new_users": 10,
-"sessions": 528,
+"sessions": 531,
 "minutes_per_user": 0.7
 },
 {
 "dim": "city",
 "value": "(not set)",
-"users": 16491,
-"new_users": 5585,
-"sessions": 15516,
+"users": 16546,
+"new_users": 5593,
+"sessions": 15545,
 "minutes_per_user": 8.6
 },
 {
 "dim": "city",
 "value": "Patna",
-"users": 15927,
-"new_users": 6430,
-"sessions": 20672,
+"users": 15997,
+"new_users": 6438,
+"sessions": 20708,
 "minutes_per_user": 10.2
 },
 {
 "dim": "city",
 "value": "Lucknow",
-"users": 12225,
-"new_users": 5259,
-"sessions": 16534,
-"minutes_per_user": 13.5
+"users": 12275,
+"new_users": 5268,
+"sessions": 16563,
+"minutes_per_user": 13.4
 },
 {
 "dim": "city",
 "value": "Delhi",
-"users": 10339,
-"new_users": 5200,
-"sessions": 13899,
-"minutes_per_user": 16.9
+"users": 10388,
+"new_users": 5206,
+"sessions": 13916,
+"minutes_per_user": 16.8
 },
 {
 "dim": "city",
 "value": "Ahmedabad",
-"users": 10298,
-"new_users": 4723,
-"sessions": 14029,
-"minutes_per_user": 14.1
+"users": 10342,
+"new_users": 4724,
+"sessions": 14044,
+"minutes_per_user": 14
 },
 {
 "dim": "city",
 "value": "Jaipur",
-"users": 9431,
-"new_users": 4477,
-"sessions": 12372,
-"minutes_per_user": 14.5
+"users": 9475,
+"new_users": 4483,
+"sessions": 12397,
+"minutes_per_user": 14.4
 },
 {
 "dim": "city",
 "value": "Indore",
-"users": 9426,
-"new_users": 3777,
-"sessions": 11793,
-"minutes_per_user": 11.3
+"users": 9464,
+"new_users": 3781,
+"sessions": 11816,
+"minutes_per_user": 11.2
 },
 {
 "dim": "city",
 "value": "Agra",
-"users": 8266,
-"new_users": 3512,
-"sessions": 10468,
+"users": 8301,
+"new_users": 3517,
+"sessions": 10486,
 "minutes_per_user": 12.5
 },
 {
 "dim": "city",
 "value": "Pune",
-"users": 7236,
-"new_users": 3264,
-"sessions": 9246,
-"minutes_per_user": 12.7
+"users": 7266,
+"new_users": 3268,
+"sessions": 9252,
+"minutes_per_user": 12.6
 },
 {
 "dim": "city",
 "value": "Mumbai",
-"users": 5848,
-"new_users": 2939,
-"sessions": 8269,
+"users": 5871,
+"new_users": 2942,
+"sessions": 8272,
 "minutes_per_user": 15.9
 },
 {
 "dim": "city",
 "value": "Bengaluru",
-"users": 5387,
-"new_users": 3069,
-"sessions": 7300,
+"users": 5402,
+"new_users": 3072,
+"sessions": 7309,
 "minutes_per_user": 12
 },
 {
 "dim": "city",
 "value": "Hyderabad",
-"users": 5231,
-"new_users": 2826,
-"sessions": 6909,
+"users": 5245,
+"new_users": 2828,
+"sessions": 6918,
 "minutes_per_user": 10.8
 },
 {
 "dim": "city",
 "value": "Kolkata",
-"users": 5003,
-"new_users": 2378,
-"sessions": 6234,
+"users": 5021,
+"new_users": 2379,
+"sessions": 6239,
 "minutes_per_user": 12
 },
 {
 "dim": "city",
 "value": "Bhubaneswar",
-"users": 4407,
-"new_users": 1968,
-"sessions": 5650,
-"minutes_per_user": 11.8
+"users": 4429,
+"new_users": 1972,
+"sessions": 5661,
+"minutes_per_user": 11.7
 },
 {
 "dim": "city",
 "value": "Guwahati",
-"users": 4285,
-"new_users": 1842,
-"sessions": 5350,
+"users": 4302,
+"new_users": 1844,
+"sessions": 5360,
 "minutes_per_user": 10.4
 },
 {
 "dim": "city",
 "value": "Ludhiana",
-"users": 3993,
-"new_users": 1793,
-"sessions": 5008,
-"minutes_per_user": 14.5
+"users": 4006,
+"new_users": 1794,
+"sessions": 5019,
+"minutes_per_user": 14.4
 },
 {
 "dim": "city",
 "value": "Bhopal",
-"users": 3689,
-"new_users": 1446,
-"sessions": 4446,
-"minutes_per_user": 13.7
+"users": 3700,
+"new_users": 1450,
+"sessions": 4451,
+"minutes_per_user": 13.6
 },
 {
 "dim": "city",
 "value": "Chennai",
-"users": 3606,
-"new_users": 1977,
-"sessions": 4280,
+"users": 3616,
+"new_users": 1979,
+"sessions": 4284,
 "minutes_per_user": 4.7
 },
 {
 "dim": "city",
 "value": "Nagpur",
-"users": 3365,
+"users": 3375,
 "new_users": 1264,
-"sessions": 4095,
+"sessions": 4098,
 "minutes_per_user": 10.3
 },
 {
 "dim": "city",
 "value": "Surat",
-"users": 3311,
-"new_users": 1384,
-"sessions": 4019,
+"users": 3321,
+"new_users": 1387,
+"sessions": 4024,
 "minutes_per_user": 13.8
 },
 {
 "dim": "country",
 "value": "India",
-"users": 193714,
-"new_users": 98930,
-"sessions": 277594,
+"users": 194517,
+"new_users": 99026,
+"sessions": 277949,
 "minutes_per_user": 14.2
 },
 {
 "dim": "country",
 "value": "Nepal",
-"users": 494,
+"users": 497,
 "new_users": 143,
-"sessions": 599,
+"sessions": 601,
 "minutes_per_user": 6.3
 },
 {
 "dim": "country",
 "value": "United States",
-"users": 243,
+"users": 244,
 "new_users": 121,
 "sessions": 206,
-"minutes_per_user": 3
+"minutes_per_user": 2.9
 },
 {
 "dim": "country",
 "value": "United Arab Emirates",
-"users": 218,
+"users": 219,
 "new_users": 96,
-"sessions": 261,
-"minutes_per_user": 10
+"sessions": 263,
+"minutes_per_user": 9.9
 },
 {
 "dim": "country",
 "value": "Bangladesh",
-"users": 216,
-"new_users": 104,
-"sessions": 294,
+"users": 217,
+"new_users": 105,
+"sessions": 295,
 "minutes_per_user": 6
 },
 {
@@ -372,7 +372,7 @@
 "value": "Pakistan",
 "users": 140,
 "new_users": 53,
-"sessions": 249,
+"sessions": 250,
 "minutes_per_user": 5.9
 },
 {
@@ -442,10 +442,10 @@
 {
 "dim": "country",
 "value": "France",
-"users": 38,
+"users": 39,
 "new_users": 5,
-"sessions": 51,
-"minutes_per_user": 2.7
+"sessions": 52,
+"minutes_per_user": 2.6
 },
 {
 "dim": "country",
@@ -458,10 +458,10 @@
 {
 "dim": "country",
 "value": "Qatar",
-"users": 31,
+"users": 32,
 "new_users": 13,
 "sessions": 43,
-"minutes_per_user": 22.4
+"minutes_per_user": 21.7
 },
 {
 "dim": "country",
@@ -482,57 +482,57 @@
 {
 "dim": "language",
 "value": "en-in",
-"users": 63719,
-"new_users": 33628,
-"sessions": 101855,
-"minutes_per_user": 17.9
+"users": 63990,
+"new_users": 33640,
+"sessions": 101933,
+"minutes_per_user": 17.8
 },
 {
 "dim": "language",
 "value": "en-us",
-"users": 61861,
-"new_users": 32591,
-"sessions": 85213,
-"minutes_per_user": 14.2
+"users": 62168,
+"new_users": 32645,
+"sessions": 85368,
+"minutes_per_user": 14.1
 },
 {
 "dim": "language",
 "value": "en-gb",
-"users": 53254,
-"new_users": 25700,
-"sessions": 68993,
+"users": 53398,
+"new_users": 25714,
+"sessions": 69063,
 "minutes_per_user": 10
 },
 {
 "dim": "language",
 "value": "hi-in",
-"users": 11479,
-"new_users": 5483,
-"sessions": 16569,
-"minutes_per_user": 14.8
+"users": 11540,
+"new_users": 5496,
+"sessions": 16613,
+"minutes_per_user": 14.7
 },
 {
 "dim": "language",
 "value": "gu-in",
-"users": 1518,
-"new_users": 697,
-"sessions": 2034,
+"users": 1523,
+"new_users": 699,
+"sessions": 2037,
 "minutes_per_user": 9
 },
 {
 "dim": "language",
 "value": "en-au",
-"users": 1016,
+"users": 1020,
 "new_users": 387,
-"sessions": 1443,
+"sessions": 1445,
 "minutes_per_user": 9.7
 },
 {
 "dim": "language",
 "value": "mr-in",
-"users": 862,
+"users": 868,
 "new_users": 358,
-"sessions": 1149,
+"sessions": 1151,
 "minutes_per_user": 7.9
 },
 {
@@ -594,9 +594,9 @@
 {
 "dim": "language",
 "value": "en-mm",
-"users": 75,
+"users": 76,
 "new_users": 35,
-"sessions": 106,
+"sessions": 107,
 "minutes_per_user": 15.2
 },
 {
@@ -625,6 +625,14 @@
 },
 {
 "dim": "language",
+"value": "en-ae",
+"users": 59,
+"new_users": 40,
+"sessions": 72,
+"minutes_per_user": 11.4
+},
+{
+"dim": "language",
 "value": "pa-in",
 "users": 59,
 "new_users": 33,
@@ -632,92 +640,84 @@
 "minutes_per_user": 16.5
 },
 {
-"dim": "language",
-"value": "en-ae",
-"users": 58,
-"new_users": 40,
-"sessions": 72,
-"minutes_per_user": 11.6
-},
-{
 "dim": "os_version",
 "value": "Android 16",
-"users": 62043,
-"new_users": 37872,
-"sessions": 91771,
+"users": 62257,
+"new_users": 37885,
+"sessions": 91822,
 "minutes_per_user": 17.1
 },
 {
 "dim": "os_version",
 "value": "Android 15",
-"users": 46403,
-"new_users": 23144,
-"sessions": 67523,
+"users": 46560,
+"new_users": 23160,
+"sessions": 67613,
 "minutes_per_user": 13
 },
 {
 "dim": "os_version",
 "value": "Android 14",
-"users": 23795,
-"new_users": 10402,
-"sessions": 31866,
+"users": 23882,
+"new_users": 10408,
+"sessions": 31899,
 "minutes_per_user": 12.4
 },
 {
 "dim": "os_version",
 "value": "Android 13",
-"users": 20912,
-"new_users": 9563,
-"sessions": 28288,
+"users": 21006,
+"new_users": 9583,
+"sessions": 28340,
 "minutes_per_user": 11.4
 },
 {
 "dim": "os_version",
 "value": "Android 12",
-"users": 13467,
-"new_users": 5971,
-"sessions": 18868,
-"minutes_per_user": 13.4
+"users": 13547,
+"new_users": 5988,
+"sessions": 18909,
+"minutes_per_user": 13.3
 },
 {
 "dim": "os_version",
 "value": "Android 11",
-"users": 11738,
-"new_users": 4757,
-"sessions": 17450,
-"minutes_per_user": 13
+"users": 11789,
+"new_users": 4765,
+"sessions": 17481,
+"minutes_per_user": 12.9
 },
 {
 "dim": "os_version",
 "value": "Android 17",
-"users": 6926,
-"new_users": 2945,
-"sessions": 7976,
-"minutes_per_user": 16.2
+"users": 6982,
+"new_users": 2948,
+"sessions": 7983,
+"minutes_per_user": 16.1
 },
 {
 "dim": "os_version",
 "value": "Android 10",
-"users": 6874,
-"new_users": 2833,
-"sessions": 9166,
-"minutes_per_user": 6.3
+"users": 6917,
+"new_users": 2842,
+"sessions": 9207,
+"minutes_per_user": 6.2
 },
 {
 "dim": "os_version",
 "value": "Android 9",
-"users": 2849,
-"new_users": 1105,
-"sessions": 4091,
+"users": 2868,
+"new_users": 1108,
+"sessions": 4102,
 "minutes_per_user": 12.1
 },
 {
 "dim": "os_version",
 "value": "Android 8.1.0",
-"users": 1786,
-"new_users": 1090,
-"sessions": 3044,
-"minutes_per_user": 20.6
+"users": 1803,
+"new_users": 1093,
+"sessions": 3050,
+"minutes_per_user": 20.5
 },
 {
 "dim": "os_version",
@@ -740,7 +740,7 @@
 "value": "Android 7.0",
 "users": 57,
 "new_users": 37,
-"sessions": 122,
+"sessions": 123,
 "minutes_per_user": 39.8
 },
 {
@@ -802,151 +802,151 @@
 {
 "dim": "region",
 "value": "Uttar Pradesh",
-"users": 34696,
-"new_users": 16917,
-"sessions": 49643,
-"minutes_per_user": 14.6
+"users": 34842,
+"new_users": 16937,
+"sessions": 49715,
+"minutes_per_user": 14.5
 },
 {
 "dim": "region",
 "value": "Maharashtra",
-"users": 22453,
-"new_users": 11232,
-"sessions": 32054,
-"minutes_per_user": 14.9
+"users": 22553,
+"new_users": 11243,
+"sessions": 32073,
+"minutes_per_user": 14.8
 },
 {
 "dim": "region",
 "value": "Bihar",
-"users": 19002,
-"new_users": 8216,
-"sessions": 26156,
+"users": 19086,
+"new_users": 8227,
+"sessions": 26201,
 "minutes_per_user": 11.1
 },
 {
 "dim": "region",
 "value": "Gujarat",
-"users": 17813,
-"new_users": 8969,
-"sessions": 26088,
+"users": 17887,
+"new_users": 8974,
+"sessions": 26114,
 "minutes_per_user": 15.6
 },
 {
 "dim": "region",
 "value": "Madhya Pradesh",
-"users": 14510,
-"new_users": 6834,
-"sessions": 20562,
-"minutes_per_user": 14
+"users": 14570,
+"new_users": 6843,
+"sessions": 20592,
+"minutes_per_user": 13.9
 },
 {
 "dim": "region",
 "value": "Rajasthan",
-"users": 14274,
-"new_users": 7367,
-"sessions": 20186,
-"minutes_per_user": 16
+"users": 14334,
+"new_users": 7375,
+"sessions": 20219,
+"minutes_per_user": 15.9
 },
 {
 "dim": "region",
 "value": "West Bengal",
-"users": 11775,
-"new_users": 5749,
-"sessions": 15556,
+"users": 11818,
+"new_users": 5753,
+"sessions": 15578,
 "minutes_per_user": 11.3
 },
 {
 "dim": "region",
 "value": "Delhi",
-"users": 10987,
-"new_users": 5642,
-"sessions": 15015,
-"minutes_per_user": 17.2
+"users": 11040,
+"new_users": 5648,
+"sessions": 15032,
+"minutes_per_user": 17.1
 },
 {
 "dim": "region",
 "value": "Haryana",
-"users": 6279,
-"new_users": 3070,
-"sessions": 8648,
+"users": 6302,
+"new_users": 3072,
+"sessions": 8661,
 "minutes_per_user": 16.7
 },
 {
 "dim": "region",
 "value": "Karnataka",
-"users": 6215,
-"new_users": 3569,
-"sessions": 8649,
+"users": 6232,
+"new_users": 3572,
+"sessions": 8660,
 "minutes_per_user": 12.1
 },
 {
 "dim": "region",
 "value": "Punjab",
-"users": 6195,
-"new_users": 3005,
-"sessions": 8478,
+"users": 6219,
+"new_users": 3006,
+"sessions": 8491,
 "minutes_per_user": 16.1
 },
 {
 "dim": "region",
 "value": "Telangana",
-"users": 5509,
-"new_users": 3031,
-"sessions": 7324,
-"minutes_per_user": 11
+"users": 5523,
+"new_users": 3033,
+"sessions": 7333,
+"minutes_per_user": 10.9
 },
 {
 "dim": "region",
 "value": "Odisha",
-"users": 5345,
-"new_users": 2516,
-"sessions": 7284,
-"minutes_per_user": 13.4
+"users": 5373,
+"new_users": 2520,
+"sessions": 7297,
+"minutes_per_user": 13.3
 },
 {
 "dim": "region",
 "value": "Tamil Nadu",
-"users": 4927,
-"new_users": 2818,
-"sessions": 5929,
+"users": 4939,
+"new_users": 2820,
+"sessions": 5933,
 "minutes_per_user": 5
 },
 {
 "dim": "region",
 "value": "Assam",
-"users": 4702,
-"new_users": 2105,
-"sessions": 6039,
+"users": 4720,
+"new_users": 2107,
+"sessions": 6049,
 "minutes_per_user": 11
 },
 {
 "dim": "region",
 "value": "Kerala",
-"users": 2606,
+"users": 2610,
 "new_users": 1430,
-"sessions": 3075,
-"minutes_per_user": 5.6
+"sessions": 3076,
+"minutes_per_user": 5.5
 },
 {
 "dim": "region",
 "value": "Ropar Division",
-"users": 2321,
-"new_users": 918,
-"sessions": 2672,
+"users": 2333,
+"new_users": 919,
+"sessions": 2675,
 "minutes_per_user": 13.1
 },
 {
 "dim": "region",
 "value": "Jammu and Kashmir",
-"users": 2188,
-"new_users": 1213,
-"sessions": 3103,
+"users": 2202,
+"new_users": 1214,
+"sessions": 3110,
 "minutes_per_user": 14.5
 },
 {
 "dim": "region",
 "value": "Andhra Pradesh",
-"users": 1900,
+"users": 1907,
 "new_users": 1054,
 "sessions": 2218,
 "minutes_per_user": 5.5
@@ -954,17 +954,17 @@
 {
 "dim": "region",
 "value": "Jharkhand",
-"users": 1736,
+"users": 1739,
 "new_users": 721,
-"sessions": 1947,
+"sessions": 1948,
 "minutes_per_user": 11.9
 },
 {
 "dim": "total",
 "value": "all",
-"users": 196228,
-"new_users": 100072,
-"sessions": 281242,
+"users": 197041,
+"new_users": 100170,
+"sessions": 281606,
 "minutes_per_user": 14.1
 }
 ]
