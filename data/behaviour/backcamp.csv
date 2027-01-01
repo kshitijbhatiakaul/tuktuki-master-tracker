@@ -126,11 +126,11 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-08,Auto Branding,Poster - QR,0,2,0
 2026-08,DipakFacebook,Influencer,0,1,0
 2026-08,Dushyant_Viral_Zindagi,Influencer,1,3,0
-2026-08,Expired Attributions,Facebook,47,18,3
+2026-08,Expired Attributions,Facebook,49,22,5
 2026-08,Facebook,tuktuki,8,183,2
 2026-08,Harshal_Facebook,Influencer,0,1,0
 2026-08,Instagram,Social Media,1,3,1
-2026-08,Install_Campaign_Experiment,Facebook,30,62,17
+2026-08,Install_Campaign_Experiment,Facebook,28,58,15
 2026-08,LS - Andriod App installation - India - In Market,Google Ads,9,0,0
 2026-08,LS - Andriod App installation - India - In Market_23Feb26_NP,Google Ads,5,0,0
 2026-08,LS - Andriod App installation - India_In Market_23Feb26_LP,Google Ads,2,0,0
@@ -311,14 +311,14 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,Agami_CP,Agami Media,2,2,2
 2026-12,Agami_[Sub_Source_id],Agami Media,55,193,50
 2026-12,Agami_{Sub_Source_id},Agami Media,1,7,1
-2026-12,Broad_2412,ShareChat,32,356,31
+2026-12,Broad_2412,ShareChat,32,357,31
 2026-12,C2C_1218,Click2Commission,0,12,0
 2026-12,Creators_App Install,Popbrain,0,9,0
 2026-12,Efra,Affiliate_Efra,2,4,2
 2026-12,Expired Attributions,Facebook,2,0,0
 2026-12,Facebook,tuktuki,82,2503,69
 2026-12,Google/10VV/3011,Google Ads,10,11,7
-2026-12,Google/3VV_0712,Google Ads,118,178,101
+2026-12,Google/3VV_0712,Google Ads,118,179,101
 2026-12,Google/5VV_0712,Google Ads,52,80,48
 2026-12,Google/5VV_7VV/1611,Google Ads,345,908,262
 2026-12,Google/7VV_0712,Google Ads,105,217,97
@@ -358,7 +358,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,TT/Hisaab_Barabar/Int/30sec,ShareChat,28,215,25
 2026-12,TT/Sharechat/DT/30sec/Broad,ShareChat,29,293,22
 2026-12,TT_Meta_10VV_ABO,Facebook,8,512,6
-2026-12,TT_Meta_3VV_Sep,Facebook,198,1931,33
+2026-12,TT_Meta_3VV_Sep,Facebook,198,1932,33
 2026-12,TT_Meta_5VV_Oct,Facebook,17,241,4
 2026-12,TT_Meta_7VV_Nov,Facebook,7,280,3
 2026-12,TT_Meta_AppInstall,Facebook,2,0,0
@@ -370,7 +370,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,Tuktuki_CPA,Prodflicks,0,32,0
 2026-12,Tuktuki_DB_CPI_IN,Appnext,0,1,0
 2026-12,Tuktuki_DB_CPI_NP,Appnext,7,20,7
-2026-12,Tuktuki_PL,Performance Launchpad,205,3178,185
+2026-12,Tuktuki_PL,Performance Launchpad,205,3180,185
 2026-12,VP_2,Influencer,22,33,1
 2026-12,VP_3,Influencer,1,0,0
 2026-12,VP_4,Influencer,161,689,150
@@ -408,7 +408,7 @@ month,campaign_network,channel,reinstalls,reattributions,reattribution_reinstall
 2026-12,native_IN_20261229,App Monetize,0,1,0
 2026-12,native_IN_20261230,App Monetize,0,3,0
 2026-12,oppo,Oppo India OEM,5,6,4
-2026-12,oppocd,Oppo India OEM,279,1391,260
+2026-12,oppocd,Oppo India OEM,279,1393,260
 2026-12,owa9wgi1,Click2Commission,4,81,4
 2026-12,porvsj,App Monetize,3,257,3
 2026-12,tuk tuk app,Google Organic Search,0,1,0
