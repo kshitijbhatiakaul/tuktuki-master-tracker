@@ -1,4 +1,4 @@
-Run 2027-01-01 18:45 IST  (schedule)
+Run 2027-01-02 02:37 IST  (schedule)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -32,20 +32,20 @@ Instagram workbook rebuilt from the pipeline files
 rzp.json: 22 days, latest 2026-12-31 = 2567.0
 
 == adjust
-behaviour/daily.csv: 452 rows, 2025-10-06 to 2026-12-31
-behaviour/events.csv: 452 rows, 2025-10-06 to 2026-12-31
-behaviour/cohorts.csv: 452 rows, 2025-10-06 to 2026-12-31
-behaviour/purchases.csv: 153 rows, 2026-08-01 to 2026-12-31
-behaviour/paycohort.csv: 139 rows, 2026-08-15 to 2026-12-31
-behaviour/channels.csv: 214 rows, 2025-10-01 to 2026-12-31
-behaviour/paychan.csv: 69 rows, 2026-09-01 to 2026-12-31
-behaviour/backcamp.csv: 437 rows, 2026-03-01 to 2026-12-31
-behaviour/mau.csv: 15 rows, 2025-10-01 to 2026-12-31
-behaviour/chanday.csv: 1577 rows, 2026-08-01 to 2026-12-31
-behaviour/funnel.csv: 37 rows, 2026-11-25 to 2026-12-31
-behaviour/funnelchan.csv: 721 rows, 2026-11-25 to 2026-12-31
+behaviour/daily.csv: 453 rows, 2025-10-06 to 2027-01-01
+behaviour/events.csv: 453 rows, 2025-10-06 to 2027-01-01
+behaviour/cohorts.csv: 453 rows, 2025-10-06 to 2027-01-01
+behaviour/purchases.csv: 154 rows, 2026-08-01 to 2027-01-01
+behaviour/paycohort.csv: 140 rows, 2026-08-15 to 2027-01-01
+behaviour/channels.csv: 244 rows, 2025-10-01 to 2027-01-01
+behaviour/paychan.csv: 96 rows, 2026-09-01 to 2027-01-01
+behaviour/backcamp.csv: 499 rows, 2026-03-01 to 2027-01-01
+behaviour/mau.csv: 16 rows, 2025-10-01 to 2027-01-01
+behaviour/chanday.csv: 1604 rows, 2026-08-01 to 2027-01-01
+behaviour/funnel.csv: 38 rows, 2026-11-25 to 2027-01-01
+behaviour/funnelchan.csv: 749 rows, 2026-11-25 to 2027-01-01
 oem/oem_monthly.csv: 213 rows, 2025-12-01 to 2026-12-31
-oem/oem_daily.csv: 899 rows, 2026-12-01 to 2026-12-31
+oem/oem_daily.csv: 36 rows, 2027-01-01 to 2027-01-01
 
 == creators
 sheet: 22 rows
@@ -54,10 +54,10 @@ instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
 data/creators/data.json updated
 
 == ga
-ga_daily.csv: 43 days
+ga_daily.csv: 44 days
 ga_dims.json: 121 rows
-ga_monthly.json: 15 months
-ga_breakdowns.json: 953 rows
+ga_monthly.json: 16 months
+ga_breakdowns.json: 1070 rows
 
 == export
 biz_00 Business Performance 353 rows 12 tables 0 charts
@@ -88,7 +88,7 @@ ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
-YouTube: 1039 videos refreshed, 17 new
+YouTube: 1041 videos refreshed, 19 new
 
 == sources
-sources: {'adjust': '2026-12-31', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2027-01-01', 'ga': '2026-12-29', 'ig': '2026-12-30', 'oem': '2026-12-31', 'yt': '2026-12-31'}
+sources: {'adjust': '2027-01-01', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2027-01-02', 'ga': '2026-12-30', 'ig': '2026-12-30', 'oem': '2027-01-01', 'yt': '2027-01-01'}
