@@ -1,4 +1,4 @@
-Run 2027-01-02 14:15 IST  (push)
+Run 2027-01-02 14:30 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -51,7 +51,6 @@ oem/oem_daily.csv: 36 rows, 2027-01-01 to 2027-01-01
 sheet: 22 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
-data/creators/data.json updated
 
 == ga
 ga_daily.csv: 44 days
