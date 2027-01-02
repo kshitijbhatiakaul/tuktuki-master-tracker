@@ -1,5 +1,5 @@
-Run 2027-01-02 17:27 IST  (push)
-onedrive=success ads_rebuild=failure ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
+Run 2027-01-02 18:30 IST  (push)
+onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
 Updated Tuktuki Meta Daily Report.xlsx: 4,594,449 bytes
@@ -10,31 +10,15 @@ engine/adset_meta.json: 10,133 bytes
 engine/ads_hist.json: 2,079,059 bytes
 
 == ads
-    engine(sys.argv[2])
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 110, in engine
-    print("files from", src + ":", tree(src, out, t["access_token"]))
-                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/tuktuki-master-tracker/tuktuki-master-tracker/tools/onedrive.py", line 97, in tree
-    with urllib.request.urlopen(it["@microsoft.graph.downloadUrl"]) as r, open(path, "wb") as f:
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 521, in open
-    response = meth(req, response)
-               ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 630, in http_response
-    response = self.parent.error(
-               ^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 559, in error
-    return self._call_chain(*args)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 639, in http_error_default
-    raise HTTPError(req.full_url, code, msg, hdrs, fp)
-urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+files from Tuktuki Meta Daily Report/_engine (do not edit): 64
+Daily Ads data up to 2026-12-09 (last run Thu Dec 10, 9:17 am )
+pm extract: 0 new comment lines from prev.xlsx (run 2027-01-02); total 62
+trio: CPI trio on 6 sheets; retention + Ret Effective CPI blocks on Weekly & Monthly, both change logs, Weekly Optimisation B, Outlook, Suggestions, Creative Why, Creative Playbook
+cpi_trend: rows 109
+creative rows 447 | why 43 | playbook events 6
+saved /tmp/eng/out.xlsx | summary rows 125 | recs 22 | ledger 1065 | suggestions 363 | day-wise rows 10337
+ShareChat spend days: 57 latest 2026-12-09
+Daily Ads workbook rebuilt from the engine files
 
 == ig
 files from Tuktuki Social Analytics/_pipeline: 18
@@ -67,6 +51,7 @@ oem/oem_daily.csv: 36 rows, 2027-01-01 to 2027-01-01
 sheet: 22 rows
 adjust: 13 creatives
 instagram skipped: META_TOKEN not set - reel numbers stay as in the sheet
+data/creators/data.json updated
 
 == ga
 ga_daily.csv: 44 days
@@ -99,11 +84,11 @@ infl_15 Face IPs 1 rows 1 tables 0 charts
 infl_16 Additional Activities 137 rows 1 tables 0 charts
 infl_18 Tracker Dashboard 36 rows 1 tables 0 charts
 infl_20 Influencer Tracker 34 rows 1 tables 0 charts
-ads_engine: 122 dash rows, 4238 weekly/monthly rows, end 2027-01-01
+ads_engine: 96 dash rows, 3307 weekly/monthly rows, end 2026-12-09
 
 == social
 META_TOKEN not set - Instagram left as in the workbook
 YouTube: 1043 videos refreshed, 21 new
 
 == sources
-sources: {'adjust': '2027-01-01', 'admin': '2026-12-08', 'ads': '2027-01-01', 'built': '2027-01-02', 'ga': '2026-12-30', 'ig': '2026-12-30', 'oem': '2027-01-01', 'yt': '2027-01-01'}
+sources: {'adjust': '2027-01-01', 'admin': '2026-12-08', 'ads': '2026-12-09', 'built': '2027-01-02', 'ga': '2026-12-30', 'ig': '2026-12-30', 'oem': '2027-01-01', 'yt': '2027-01-01'}
