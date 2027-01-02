@@ -1,4 +1,4 @@
-Run 2027-01-02 19:28 IST  (push)
+Run 2027-01-02 20:30 IST  (push)
 onedrive=success ads_rebuild=success ig_rebuild=success adjust=success ga=success export=success social=success creators=success rzp=success
 
 == onedrive
@@ -57,7 +57,7 @@ data/creators/data.json updated
 ga_daily.csv: 45 days
 ga_dims.json: 121 rows
 ga_monthly.json: 16 months
-ga_breakdowns.json: 1070 rows
+ga_breakdowns.json: 1064 rows
 
 == export
 biz_00 Business Performance 358 rows 12 tables 0 charts
