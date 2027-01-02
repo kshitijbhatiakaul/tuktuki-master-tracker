@@ -10048,7 +10048,7 @@
 "new_users": 152,
 "engaged_sessions": 318,
 "engagement_rate": 0.5977,
-"avg_engagement_sec": 427,
+"avg_engagement_sec": 428,
 "revenue_usd": 0.0
 },
 {
@@ -10187,10 +10187,10 @@
 "dimension": "City",
 "name": "Patna",
 "month": "2027-01",
-"active_users": 687,
+"active_users": 688,
 "new_users": 258,
-"engaged_sessions": 605,
-"engagement_rate": 0.5441,
+"engaged_sessions": 606,
+"engagement_rate": 0.5445,
 "avg_engagement_sec": 588,
 "revenue_usd": 0.52
 },
