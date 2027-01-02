@@ -3,7 +3,7 @@
   "id": "ads_00",
   "book": "ads",
   "title": "Dashboard",
-  "rows": 54,
+  "rows": 52,
   "tables": 1,
   "charts": 0
  },
@@ -11,7 +11,7 @@
   "id": "ads_01",
   "book": "ads",
   "title": "Daily Summary",
-  "rows": 202,
+  "rows": 268,
   "tables": 1,
   "charts": 0
  },
@@ -19,7 +19,7 @@
   "id": "ads_02",
   "book": "ads",
   "title": "Recommended Today",
-  "rows": 123,
+  "rows": 119,
   "tables": 1,
   "charts": 0
  },
@@ -27,7 +27,7 @@
   "id": "ads_03",
   "book": "ads",
   "title": "CPI Trend & Rules",
-  "rows": 113,
+  "rows": 147,
   "tables": 1,
   "charts": 0
  },
@@ -35,7 +35,7 @@
   "id": "ads_04",
   "book": "ads",
   "title": "All Platforms 7d·3d",
-  "rows": 248,
+  "rows": 342,
   "tables": 1,
   "charts": 0
  },
@@ -51,7 +51,7 @@
   "id": "ads_06",
   "book": "ads",
   "title": "Weekly & Monthly",
-  "rows": 539,
+  "rows": 621,
   "tables": 1,
   "charts": 0
  },
@@ -59,7 +59,7 @@
   "id": "ads_07",
   "book": "ads",
   "title": "Ad Set Change Log",
-  "rows": 528,
+  "rows": 712,
   "tables": 1,
   "charts": 0
  },
@@ -67,7 +67,7 @@
   "id": "ads_08",
   "book": "ads",
   "title": "Ad Change Log",
-  "rows": 545,
+  "rows": 611,
   "tables": 1,
   "charts": 0
  },
@@ -75,7 +75,7 @@
   "id": "ads_09",
   "book": "ads",
   "title": "Weekly Optimisation",
-  "rows": 231,
+  "rows": 288,
   "tables": 2,
   "charts": 0
  },
@@ -83,7 +83,7 @@
   "id": "ads_10",
   "book": "ads",
   "title": "Day-wise",
-  "rows": 10341,
+  "rows": 13862,
   "tables": 1,
   "charts": 0
  },
@@ -91,7 +91,7 @@
   "id": "ads_11",
   "book": "ads",
   "title": "Suggestions Tracker",
-  "rows": 368,
+  "rows": 540,
   "tables": 1,
   "charts": 0
  },
@@ -99,7 +99,7 @@
   "id": "ads_12",
   "book": "ads",
   "title": "Creative Analysis",
-  "rows": 453,
+  "rows": 512,
   "tables": 1,
   "charts": 0
  },
@@ -107,7 +107,7 @@
   "id": "ads_13",
   "book": "ads",
   "title": "Creative – Why by Ad Set",
-  "rows": 47,
+  "rows": 56,
   "tables": 1,
   "charts": 0
  },
@@ -115,7 +115,7 @@
   "id": "ads_14",
   "book": "ads",
   "title": "Creative Playbook",
-  "rows": 226,
+  "rows": 271,
   "tables": 1,
   "charts": 0
  },
