@@ -7365,7 +7365,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2027-01-02,Adsflicker Subscription,Subscription_299_249YBrtyMiV,0,0.0,0,0.0,0.0,0.0,1,1,0,1,0,1,0,0
 2027-01-02,Adsflicker Subscription,Subscription_299_34829027,0,0.0,0,0.0,0.0,0.0,3,6,0,5,0,4,0,2
 2027-01-02,Adsflicker Subscription,Subscription_299_34udwBDUJ,0,0.0,0,0.0,0.0,0.0,2,3,0,2,0,3,0,2
-2027-01-02,Adsflicker Subscription,Subscription_299_51072386,0,0.0,0,0.0,0.0,0.0,3,3,0,4,0,4,0,2
+2027-01-02,Adsflicker Subscription,Subscription_299_51072386,0,0.0,0,0.0,0.0,0.0,3,3,0,4,0,4,0,3
 2027-01-02,Adsflicker Subscription,Subscription_299_5160840,0,0.0,0,0.0,0.0,0.0,0,1,0,1,0,1,0,0
 2027-01-02,Adsflicker Subscription,Subscription_299_52Q56Al1v6,0,0.0,0,0.0,0.0,0.0,0,3,0,3,0,3,0,1
 2027-01-02,Adsflicker Subscription,Subscription_299_532cYCNZl,0,0.0,0,0.0,0.0,0.0,1,1,0,1,0,0,0,0
@@ -7381,11 +7381,11 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2027-01-02,Adsflicker Subscription,Subscription_299_831758651,0,0.0,0,0.0,0.0,0.0,5,9,0,7,0,6,0,1
 2027-01-02,Adsflicker Subscription,Subscription_299_87JMbsuE,0,0.0,0,0.0,0.0,0.0,0,1,0,1,0,1,0,1
 2027-01-02,Adsflicker Subscription,Subscription_299_97761676,0,0.0,0,0.0,0.0,0.0,0,2,0,2,0,2,0,0
-2027-01-02,Adsflicker Subscription,Subscription_299_996GyFvCdGq,0,0.0,0,0.0,0.0,0.0,3,3,0,4,0,4,0,3
+2027-01-02,Adsflicker Subscription,Subscription_299_996GyFvCdGq,0,0.0,0,0.0,0.0,0.0,3,4,0,4,0,4,0,3
 2027-01-02,Advishwa,Advishwa,0,0.0,0,0.0,0.0,0.0,8,12,0,14,0,7,0,8
 2027-01-02,Advishwa,rerer,0,0.0,0,0.0,0.0,0.0,0,1,6,0,0,1,1,1
 2027-01-02,Afflix traffic CPI,hdch_12s,0,0.0,3,447.0,0.0,0.0,7,47,96,31,31,27,25,16
-2027-01-02,Afflix traffic Subscription,Subscription_299,175,0.0,5,395.0,0.0,0.0,170,344,131,301,43,279,18,165
+2027-01-02,Afflix traffic Subscription,Subscription_299,175,0.0,5,395.0,0.0,0.0,170,344,131,301,44,280,18,165
 2027-01-02,Afflix traffic Subscription,Subscription_299_1,181,0.0,0,0.0,0.0,0.0,0,5,0,4,0,3,0,3
 2027-01-02,Agami Media,Agami_115,3,0.0,0,0.0,0.0,0.0,2,0,0,0,0,0,0,0
 2027-01-02,Agami Media,Agami_119,118,0.0,0,0.0,0.0,0.0,51,49,0,39,0,35,0,30
@@ -7398,13 +7398,13 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2027-01-02,App Monetize,Aduclick_wings_1218,3,0.0,0,0.0,0.0,0.0,0,5,0,3,0,4,0,3
 2027-01-02,App Monetize,porvsj,425,0.0,0,0.0,0.0,0.0,0,6,0,4,0,4,0,3
 2027-01-02,Appnext,Tuktuki_DB_CPI_IN,2,22.4559,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
-2027-01-02,Appnext,Tuktuki_DB_CPI_NP,15,112.2798,0,0.0,0.0,0.0,12,11,0,12,0,8,0,8
+2027-01-02,Appnext,Tuktuki_DB_CPI_NP,17,127.2504,0,0.0,0.0,0.0,12,11,0,12,0,8,0,8
 2027-01-02,Click2Commission,owa9wgi1,0,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
 2027-01-02,Click2Commission,unknown,166,0.0,6,296.0,0.0,0.0,111,153,342,103,103,82,66,44
 2027-01-02,DigiNature,unknown,2,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
 2027-01-02,Facebook Installs,Expired Attributions,0,0.0,0,0.0,0.0,0.0,1,2,0,1,0,1,0,1
-2027-01-02,Facebook Installs,TT_Meta_10VV_ABO,5,0.0,0,0.0,0.0,0.0,4,41,0,34,0,23,0,18
-2027-01-02,Facebook Installs,TT_Meta_3VV_Sep,14,0.0,0,0.0,0.0,0.0,16,88,0,67,0,57,0,41
+2027-01-02,Facebook Installs,TT_Meta_10VV_ABO,5,0.0,0,0.0,0.0,0.0,4,41,0,34,0,23,0,19
+2027-01-02,Facebook Installs,TT_Meta_3VV_Sep,15,0.0,0,0.0,0.0,0.0,16,89,0,67,0,57,0,41
 2027-01-02,Facebook Installs,TT_Meta_5VV_Oct,4,0.0,0,0.0,0.0,0.0,4,16,0,17,0,16,0,15
 2027-01-02,Facebook Installs,TT_Meta_7VV_Nov,0,0.0,0,0.0,0.0,0.0,1,31,0,26,0,25,0,18
 2027-01-02,Facebook Installs,TT_Meta_FVV_Sep,10,0.0,0,0.0,0.0,0.0,9,65,3,55,2,47,1,34
@@ -7414,7 +7414,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2027-01-02,Google Ads ACI,Google/5VV_7VV/1611,29,0.0,0,0.0,0.0,0.0,28,52,0,46,0,35,0,28
 2027-01-02,Google Ads ACI,Google/7VV_0712,54,0.0,0,0.0,0.0,0.0,43,68,0,65,0,58,0,42
 2027-01-02,Google Ads ACI,Google/FVV_0712,173,0.0,0,0.0,0.0,0.0,102,71,0,67,0,52,0,38
-2027-01-02,Google Ads ACI,Google/FVV_3VV_Sub/2809,118,0.0,0,0.0,0.0,0.0,89,134,0,108,0,92,0,63
+2027-01-02,Google Ads ACI,Google/FVV_3VV_Sub/2809,118,0.0,0,0.0,0.0,0.0,89,134,0,109,0,94,0,63
 2027-01-02,Google Ads ACI,LS - Andriod App installation - India - In Market,0,0.0,0,0.0,0.0,0.0,1,0,0,1,0,0,0,0
 2027-01-02,Google Ads ACI,LS - Andriod App installation - India_In Market_23Feb26_LP,0,0.0,0,0.0,0.0,0.0,1,0,0,0,0,0,0,0
 2027-01-02,Google Ads ACI,TT/Google/App Install,1,0.0,0,0.0,0.0,0.0,0,0,0,0,0,0,0,0
@@ -7429,7 +7429,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2027-01-02,Instagram Installs,TT_Meta_3VV_Sep,15,0.0,0,0.0,0.0,0.0,13,95,3,87,2,72,1,59
 2027-01-02,Instagram Installs,TT_Meta_5VV_Oct,0,0.0,0,0.0,0.0,0.0,0,12,0,12,0,13,0,10
 2027-01-02,Instagram Installs,TT_Meta_7VV_Nov,0,0.0,0,0.0,0.0,0.0,0,10,0,8,0,8,0,7
-2027-01-02,Instagram Installs,TT_Meta_FVV_Sep,5,0.0,0,0.0,0.0,0.0,9,42,0,41,0,32,0,19
+2027-01-02,Instagram Installs,TT_Meta_FVV_Sep,5,0.0,0,0.0,0.0,0.0,9,42,0,42,0,32,0,19
 2027-01-02,Instagram Installs,TT_Meta_Purchase_Sep,1,0.0,0,0.0,0.0,0.0,0,6,0,4,0,3,0,4
 2027-01-02,Lead Genetics,LG_1121_virgil,554,0.0,0,0.0,0.0,0.0,1,2,0,0,0,1,0,1
 2027-01-02,Lead Genetics,LG_ON,424,0.0,0,0.0,0.0,0.0,1,5,0,5,0,4,0,2
@@ -7453,7 +7453,7 @@ day,network,campaign_network,installs,cost,purchase count_events,purchase amount
 2027-01-02,Sharechat,TT/Hisaab_Barabar/Int/30sec,5,0.0,0,0.0,0.0,0.0,7,9,0,9,0,10,0,8
 2027-01-02,Sharechat,TT/Sharechat/DT/30sec/Broad,6,0.0,0,0.0,0.0,0.0,4,2,0,1,0,1,0,1
 2027-01-02,Sharechat,TT_Sharechat/Moj_20s_Sep,1,0.0,0,0.0,0.0,0.0,1,0,0,4,0,3,0,3
-2027-01-02,Sharechat,TT_Sharechat/Moj_30s_Sep,23,0.0,0,0.0,0.0,0.0,22,13,0,12,0,10,0,7
+2027-01-02,Sharechat,TT_Sharechat/Moj_30s_Sep,23,0.0,0,0.0,0.0,0.0,22,14,0,12,0,10,0,7
 2027-01-02,Snapchat Installs,TT/App_Install/0312,14,0.0,0,0.0,0.0,0.0,9,10,0,6,0,8,0,4
 2027-01-02,Social Media,IG_Show,1,0.0,0,0.0,0.0,0.0,2,5,0,6,0,4,0,3
 2027-01-02,Social Media,Instagram,1,0.0,0,0.0,0.0,0.0,1,2,0,1,0,1,0,0
