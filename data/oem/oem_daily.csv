@@ -1,5 +1,5 @@
 day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,retention_rate_d1,retention_rate_d7
-2027-01-01,Adsflicker Subscription,Subscription_299,1561,61,2163,2133.0,0,0.0008,0.0
+2027-01-01,Adsflicker Subscription,Subscription_299,1561,61,2163,2133.0,0,0.0007,0.0
 2027-01-01,Advishwa,Advishwa,1,0,2,2.0,0,0.0,0.0
 2027-01-01,Afflix traffic Subscription,Subscription_299,202,5,218,213.0,0,0.0,0.0
 2027-01-01,Afflix traffic Subscription,Subscription_299_1,239,3,245,244.0,0,0.0,0.0
@@ -27,8 +27,8 @@ day,network,campaign_network,installs,reattributions,sessions,daus,uninstalls,re
 2027-01-01,Oppo Affinity,OppoAffinity,0,0,67,63.0,0,0.0,0.0
 2027-01-01,Oppo Affinity,Oppo_Affinity,0,0,22,18.0,0,0.0,0.0
 2027-01-01,Oppo India OEM,oppo,9,0,13,9.0,0,0.0,0.0
-2027-01-01,Oppo India OEM,oppocd,164,84,496,378.0,0,0.016,0.0
-2027-01-01,Performance Launchpad,Tuktuki_PL,647,141,1152,940.0,0,0.0144,0.0
+2027-01-01,Oppo India OEM,oppocd,164,84,496,378.0,0,0.0331,0.0
+2027-01-01,Performance Launchpad,Tuktuki_PL,647,141,1152,940.0,0,0.0118,0.0
 2027-01-01,Popbrain,Creators_App Install,10,1,13,12.0,0,0.0,0.0
 2027-01-01,Popbrain,InAppAds_Tuktuki_,2,2,4,4.0,0,0.0,0.0
 2027-01-01,Transsion Holdings,transsion_pai,59,0,88,79.0,0,0.0,0.0
